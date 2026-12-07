@@ -5,7 +5,7 @@ namespace FFXIVClientStructs.FFXIV.Client.Game;
 [GenerateInterop]
 [StructLayout(LayoutKind.Explicit, Size = 0xA8)]
 public unsafe partial struct FashionCheckManager {
-    [MemberFunction("E8 ?? ?? ?? ?? 48 8B D3 48 8B C8 E8 ?? ?? ?? ?? 48 8B D7")]
+    [StaticAddress("E8 ?? ?? ?? ?? 48 8B D3 48 8B C8 E8 ?? ?? ?? ?? 48 8B D7", [1, 3])]
     public static partial FashionCheckManager* Instance();
 
     [FieldOffset(0x00)] public PlayerInfoData PlayerInfo;
