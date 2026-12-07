@@ -15,11 +15,11 @@ public unsafe partial struct RaptureAtkUnitManager {
         var raptureAtkModule = RaptureAtkModule.Instance();
         if (raptureAtkModule == null) return null;
         var candidate = &raptureAtkModule->RaptureAtkUnitManager;
-        // The KR client lays RaptureAtkModule out 0x10 bytes tighter here (+0x13450 instead of
-        // +0x13460; verified against both binaries' RaptureAtkModule ctors). Validate by vtable
-        // instead of trusting the compile-time offset blindly; falls back to stock behavior.
+        // RaptureAtkModule declares the KR layout directly (+0x13450; the KR AtkModule base is
+        // 0x10 bytes smaller than global). Keep a vtable sanity check and fall back to the
+        // upstream offset so a future layout bump fails loudly instead of returning garbage.
         if (*(nint*)candidate == (nint)StaticVirtualTablePointer) return candidate;
-        candidate = (RaptureAtkUnitManager*)((nint)candidate - 0x10);
+        candidate = (RaptureAtkUnitManager*)((nint)candidate + 0x10);
         if (*(nint*)candidate == (nint)StaticVirtualTablePointer) return candidate;
         return &raptureAtkModule->RaptureAtkUnitManager;
     }

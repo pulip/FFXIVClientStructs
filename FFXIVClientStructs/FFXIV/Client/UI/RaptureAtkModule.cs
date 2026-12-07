@@ -15,7 +15,7 @@ namespace FFXIVClientStructs.FFXIV.Client.UI;
 //   Common::Configuration::ConfigBase::ChangeEventInterface
 [GenerateInterop]
 [Inherits<AtkModule>, Inherits<ChangeEventInterface>]
-[StructLayout(LayoutKind.Explicit, Size = 0x2A980)]
+[StructLayout(LayoutKind.Explicit, Size = 0x2A970)]
 [VirtualTable("48 8D 05 ?? ?? ?? ?? 48 89 8F ?? ?? ?? ?? 48 89 07", 3)]
 public unsafe partial struct RaptureAtkModule {
     public static RaptureAtkModule* Instance() {
@@ -23,64 +23,64 @@ public unsafe partial struct RaptureAtkModule {
         return uiModule == null ? null : uiModule->GetRaptureAtkModule();
     }
 
-    [FieldOffset(0x8310)] public GameUIScene UIScene;
-    [FieldOffset(0x8312)] public GameUIMode UIMode;
+    [FieldOffset(0x8300)] public GameUIScene UIScene;
+    [FieldOffset(0x8302)] public GameUIMode UIMode;
 
-    [FieldOffset(0x83C0)] internal Utf8String Unk8358;
-    [FieldOffset(0x8428), FixedSizeArray] internal FixedSizeArray6<Utf8String> _unkArray;
-    [FieldOffset(0x8698)] public Utf8String ItalicOn; // <italic(1)>
-    [FieldOffset(0x8700)] public Utf8String ItalicOff; // <italic(0)>
-    [FieldOffset(0x8768)] public Utf8String BoldOn; // <bold(1)>
-    [FieldOffset(0x87D0)] public Utf8String BoldOff; // <bold(0)>
+    [FieldOffset(0x83B0)] internal Utf8String Unk8358;
+    [FieldOffset(0x8418), FixedSizeArray] internal FixedSizeArray6<Utf8String> _unkArray;
+    [FieldOffset(0x8688)] public Utf8String ItalicOn; // <italic(1)>
+    [FieldOffset(0x86F0)] public Utf8String ItalicOff; // <italic(0)>
+    [FieldOffset(0x8758)] public Utf8String BoldOn; // <bold(1)>
+    [FieldOffset(0x87C0)] public Utf8String BoldOff; // <bold(0)>
 
-    [FieldOffset(0x887F)] public AgentUpdateFlags AgentUpdateFlag; // reset happens in RaptureAtkModule_OnUpdate
-    [FieldOffset(0x8880), FixedSizeArray] internal FixedSizeArray991<AddonFactoryInfo> _addonFactories;
-    [FieldOffset(0x12358)] public StdVector<Utf8String> AddonNames;
-    [FieldOffset(0x12370)] public AddonConfig* AddonConfigPtr;
+    [FieldOffset(0x886F)] public AgentUpdateFlags AgentUpdateFlag; // reset happens in RaptureAtkModule_OnUpdate
+    [FieldOffset(0x8870), FixedSizeArray] internal FixedSizeArray991<AddonFactoryInfo> _addonFactories;
+    [FieldOffset(0x12348)] public StdVector<Utf8String> AddonNames;
+    [FieldOffset(0x12360)] public AddonConfig* AddonConfigPtr;
 
-    [FieldOffset(0x1237A)] public AtkCursor.CursorType CursorType;
+    [FieldOffset(0x1236A)] public AtkCursor.CursorType CursorType;
 
-    // [FieldOffset(0x12380)] public ProhibitModule ProhibitModule;
-    [FieldOffset(0x12418)] public int AudioClientRpcTagSize;
+    // [FieldOffset(0x12370)] public ProhibitModule ProhibitModule;
+    [FieldOffset(0x12408)] public int AudioClientRpcTagSize;
 
-    [FieldOffset(0x12420)] public char* AudioClientRpcTag;
+    [FieldOffset(0x12410)] public char* AudioClientRpcTag;
 
-    [FieldOffset(0x12428)] public UIModule* UIModulePtr;
-    [FieldOffset(0x12430)] public RaptureLogModule* RaptureLogModulePtr;
-    [FieldOffset(0x12438)] public AgentModule AgentModule;
-    [FieldOffset(0x13450)] public RaptureHotbarModule* RaptureHotbarModulePtr;
+    [FieldOffset(0x12418)] public UIModule* UIModulePtr;
+    [FieldOffset(0x12420)] public RaptureLogModule* RaptureLogModulePtr;
+    [FieldOffset(0x12428)] public AgentModule AgentModule;
+    [FieldOffset(0x13440)] public RaptureHotbarModule* RaptureHotbarModulePtr;
 
-    [FieldOffset(0x13460)] public RaptureAtkUnitManager RaptureAtkUnitManager;
-    [FieldOffset(0x1D190)] public RaptureAtkColorDataManager RaptureAtkColorDataManager;
+    [FieldOffset(0x13450)] public RaptureAtkUnitManager RaptureAtkUnitManager;
+    [FieldOffset(0x1D180)] public RaptureAtkColorDataManager RaptureAtkColorDataManager;
 
-    [FieldOffset(0x1D410)] public int NameplateInfoCount;
-    [FieldOffset(0x1D418), FixedSizeArray] internal FixedSizeArray50<NamePlateInfo> _namePlateInfoEntries;
+    [FieldOffset(0x1D400)] public int NameplateInfoCount;
+    [FieldOffset(0x1D408), FixedSizeArray] internal FixedSizeArray50<NamePlateInfo> _namePlateInfoEntries;
 
-    [FieldOffset(0x24890), FixedSizeArray] internal FixedSizeArray18<CrystalCache> _crystalItemCache;
-    [FieldOffset(0x25340)] public ItemCache* KeyItemCache; // ptr to 120 entries
-    [FieldOffset(0x25348)] public ItemCache* EquippedItemCache; // ptr to 14 entries
-    [FieldOffset(0x25350), FixedSizeArray] internal FixedSizeArray160<ItemCache> _inventoryItemCache; // only 140 slots are processed, unused?
-    [FieldOffset(0x2A850)] public uint InventoryItemCacheSlotCount;
-    [FieldOffset(0x2A854)] public uint GilCap;
+    [FieldOffset(0x24880), FixedSizeArray] internal FixedSizeArray18<CrystalCache> _crystalItemCache;
+    [FieldOffset(0x25330)] public ItemCache* KeyItemCache; // ptr to 120 entries
+    [FieldOffset(0x25338)] public ItemCache* EquippedItemCache; // ptr to 14 entries
+    [FieldOffset(0x25340), FixedSizeArray] internal FixedSizeArray160<ItemCache> _inventoryItemCache; // only 140 slots are processed, unused?
+    [FieldOffset(0x2A840)] public uint InventoryItemCacheSlotCount;
+    [FieldOffset(0x2A844)] public uint GilCap;
 
-    [FieldOffset(0x2A8B8)] public uint LocalPlayerClassJobId;
-    [FieldOffset(0x2A8BC)] public uint LocalPlayerLevel;
+    [FieldOffset(0x2A8A8)] public uint LocalPlayerClassJobId;
+    [FieldOffset(0x2A8AC)] public uint LocalPlayerLevel;
 
-    [FieldOffset(0x2A8C5)] public bool QuickGatheringEnabled;
+    [FieldOffset(0x2A8B5)] public bool QuickGatheringEnabled;
 
-    [FieldOffset(0x2A8CB)] public bool QTEActive;
+    [FieldOffset(0x2A8BB)] public bool QTEActive;
 
-    [FieldOffset(0x2A930)] internal ExcelSheet* AddonParamSheet;
-    [FieldOffset(0x2A938)] public AtkTexture CharaViewDefaultBackgroundTexture; // "ui/common/CharacterBg.tex" (or _hr1 variant)
-    [FieldOffset(0x2A950)] public CreditMode CreditMode;
-    [FieldOffset(0x2A954)] public uint LoginSummonCompanionId;
-    [FieldOffset(0x2A958)] public float LoginSummonCompanionCountdown;
+    [FieldOffset(0x2A920)] internal ExcelSheet* AddonParamSheet;
+    [FieldOffset(0x2A928)] public AtkTexture CharaViewDefaultBackgroundTexture; // "ui/common/CharacterBg.tex" (or _hr1 variant)
+    [FieldOffset(0x2A940)] public CreditMode CreditMode;
+    [FieldOffset(0x2A944)] public uint LoginSummonCompanionId;
+    [FieldOffset(0x2A948)] public float LoginSummonCompanionCountdown;
     /// <remarks> Only for Region 5 </remarks>
-    [FieldOffset(0x2A95C)] public float HourTimer;
+    [FieldOffset(0x2A94C)] public float HourTimer;
     /// <remarks> Only for Region 5 </remarks>
-    [FieldOffset(0x2A960)] public int HoursPlayed;
+    [FieldOffset(0x2A950)] public int HoursPlayed;
 
-    [FieldOffset(0x2A978)] internal nint ShellCommands; // only 1 function to open links?
+    [FieldOffset(0x2A968)] internal nint ShellCommands; // only 1 function to open links?
 
     [MemberFunction("E8 ?? ?? ?? ?? 49 89 9E ?? ?? ?? ?? 49 89 5E")]
     public partial bool ChangeUIScene(GameUIScene scene);

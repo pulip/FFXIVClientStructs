@@ -13,7 +13,7 @@ namespace FFXIVClientStructs.FFXIV.Component.GUI;
 //   Client::System::Input::TextServiceInterface::TextServiceEvent
 [GenerateInterop(isInherited: true)]
 [Inherits<AtkModuleInterface>, Inherits<AtkExternalInterface>, Inherits<TextServiceEvent>]
-[StructLayout(LayoutKind.Explicit, Size = 0x82F0)]
+[StructLayout(LayoutKind.Explicit, Size = 0x82E0)]
 public unsafe partial struct AtkModule {
     public delegate AtkValue* CallbackHandlerDelegate(AtkModule* thisPtr, AtkValue* returnValue, AtkValue* values, uint valueCount);
 
@@ -38,25 +38,25 @@ public unsafe partial struct AtkModule {
     [FieldOffset(0x72B8)] public StdMap<uint, AddonCallbackEntry> AddonCallbackMapping; // Key is UnitBase->Id
     [FieldOffset(0x72C8)] public AtkMessageBoxManager* AtkMessageBoxManager;
     [FieldOffset(0x72D0)] public TextService TextService;
-    [FieldOffset(0x7300)] public AtkTextInput TextInput;
-    [FieldOffset(0x7FF0)] internal Utf8String Unk7FE8;
-    [FieldOffset(0x8058)] internal Utf8String Unk8050;
-    [FieldOffset(0x80C0)] internal Utf8String Unk80B8;
-    [FieldOffset(0x8128)] internal Utf8String Unk8120;
+    [FieldOffset(0x72F0)] public AtkTextInput TextInput;
+    [FieldOffset(0x7FE0)] internal Utf8String Unk7FE8;
+    [FieldOffset(0x8048)] internal Utf8String Unk8050;
+    [FieldOffset(0x80B0)] internal Utf8String Unk80B8;
+    [FieldOffset(0x8118)] internal Utf8String Unk8120;
 
     // probably an #IFDEF WINDOWS here or something specifically creating a Steam keyboard.
     // hope they don't add more soft keyboards later!
-    [FieldOffset(0x8198)] public SteamGamepadSoftKeyboard SoftKeyboardDevice;
+    [FieldOffset(0x8188)] public SteamGamepadSoftKeyboard SoftKeyboardDevice;
 
-    [FieldOffset(0x82B0), FixedSizeArray(isString: true)] internal FixedSizeArray16<byte> _currentUIScene;
-    [FieldOffset(0x82C0), FixedSizeArray(isString: true)] internal FixedSizeArray16<byte> _loadingUIScene;
+    [FieldOffset(0x82A0), FixedSizeArray(isString: true)] internal FixedSizeArray16<byte> _currentUIScene;
+    [FieldOffset(0x82B0), FixedSizeArray(isString: true)] internal FixedSizeArray16<byte> _loadingUIScene;
 
-    [FieldOffset(0x82D8)] internal ushort ScreenWidth; // maybe UI dimensions?
-    [FieldOffset(0x82DA)] internal ushort ScreenHeight;
-    [FieldOffset(0x82DC)] public bool EnableUiDraw;
+    [FieldOffset(0x82C8)] internal ushort ScreenWidth; // maybe UI dimensions?
+    [FieldOffset(0x82CA)] internal ushort ScreenHeight;
+    [FieldOffset(0x82CC)] public bool EnableUiDraw;
 
-    [FieldOffset(0x82E0)] public bool EnableUiInput;
-    [FieldOffset(0x82E1)] public bool IsHudInitialized;
+    [FieldOffset(0x82D0)] public bool EnableUiInput;
+    [FieldOffset(0x82D1)] public bool IsHudInitialized;
 
     [VirtualFunction(44)]
     public partial AddonStatus GetAddonStatus(uint addonId);
