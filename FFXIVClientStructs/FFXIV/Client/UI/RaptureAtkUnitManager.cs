@@ -13,7 +13,15 @@ namespace FFXIVClientStructs.FFXIV.Client.UI;
 public unsafe partial struct RaptureAtkUnitManager {
     public static RaptureAtkUnitManager* Instance() {
         var raptureAtkModule = RaptureAtkModule.Instance();
-        return raptureAtkModule == null ? null : &raptureAtkModule->RaptureAtkUnitManager;
+        if (raptureAtkModule == null) return null;
+        var candidate = &raptureAtkModule->RaptureAtkUnitManager;
+        // The KR client lays RaptureAtkModule out 0x10 bytes tighter here (+0x13450 instead of
+        // +0x13460; verified against both binaries' RaptureAtkModule ctors). Validate by vtable
+        // instead of trusting the compile-time offset blindly; falls back to stock behavior.
+        if (*(nint*)candidate == (nint)StaticVirtualTablePointer) return candidate;
+        candidate = (RaptureAtkUnitManager*)((nint)candidate - 0x10);
+        if (*(nint*)candidate == (nint)StaticVirtualTablePointer) return candidate;
+        return &raptureAtkModule->RaptureAtkUnitManager;
     }
 
     [FieldOffset(0x9CA0)] public AtkEventInterface WindowContextMenuHandler;

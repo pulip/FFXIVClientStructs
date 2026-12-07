@@ -349,7 +349,7 @@ public unsafe partial struct AtkResNode : ICreatable<AtkResNode> {
     [MemberFunction("E8 ?? ?? ?? ?? 33 D2 48 8B 8C 24")]
     public partial void SetPriority(ushort priority);
 
-    [MemberFunction("E8 ?? ?? ?? ?? 3C 01 75 7F")]
+    [MemberFunction("48 85 C9 74 1E F7 81 AC 00 00 00 ?? ?? ?? ?? 74 12 F7 81 B0 00 00 00 ?? ?? ?? ?? 75 06 B8 ?? ?? ?? ?? C3")]
     public partial bool IsVisible();
 
     [MemberFunction("E8 ?? ?? ?? ?? 48 83 C7 08 48 83 EE 01 75 D5 48 8B 4C 24 ??")]
