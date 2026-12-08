@@ -4332,7 +4332,9 @@ classes:
       0x0: dtor
       0x1: OnResourceLoad
   Common::Component::Excel::ExcelModule:
-    vtbls: []
+    vtbls:
+    - ea: 0x142582640
+      base: Common::Component::Excel::ExcelResourceListener
     funcs:
       0x142085fe0: ctor
       0x1420874b0: ExcelSheetContainerFromData
@@ -4506,7 +4508,8 @@ classes:
       0x142077400: Visit3
       0x142077850: Visit2
   Common::Component::BGCollision::SceneManager:
-    vtbls: []
+    vtbls:
+    - ea: 0x142581580
     vfuncs:
       0x0: dtor
     funcs:
@@ -4817,7 +4820,9 @@ classes:
   Common::Component::Excel::ExcelSheet::WaiterContainer:
     vtbls: []
   Common::Component::Excel::ExcelSheet:
-    vtbls: []
+    vtbls:
+    - ea: 0x142582518
+      base: Common::Component::Excel::LinkList<Common::Component::Excel::ExcelSheet>
     funcs:
       0x142082ac0: ctor
       0x142083280: CopyFrom
@@ -5932,19 +5937,27 @@ classes:
   Client::System::Resource::Handle::AnimationWorkTableResourceHandleFactory:
     vtbls: []
   Client::System::Resource::Handle::ExtraSkeletonLoadResourceHandle:
-    vtbls: []
+    vtbls:
+    - ea: 0x1422db880
+      base: Client::System::Resource::Handle::DefaultResourceHandle
   Client::System::Resource::Handle::ExtraSkeletonLoadResourceHandleFactory:
     vtbls: []
   Client::System::Resource::Handle::FacialParameterEditResourceHandle:
-    vtbls: []
+    vtbls:
+    - ea: 0x1422dbba0
+      base: Client::System::Resource::Handle::DefaultResourceHandle
   Client::System::Resource::Handle::FacialParameterEditResourceHandleFactory:
     vtbls: []
   Client::System::Resource::Handle::EyeAnimationResourceHandle:
-    vtbls: []
+    vtbls:
+    - ea: 0x1422dbd50
+      base: Client::System::Resource::Handle::DefaultResourceHandle
   Client::System::Resource::Handle::EyeAnimationResourceHandleFactory:
     vtbls: []
   Client::System::Resource::Handle::KineDriverLoadResourceHandle:
-    vtbls: []
+    vtbls:
+    - ea: 0x1422dc060
+      base: Client::System::Resource::Handle::DefaultResourceHandle
   Client::System::Resource::Handle::KineDriverLoadResourceHandleFactory:
     vtbls: []
   Client::System::Resource::Handle::BonamikResourceHandle:
@@ -5952,11 +5965,15 @@ classes:
   Client::System::Resource::Handle::BonamikResourceHandleFactory:
     vtbls: []
   Client::System::Resource::Handle::BonamikLoadResourceHandle:
-    vtbls: []
+    vtbls:
+    - ea: 0x1422dc370
+      base: Client::System::Resource::Handle::DefaultResourceHandle
   Client::System::Resource::Handle::BonamikLoadResourceHandleFactory:
     vtbls: []
   Client::System::Resource::Handle::StainingTemplateResourceHandle:
-    vtbls: []
+    vtbls:
+    - ea: 0x14214c600
+      base: Client::System::Resource::Handle::DefaultResourceHandle
   Client::System::Resource::Handle::StainingTemplateResourceHandleFactory:
     vtbls: []
   Client::System::Resource::Handle::ImageChangeDataResourceHandle:
@@ -6005,15 +6022,21 @@ classes:
   Client::System::Resource::Handle::TerrainResourceHandleFactory:
     vtbls: []
   Client::System::Resource::Handle::EnvSetResourceHandle:
-    vtbls: []
+    vtbls:
+    - ea: 0x14214d438
+      base: Client::System::Resource::Handle::DefaultResourceHandle
   Client::System::Resource::Handle::EnvSetResourceHandleFactory:
     vtbls: []
   Client::System::Resource::Handle::SoundSetResourceHandle:
-    vtbls: []
+    vtbls:
+    - ea: 0x14214d5b8
+      base: Client::System::Resource::Handle::DefaultResourceHandle
   Client::System::Resource::Handle::SoundSetResourceHandleFactory:
     vtbls: []
   Client::System::Resource::Handle::AmbientSetResourceHandle:
-    vtbls: []
+    vtbls:
+    - ea: 0x14214d738
+      base: Client::System::Resource::Handle::DefaultResourceHandle
   Client::System::Resource::Handle::AmbientSetResourceHandleFactory:
     vtbls: []
   Client::System::Resource::Handle::ObjectBehaviorSetResourceHandle:
@@ -6136,23 +6159,33 @@ classes:
   Client::System::Resource::Handle::BonePhysicsResourceHandleFactory:
     vtbls: []
   Client::System::Resource::Handle::EquipmentVfxParameterResourceHandle:
-    vtbls: []
+    vtbls:
+    - ea: 0x1422dabc8
+      base: Client::System::Resource::Handle::DefaultResourceHandle
   Client::System::Resource::Handle::EquipmentVfxParameterResourceHandleFactory:
     vtbls: []
   Client::System::Resource::Handle::GimmickParameterResourceHandle:
-    vtbls: []
+    vtbls:
+    - ea: 0x1422dad70
+      base: Client::System::Resource::Handle::DefaultResourceHandle
   Client::System::Resource::Handle::GimmickParameterResourceHandleFactory:
     vtbls: []
   Client::System::Resource::Handle::EquipmentDeformerParameterResourceHandle:
-    vtbls: []
+    vtbls:
+    - ea: 0x1422db090
+      base: Client::System::Resource::Handle::DefaultResourceHandle
   Client::System::Resource::Handle::EquipmentDeformerParameterResourceHandleFactory:
     vtbls: []
   Client::System::Resource::Handle::WeaponAttachOffsetExistResourceHandle:
-    vtbls: []
+    vtbls:
+    - ea: 0x1422db248
+      base: Client::System::Resource::Handle::DefaultResourceHandle
   Client::System::Resource::Handle::WeaponAttachOffsetExistResourceHandleFactory:
     vtbls: []
   Client::System::Resource::Handle::WeaponTypeDataResourceHandle:
-    vtbls: []
+    vtbls:
+    - ea: 0x1422db550
+      base: Client::System::Resource::Handle::DefaultResourceHandle
   Client::System::Resource::Handle::WeaponTypeDataResourceHandleFactory:
     vtbls: []
   Client::System::Resource::Handle::ControlPointResourceHandle:
@@ -6224,7 +6257,9 @@ classes:
     - ea: 0x1421525b8
       base: Client::Graphics::IAllocator
   Client::Graphics::AllocatorLowLevel:
-    vtbls: []
+    vtbls:
+    - ea: 0x142152618
+      base: Client::Graphics::IAllocator
   Client::Graphics::AllocatorVRAM:
     vtbls:
     - ea: 0x142152668
@@ -6502,7 +6537,9 @@ classes:
       0x14048baa0: HandleFittingShopUpdatePacket
       0x14048bac0: HideBlockingCharaViewAgents
   Client::UI::Agent::AgentEventFade:
-    vtbls: []
+    vtbls:
+    - ea: 0x14216d680
+      base: Client::UI::Agent::AgentInterface
   Client::UI::Agent::AgentContext::AgentContextUpdateChecker:
     vtbls:
     - ea: 0x14216c030
@@ -7566,7 +7603,9 @@ classes:
       0x140420af0: Update
       0x140420f90: SetActiveCamera
   Client::Graphics::Scene::OffscreenCamera:
-    vtbls: []
+    vtbls:
+    - ea: 0x142167af8
+      base: Client::Graphics::Scene::Camera
   Client::Graphics::Scene::CharacterUtility:
     instances:
     - ea: 0x1428f9300
@@ -7729,13 +7768,17 @@ classes:
       0x140421440: Initialize
       0x140797bd0: Create
   Client::Graphics::Scene::EnvLocation:
-    vtbls: []
+    vtbls:
+    - ea: 0x1421693e8
+      base: Client::Graphics::Scene::DrawObject
     funcs:
       0x140455660: ctor
       0x140797b10: TryCreate
       0x140797b90: TryDestroy
   Client::Graphics::Scene::EnvSpace:
-    vtbls: []
+    vtbls:
+    - ea: 0x142169578
+      base: Client::Graphics::Scene::DrawObject
     funcs:
       0x140456ed0: ctor
   Client::Graphics::Scene::Decal:
@@ -8215,7 +8258,9 @@ classes:
       0x140ba0940: GetSex
       0x140b8df00: IsNearChasing
   Component::Exd::ExdModule:
-    vtbls: []
+    vtbls:
+    - ea: 0x1421749d0
+      base: Common::Component::Excel::ExcelReloadEvent
     vfuncs:
       0x0: dtor
     funcs:
@@ -10248,7 +10293,9 @@ classes:
       0xf0: ShowRaceCountdownEnd_2
       0xf8: ShouldLimitFps
   Client::UI::UIModule:
-    vtbls: []
+    vtbls:
+    - ea: 0x142189bf8
+      base: Client::UI::UIModuleInterface
     funcs:
       0x140784ae0: ctor
       0x140785930: Finalizer
@@ -10786,7 +10833,9 @@ classes:
       0x1407a3100: EncodeParameter
       0x1407a2a00: ParseMacro
   Component::Text::TextChecker:
-    vtbls: []
+    vtbls:
+    - ea: 0x14218bfc0
+      base: Component::Text::MacroDecoder
     funcs:
       0x1407a3aa0: ctor
   Component::Text::ReferencedUtf8String: null
@@ -12536,7 +12585,9 @@ classes:
     funcs:
       0x140f758c0: ctor
   Client::UI::Agent::AgentFishRelease:
-    vtbls: []
+    vtbls:
+    - ea: 0x1421f5e48
+      base: Client::UI::Agent::AgentInterface
     funcs:
       0x140f7a680: ctor
   Client::UI::Agent::AgentQuestJournal:
@@ -12631,7 +12682,9 @@ classes:
       0x141016060: GetAdjustedHowToText
       0x1410163f0: GetAdjustedHowToIconId
   Client::UI::Agent::AgentHowToNotice:
-    vtbls: []
+    vtbls:
+    - ea: 0x1421f82d0
+      base: Client::UI::Agent::AgentInterface
     funcs:
       0x141016530: ctor
       0x1410165e0: ShowNotice
@@ -12857,7 +12910,9 @@ classes:
     - ea: 0x14216e9e8
       base: Client::UI::Agent::AgentInterface
   Client::UI::Agent::AgentFreeCompanyInputString:
-    vtbls: []
+    vtbls:
+    - ea: 0x14216ea70
+      base: Client::UI::Agent::AgentInterface
   Client::UI::Agent::AgentFreeCompanyExchange:
     vtbls:
     - ea: 0x14216eb88
@@ -12908,7 +12963,9 @@ classes:
       0x140f31f20: Finalizer
       0x140f327b0: GetAgentCabinetWithdraw
   Client::UI::Agent::AgentCabinetWithdraw:
-    vtbls: []
+    vtbls:
+    - ea: 0x1421f49d8
+      base: Client::UI::Agent::AgentInterface
     funcs:
       0x140f32e00: ctor
   Client::UI::Agent::AgentLegacyItemStorage:
@@ -13051,13 +13108,21 @@ classes:
     funcs:
       0x14050c190: ctor
   Client::UI::Agent::AgentCreditPlayer:
-    vtbls: []
+    vtbls:
+    - ea: 0x14216d908
+      base: Client::UI::Agent::AgentInterface
   Client::UI::Agent::AgentCreditScroll:
-    vtbls: []
+    vtbls:
+    - ea: 0x14216d988
+      base: Client::UI::Agent::AgentInterface
   Client::UI::Agent::AgentCreditCast:
-    vtbls: []
+    vtbls:
+    - ea: 0x14216da08
+      base: Client::UI::Agent::AgentInterface
   Client::UI::Agent::AgentCreditEnd:
-    vtbls: []
+    vtbls:
+    - ea: 0x14216da88
+      base: Client::UI::Agent::AgentInterface
   Client::UI::Agent::AgentCreditCutCast:
     vtbls:
     - ea: 0x14216db08
@@ -13615,11 +13680,15 @@ classes:
     funcs:
       0x140cdbae0: ctor
   Client::UI::Agent::AgentSkyIslandResult:
-    vtbls: []
+    vtbls:
+    - ea: 0x1421c2e80
+      base: Client::UI::Agent::AgentInterface
     funcs:
       0x140cdc860: ctor
   Client::UI::Agent::AgentSkyIsland2Result:
-    vtbls: []
+    vtbls:
+    - ea: 0x1421c2cc8
+      base: Client::UI::Agent::AgentInterface
     funcs:
       0x140cd8ef0: ctor
   Client::UI::Agent::AgentBeginnersMansionProblem:
@@ -13647,7 +13716,9 @@ classes:
     - ea: 0x142171ed0
       base: Client::UI::Agent::AgentInterface
   Client::UI::Agent::AgentWebGuidance:
-    vtbls: []
+    vtbls:
+    - ea: 0x142171f50
+      base: Client::UI::Agent::AgentInterface
   Client::UI::Agent::AgentOrchestrion:
     vtbls:
     - ea: 0x1421f9bb8
@@ -13662,7 +13733,9 @@ classes:
     funcs:
       0x1405831c0: ctor
   Client::UI::Agent::AgentBeginnerChatInvite:
-    vtbls: []
+    vtbls:
+    - ea: 0x142170cc0
+      base: Client::UI::Agent::AgentInterface
   Client::UI::Agent::AgentReturnerDialog:
     vtbls:
     - ea: 0x142170ec0
@@ -13903,11 +13976,15 @@ classes:
     - ea: 0x142170dc0
       base: Client::UI::Agent::AgentInterface
   Client::UI::Agent::AgentPicturePreview:
-    vtbls: []
+    vtbls:
+    - ea: 0x1421f9f80
+      base: Client::UI::Agent::AgentInterface
     funcs:
       0x141074680: ctor
   Client::UI::Agent::AgentMcAggre:
-    vtbls: []
+    vtbls:
+    - ea: 0x142170e40
+      base: Client::UI::Agent::AgentInterface
   Client::UI::Agent::AgentSnipe:
     vtbls:
     - ea: 0x1421c2f00
@@ -13967,7 +14044,9 @@ classes:
     - ea: 0x142170fc8
       base: Client::UI::Agent::AgentInterface
   Client::UI::Agent::AgentPvpTeamInputString:
-    vtbls: []
+    vtbls:
+    - ea: 0x142171048
+      base: Client::UI::Agent::AgentInterface
   Client::UI::Agent::AgentPvpTeamInterface:
     vtbls: []
   Client::UI::Agent::AgentPvpTeamMember:
@@ -14001,7 +14080,9 @@ classes:
     funcs:
       0x140d41c30: ctor
   Client::UI::Agent::AgentEurekaChainInfo:
-    vtbls: []
+    vtbls:
+    - ea: 0x1421c5b80
+      base: Client::UI::Agent::AgentInterface
     funcs:
       0x140d42d00: ctor
   Client::UI::Agent::AgentEurekaMagiaActionNotebook:
@@ -14063,7 +14144,9 @@ classes:
       0x140db0b60: ScanCrystallizeInventoryForCategory
       0x140dafbd0: UpdateItems
   Client::UI::Agent::AgentMiragePrismPrismItemDetail:
-    vtbls: []
+    vtbls:
+    - ea: 0x1421c7ef8
+      base: Client::UI::Agent::AgentItemDetailBase
     funcs:
       0x140db1f30: HandleMiragePrismItemHover
       0x140db1fc0: HandleMiragePrismBoxItemHover
@@ -14149,7 +14232,9 @@ classes:
     - ea: 0x14216d580
       base: Client::UI::Agent::AgentInterface
   Client::UI::Agent::AgentSelectStringEventGimmick:
-    vtbls: []
+    vtbls:
+    - ea: 0x14216d600
+      base: Client::UI::Agent::AgentInterface
   Client::UI::Agent::AgentReconstructionBox:
     vtbls:
     - ea: 0x1421c6b20
@@ -14227,7 +14312,9 @@ classes:
       0x140efe780: ctor
       0x140efe930: Finalizer
   Client::UI::Agent::AgentRhythmAction:
-    vtbls: []
+    vtbls:
+    - ea: 0x142172060
+      base: Client::UI::Agent::AgentInterface
   Client::UI::Agent::AgentWeddingNotification:
     vtbls:
     - ea: 0x1421c4268
@@ -14287,7 +14374,9 @@ classes:
     funcs:
       0x140d707b0: ctor
   Client::UI::Agent::AgentEmjIntro:
-    vtbls: []
+    vtbls:
+    - ea: 0x1421fbb50
+      base: Client::UI::Agent::AgentInterface
     funcs:
       0x1410e1b80: ctor
   Client::UI::Agent::AgentEmjVoiceCharacter:
@@ -14426,11 +14515,15 @@ classes:
     funcs:
       0x14102d910: ctor
   Client::UI::Agent::AgentSharlayanCraftworksSupply:
-    vtbls: []
+    vtbls:
+    - ea: 0x1421c2bf8
+      base: Client::UI::Agent::AgentInterface
     funcs:
       0x140cd6b00: ctor
   Client::UI::Agent::AgentBankaCraftworksSupply:
-    vtbls: []
+    vtbls:
+    - ea: 0x1421f4788
+      base: Client::UI::Agent::AgentInterface
     funcs:
       0x140a563a0: ctor
   Client::UI::Agent::AgentCircleInvite:
@@ -14525,7 +14618,9 @@ classes:
     funcs:
       0x140d80390: ctor
   Client::UI::Agent::AgentHwdAetherGauge:
-    vtbls: []
+    vtbls:
+    - ea: 0x1421c72a8
+      base: Client::UI::Agent::AgentInterface
     funcs:
       0x140d82cb0: ctor
   Client::UI::Agent::AgentHwdGathererInspection:
@@ -14655,7 +14750,9 @@ classes:
     funcs:
       0x141071f70: ctor
   Client::UI::Agent::AgentTalkSubtitle:
-    vtbls: []
+    vtbls:
+    - ea: 0x1421c39c8
+      base: Client::UI::Agent::AgentInterface
     funcs:
       0x140ce5040: ctor
       0x140ce50d0: ShowSubtitle
@@ -14796,7 +14893,9 @@ classes:
     funcs:
       0x140d1e620: ctor
   Client::UI::Agent::AgentPvPMKSIntroduction:
-    vtbls: []
+    vtbls:
+    - ea: 0x1421c6a80
+      base: Client::UI::Agent::AgentInterface
     funcs:
       0x140d66060: ctor
   Client::UI::Agent::AgentTryon::TryonCharaView:
@@ -15433,7 +15532,9 @@ classes:
     funcs:
       0x140a14870: ctor
   Client::UI::Agent::AgentArchiveItem:
-    vtbls: []
+    vtbls:
+    - ea: 0x1421f4320
+      base: Client::UI::Agent::AgentInterface
     funcs:
       0x140f17fc0: ctor
       0x140f18050: ViewArchiveItem
@@ -15517,7 +15618,9 @@ classes:
       0x1409e45c0: ctor
       0x1409e46a0: dtor
   Client::UI::Agent::AgentBannerParty:
-    vtbls: []
+    vtbls:
+    - ea: 0x14219e650
+      base: Client::UI::Agent::AgentBannerInterface
     funcs:
       0x1409e5c80: ctor
   Client::UI::Agent::AgentBannerMIP:
@@ -15532,11 +15635,15 @@ classes:
     - ea: 0x1421720e0
       base: Client::UI::Agent::AgentInterface
   Client::UI::Agent::AgentMandervilleWeapon:
-    vtbls: []
+    vtbls:
+    - ea: 0x14219f720
+      base: Client::UI::Agent::AgentInterface
     funcs:
       0x14102ad20: ctor
   Client::UI::Agent::AgentSXTBattleLog:
-    vtbls: []
+    vtbls:
+    - ea: 0x1421c3948
+      base: Client::UI::Agent::AgentInterface
     funcs:
       0x140ce4df0: ctor
   Client::UI::Agent::AgentMoogleCollection:
@@ -15618,7 +15725,9 @@ classes:
       0x140a6c0c0: UpdateCreditsText
       0x141064850: RefreshInventory
   Client::UI::Agent::AgentWKSAnnounce:
-    vtbls: []
+    vtbls:
+    - ea: 0x14219fec8
+      base: Client::UI::Agent::AgentInterface
     funcs:
       0x140a6d460: ctor
   Client::UI::Agent::AgentWKSPouch:
@@ -15778,7 +15887,9 @@ classes:
     funcs:
       0x140a92e80: ctor
   Client::UI::Agent::AgentMKDRelicGrowth3Customize:
-    vtbls: []
+    vtbls:
+    - ea: 0x1421a0cb0
+      base: Client::UI::Agent::AgentInterface
     funcs:
       0x140a94c10: ctor
   Client::UI::Agent::AgentQuickPanel:
@@ -15834,11 +15945,15 @@ classes:
       0x140aa7430: ConfirmSelection
       0x140aa78b0: HasUnlockedPets
   Client::UI::Agent::AgentXBMItemDetail:
-    vtbls: []
+    vtbls:
+    - ea: 0x1421a0ec0
+      base: Client::UI::Agent::AgentItemDetailBase
     funcs:
       0x140aa7930: ctor
   Client::UI::Agent::AgentXBMBattleMonsterDetail:
-    vtbls: []
+    vtbls:
+    - ea: 0x1421a0f48
+      base: Client::UI::Agent::AgentInterface
     funcs:
       0x140aa7d40: ctor
   Client::UI::Agent::AgentXBMContentsMainHUD:
@@ -15870,7 +15985,9 @@ classes:
     funcs:
       0x140aaca40: ctor
   Client::UI::Agent::AgentXBMStageMap:
-    vtbls: []
+    vtbls:
+    - ea: 0x1421a1178
+      base: Client::UI::Agent::AgentInterface
     funcs:
       0x140aad9b0: ctor
   Client::UI::Agent::AgentXBMResult:
@@ -15892,7 +16009,9 @@ classes:
     funcs:
       0x140f67ca0: ctor
   Client::UI::Agent::AgentKeyBoardInput:
-    vtbls: []
+    vtbls:
+    - ea: 0x14216d800
+      base: Client::UI::Agent::AgentInterface
   Client::Game::UI::GameEventCallback:
     vtbls:
     - ea: 0x14219e308
