@@ -7924,7 +7924,8 @@ classes:
       0x1405ee500: Yield
       0x1405ee510: GetStatus
   Client::Game::Event::LuaActor:
-    vtbls: []
+    vtbls:
+    - ea: 0x1421ae6c8
     vfuncs:
       0x0: dtor
     funcs:
@@ -7949,7 +7950,9 @@ classes:
       0x140b8c730: IsHousingEventObject
       0x140b8c7c0: IsAetheryte
   Client::Game::Event::LuaPc:
-    vtbls: []
+    vtbls:
+    - ea: 0x1421ae768
+      base: Client::Game::Event::LuaActor
     funcs:
       0x140b90f30: GetCurrentEvent
       0x140b910a0: GetQuestSequence
@@ -8208,9 +8211,13 @@ classes:
       0x140ba27f0: GetQuestUI8AH
       0x140ba28a0: GetQuestUI8AL
   Client::Game::Event::LuaAetheryte:
-    vtbls: []
+    vtbls:
+    - ea: 0x1421ae758
+      base: Client::Game::Event::LuaActor
   Client::Game::Event::LuaHousingEventObject:
-    vtbls: []
+    vtbls:
+    - ea: 0x1421ae748
+      base: Client::Game::Event::LuaActor
     funcs:
       0x140b902e0: GetSharedGroupTimelineState
       0x140b90370: IsTarget
@@ -8218,7 +8225,9 @@ classes:
       0x140b90560: GetHousingPlantPotStatus
       0x140b906a0: GetHousingPlantPotCropCatalogId
   Client::Game::Event::LuaEventObject:
-    vtbls: []
+    vtbls:
+    - ea: 0x1421ae738
+      base: Client::Game::Event::LuaActor
     funcs:
       0x140b8f7c0: GetHousingGardeningIndex
       0x140b8f860: GetHousingGardeningPlantIndex
@@ -8227,12 +8236,16 @@ classes:
       0x140b8fd20: IsNeedHousingAuthorityCheck
       0x140b8f730: GetSharedGroupTimelineState
   Client::Game::Event::LuaCompanion:
-    vtbls: []
+    vtbls:
+    - ea: 0x1421ae728
+      base: Client::Game::Event::LuaActor
     funcs:
       0x140b8f480: IsImmobile
       0x140b8f510: IsDancing
   Client::Game::Event::LuaRetainer:
-    vtbls: []
+    vtbls:
+    - ea: 0x1421ae718
+      base: Client::Game::Event::LuaActor
     funcs:
       0x140ba0ba0: GetRace
       0x140ba0b30: GetTribe
@@ -8240,7 +8253,9 @@ classes:
       0x140b8ed90: GetClassJob
       0x140b8ee20: GetClassLevel
   Client::Game::Event::LuaBattleNpc:
-    vtbls: []
+    vtbls:
+    - ea: 0x1421ae708
+      base: Client::Game::Event::LuaActor
     funcs:
       0x140b8e350: GetClassJob
       0x140b8e3e0: GetClassLevel
@@ -8253,7 +8268,9 @@ classes:
       0x140b8e810: IsDying
       0x140b8e8a0: IsInBattle
   Client::Game::Event::LuaEventNpc:
-    vtbls: []
+    vtbls:
+    - ea: 0x1421ae6f8
+      base: Client::Game::Event::LuaActor
     funcs:
       0x140ba0a40: GetRace
       0x140ba09c0: GetTribe
@@ -11515,7 +11532,8 @@ classes:
     funcs:
       0x1408304e0: CalculateCustomizeDataHash
   Client::Game::Object::GameObject:
-    vtbls: []
+    vtbls:
+    - ea: 0x1421928f0
     vfuncs:
       0x1: GetGameObjectId
       0x2: GetObjectKind
