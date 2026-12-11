@@ -6,7 +6,7 @@ Produced with the Ghidra version-tracking pipeline plus live verification agains
 KR client (see `docs/kr-verification.md`). Use it with `ffxiv_idarename.py` exactly like
 `data.yml`, but for the KR executable only.
 
-Contents: funcs 311 / class funcs 8,564 / vtbls 3,198 / globals 149.
+Contents: funcs 311 / class funcs 8,564 / vtbls 3,237 / globals 149.
 Unresolved: 109 vtbls (see the manual queue notes) - they are absent, not wrong.
 
 2026-12-09 live harvest: all 509 entries of `AgentModule::_agents` were recovered from
@@ -26,3 +26,11 @@ with dtor-delete sizes 0x80,0x88,0x88,0x88,0x88,0x90,0x90,0x88,0x88,0x88,0x88,
 identical in sequence to global, matching the FCS struct sizes; the live
 LuaPc object (vptr `0x1421AE768`, LuaState* field at +0x78) confirms the order.
 Two pairs in the run have no FCS class in either yml and stay unnamed.
+
+Also same day: a ctor-LEA sweep over every class whose KR vtbls were empty but
+whose ctor is already labeled in KR yml. For each, the KR ctor must load the
+candidate with `lea` + `mov [rcx], rax`; 39 classes had exactly one such target
+whose .rdata run length equals the global run length, and in every case the
+global ctor is instruction-identical except that it loads the documented global
+EA. Those 39 (CameraBase, Kernel::Device, the Addon*/InfoProxy/Misc batch,
+LuaThread, MacroDecoder, ...) are now filled, with bases mirrored from global.
