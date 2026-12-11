@@ -618,7 +618,9 @@ classes:
   Client::Game::Control::EmoteManager:
     instances:
     - ea: 0x142a9b320
-    vtbls: []
+    vtbls:
+    - ea: 0x142327358
+      base: Common::Configuration::ConfigBase::ChangeEventInterface
     funcs:
       0x1419667d0: ctor
       0x141966810: Initialize
@@ -671,7 +673,9 @@ classes:
   Application::Network::MyGameLoginCallback:
     vtbls: []
   Application::Network::LobbyClientModule:
-    vtbls: []
+    vtbls:
+    - ea: 0x142493788
+      base: Application::Network::LobbyClient::LobbyClientMixin
     funcs:
       0x141cff720: ctor
       0x141cff830: Finalizer
@@ -836,7 +840,8 @@ classes:
       base: Client::Game::UI::ContentFinderConditionInterface
     funcs: {}
   Client::Game::UI::InstanceContent::ContentUI:
-    vtbls: []
+    vtbls:
+    - ea: 0x142131810
     funcs:
       0x140c34040: ctor
       0x1401e0c40: Finalizer
@@ -1017,14 +1022,16 @@ classes:
       0x1401fd750: ctor
       0x1401fd7b0: Setup
   Client::System::Input::InputDevice:
-    vtbls: []
+    vtbls:
+    - ea: 0x14216a620
     vfuncs:
       0x0: dtor
     funcs:
       0x14047d3a0: ctor
       0x14047d430: Finalizer
   Client::System::Input::RepeatCounter:
-    vtbls: []
+    vtbls:
+    - ea: 0x14216a5f0
     vfuncs:
       0x0: dtor
     funcs:
@@ -1115,7 +1122,8 @@ classes:
       0x1405e6250: ctor
       0x1405e6990: ProcessKeyboardInputMessage
   Client::System::Input::VibrationControl:
-    vtbls: []
+    vtbls:
+    - ea: 0x14218d490
     funcs:
       0x1407b50c0: ctor
   Client::System::Resource::Handle::ResourceHandleFactory:
@@ -5343,7 +5351,9 @@ classes:
       0x140970f20: ctor
       0x140975ab0: RequestDataForCharacter
   Client::UI::Info::InfoProxyFreeCompanyCreate:
-    vtbls: []
+    vtbls:
+    - ea: 0x14219b668
+      base: Client::UI::Info::InfoProxyInterface
     funcs:
       0x140978c70: ctor
   Client::UI::Info::InfoProxyItemSearch:
@@ -5519,11 +5529,15 @@ classes:
     funcs:
       0x14098e9f0: ctor
   Client::UI::Info::InfoProxyCircle:
-    vtbls: []
+    vtbls:
+    - ea: 0x14219c2b8
+      base: Client::UI::Info::InfoProxyInterface
     funcs:
       0x1409908d0: ctor
   Client::UI::Info::InfoProxyCircleFinder:
-    vtbls: []
+    vtbls:
+    - ea: 0x14219c318
+      base: Client::UI::Info::InfoProxyInterface
     funcs:
       0x140996510: ctor
   Client::Graphics::Kernel::NotifierBase:
@@ -6225,7 +6239,9 @@ classes:
     instances:
     - ea: 0x1428f92e0
       pointer: true
-    vtbls: []
+    vtbls:
+    - ea: 0x14213f288
+      base: Client::Graphics::Singleton<Client::Graphics::Primitive::Manager>
     funcs:
       0x140247430: ctor
       0x1402474d0: Initialize
@@ -6830,7 +6846,9 @@ classes:
       0x14021f280: LoadSourcePointer
       0x14023fdd0: Activate
   Client::Graphics::Kernel::Device:
-    vtbls: []
+    vtbls:
+    - ea: 0x14213ec28
+      base: Client::Graphics::Singleton
     funcs:
       0x140220290: ctor
       0x1402272c0: GatherCommands
@@ -7826,7 +7844,8 @@ classes:
       0x140464120: nullsub_1
       0x140464150: LoadDataFiles
   Client::System::Task::SpursManager:
-    vtbls: []
+    vtbls:
+    - ea: 0x142173830
     vfuncs:
       0x0: dtor
     funcs:
@@ -7906,7 +7925,9 @@ classes:
       0x140e0c120: PopInteger_3
       0x1405eacb0: GetGlobalOrNil
   Common::Lua::LuaThread:
-    vtbls: []
+    vtbls:
+    - ea: 0x142174190
+      base: Common::Lua::LuaState
     funcs:
       0x1405edbe0: ctor_FromState
       0x1405edc10: Finalizer
@@ -8312,7 +8333,9 @@ classes:
     funcs:
       0x140843800: GetEnabledRequirementIndex
   Client::System::Scheduler::ScheduleManagement:
-    vtbls: []
+    vtbls:
+    - ea: 0x142169db0
+      base: Client::System::Framework::Task
     funcs:
       0x14046f170: CreateInstance
       0x14046f430: ctor
@@ -8342,7 +8365,9 @@ classes:
       0x1405f4660: SetNewStorageDirectory
       0x1405f4750: WriteScreenshot
   Client::System::Scheduler::Control::UIControl:
-    vtbls: []
+    vtbls:
+    - ea: 0x1424421d8
+      base: Component::GUI::AtkModuleInterface::AtkEventInterface
     funcs:
       0x141c04250: ctor
   Client::System::Scheduler::Base::CutSceneController:
@@ -8564,7 +8589,8 @@ classes:
       0x141080f00: SetValue
       0x140635790: HasValueAtIndex
   Component::GUI::AtkServer:
-    vtbls: []
+    vtbls:
+    - ea: 0x142178a80
     vfuncs:
       0x0: dtor
     funcs:
@@ -10787,7 +10813,8 @@ classes:
       0x1: Encrypt
       0x2: Decrypt
   Component::Text::MacroDecoder:
-    vtbls: []
+    vtbls:
+    - ea: 0x14218bdf0
     vfuncs:
       0x1: DecodeSetResetTime
       0x2: DecodeSetTime
@@ -11290,7 +11317,8 @@ classes:
       0x1407e5770: IsRetainerCurrent
       0x1407e57a0: SearchForItem
   Client::UI::Misc::DataCenterHelper:
-    vtbls: []
+    vtbls:
+    - ea: 0x14219d510
     vfuncs:
       0x0: dtor
     funcs:
@@ -11301,7 +11329,8 @@ classes:
       0x1409c1d80: GetDataCenterByRowId
       0x1409c1df0: GetDataCenterNameByRowId
   Client::UI::Misc::WorldHelper:
-    vtbls: []
+    vtbls:
+    - ea: 0x14219d528
     vfuncs:
       0x0: dtor
     funcs:
@@ -11311,7 +11340,8 @@ classes:
       0x1409c2420: GetWorldNameById
       0x1409c2480: GetWorldIdByName
   Client::UI::Misc::ExtraCommandHelper:
-    vtbls: []
+    vtbls:
+    - ea: 0x14219d530
     vfuncs:
       0x0: dtor
     funcs:
@@ -11320,7 +11350,8 @@ classes:
       0x1409c3750: CanExecuteExtraCommand
       0x1409c3620: Finalizer
   Client::UI::Misc::JobHudManualModule:
-    vtbls: []
+    vtbls:
+    - ea: 0x14219d538
     vfuncs:
       0x0: dtor
     funcs:
@@ -11466,7 +11497,8 @@ classes:
     funcs:
       0x1409c53a0: ctor
   Client::SupportDesk::SupportDesk:
-    vtbls: []
+    vtbls:
+    - ea: 0x14240c7a0
     funcs:
       0x141a45e50: ctor
     vfuncs:
@@ -11928,7 +11960,8 @@ classes:
       0x1408c6b60: UpdateNextDistanceAndTargetStatus
       0x1408c6d20: DetermineTargetStatus
   Client::Game::Character::DrawData:
-    vtbls: []
+    vtbls:
+    - ea: 0x1421699a8
     funcs:
       0x140462cf0: ctor
   Component::Shell::ShellCommandInterface:
@@ -15112,7 +15145,9 @@ classes:
       0x1410a7390: ctor
       0x1410a75f0: Finalizer
   Client::UI::Agent::TripleTriadRuleAnnounce:
-    vtbls: []
+    vtbls:
+    - ea: 0x1421fbd70
+      base: Client::UI::Agent::AgentInterface
     funcs:
       0x1410e4320: ctor
   Client::UI::Agent::TripleTriadRuleSetting:
@@ -19451,7 +19486,9 @@ classes:
     - ea: 0x142227e00
       base: Component::GUI::AtkUnitBase
   Client::UI::AddonMinionMountBase:
-    vtbls: []
+    vtbls:
+    - ea: 0x14222e690
+      base: Component::GUI::AtkUnitBase
     funcs:
       0x141249ad0: ctor
       0x14124e3e0: SwitchToFavorites
@@ -20169,7 +20206,9 @@ classes:
     funcs:
       0x1412c5590: ctor
   Client::UI::AddonEventSkip:
-    vtbls: []
+    vtbls:
+    - ea: 0x14223b728
+      base: Component::GUI::AtkUnitBase
     funcs:
       0x1412c8f80: ctor
   Client::UI::AddonRetainerSell:
@@ -21111,7 +21150,9 @@ classes:
     funcs:
       0x141601700: ctor
   Client::UI::AddonHousingMenu:
-    vtbls: []
+    vtbls:
+    - ea: 0x1422a55e8
+      base: Client::UI::AddonSelectString
     funcs:
       0x141615f30: ctor
   Client::UI::AddonHousingSubmenu: null
@@ -22255,7 +22296,9 @@ classes:
     funcs:
       0x14139a5b0: ctor
   Client::UI::AddonGcArmyChangeTrait:
-    vtbls: []
+    vtbls:
+    - ea: 0x1422542c8
+      base: Component::GUI::AtkUnitBase
     funcs:
       0x14139b3c0: ctor
   Client::UI::AddonGcArmyChangeTactic:
@@ -22282,7 +22325,9 @@ classes:
       base: Component::GUI::AtkUnitBase
     funcs: {}
   Client::UI::AddonGcArmyExpedition:
-    vtbls: []
+    vtbls:
+    - ea: 0x142254e90
+      base: Component::GUI::AtkUnitBase
     funcs:
       0x14139e410: ctor
   Client::UI::AddonGcArmyExpeditionResult:
@@ -22362,7 +22407,9 @@ classes:
     funcs:
       0x1413a9f30: ctor
   Client::UI::AddonDeepDungeonScore:
-    vtbls: []
+    vtbls:
+    - ea: 0x1422565f8
+      base: Component::GUI::AtkUnitBase
     funcs:
       0x1413ab330: ctor
   Client::UI::AddonDeepDungeonHard:
@@ -23306,7 +23353,9 @@ classes:
     funcs:
       0x14161a290: ctor
   Client::UI::AddonAOZNotebook:
-    vtbls: []
+    vtbls:
+    - ea: 0x14222f1b8
+      base: Component::GUI::AtkUnitBase
     funcs:
       0x141254c80: ctor
       0x141259240: SetTab
@@ -25138,7 +25187,9 @@ classes:
     funcs:
       0x1415a5210: ctor
   Client::UI::AddonChatLogPanel:
-    vtbls: []
+    vtbls:
+    - ea: 0x14223c068
+      base: Component::GUI::AtkUnitBase
     funcs:
       0x1412cab10: ctor
   Client::UI::AddonScreenInfoChild:
@@ -26159,7 +26210,8 @@ classes:
     funcs:
       0x1417793f0: ctor
   Client::Game::Fate::FateContext:
-    vtbls: []
+    vtbls:
+    - ea: 0x1422d2058
     vfuncs:
       0x0: dtor
     funcs:
@@ -26238,7 +26290,9 @@ classes:
     instances:
     - ea: 0x1428f7f98
       pointer: true
-    vtbls: []
+    vtbls:
+    - ea: 0x14213f2d8
+      base: Client::Graphics::Singleton
     funcs:
       0x140249950: ctor
       0x140249ea0: Initialize
@@ -26337,7 +26391,8 @@ classes:
     funcs:
       0x141c8cef0: ctor
   Client::Game::CameraBase:
-    vtbls: []
+    vtbls:
+    - ea: 0x1422e1238
     vfuncs:
       0x2: UpdateState
       0x3: Update
@@ -26402,7 +26457,9 @@ classes:
     instances:
     - ea: 0x142a912f8
       pointer: true
-    vtbls: []
+    vtbls:
+    - ea: 0x1421526d0
+      base: Client::Graphics::Singleton
     funcs:
       0x1403419a0: ctor
   Client::Graphics::JobSystem<Client::Graphics::Streaming::StreamingManager>:
@@ -26432,7 +26489,8 @@ classes:
       0x1417f46c0: CollisionObjectTask
       0x1417f4720: BoneSimulatorTask
   Client::Graphics::Physics::BonePhysicsModule:
-    vtbls: []
+    vtbls:
+    - ea: 0x1422e2ef0
     vfuncs:
       0x0: dtor
     funcs:
@@ -26627,7 +26685,8 @@ classes:
   Client::System::Scheduler::ActionTimelineThread:
     vtbls: []
   Client::System::Scheduler::TimelineGroup:
-    vtbls: []
+    vtbls:
+    - ea: 0x14232a5c8
     funcs:
       0x14198e2c0: ctor
       0x14198e9a0: PlayAction
@@ -27118,7 +27177,9 @@ classes:
     funcs:
       0x141eefeb0: ctor
   SQEX::CDev::Engine::Sd::Layout::LineExtController:
-    vtbls: []
+    vtbls:
+    - ea: 0x14253aa80
+      base: SQEX::CDev::Engine::Sd::Layout::SoundObject
     funcs:
       0x141ef1750: ctor
   SQEX::CDev::Engine::Sd::Layout::PolygonObstruction:
