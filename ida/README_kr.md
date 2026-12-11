@@ -6,7 +6,7 @@ Produced with the Ghidra version-tracking pipeline plus live verification agains
 KR client (see `docs/kr-verification.md`). Use it with `ffxiv_idarename.py` exactly like
 `data.yml`, but for the KR executable only.
 
-Contents: funcs 311 / class funcs 8,564 / vtbls 3,304 / globals 149.
+Contents: funcs 311 / class funcs 8,564 / vtbls 3,310 / globals 149.
 Unresolved: 109 vtbls (see the manual queue notes) - they are absent, not wrong.
 
 2026-12-09 live harvest: all 509 entries of `AgentModule::_agents` were recovered from
@@ -42,3 +42,9 @@ loading the documented EA. 67 more classes matched this way (mostly sim 1.0;
 the five low scorers were checked by eye and are instruction-identical in the
 ctor head). Includes the BGCollision Collider family, the Apricot instances,
 the remaining Addon*/Misc modules, and ExcelPage. No EA is claimed twice.
+
+A third pass paired *every* same-class labeled function (not just ctors) between
+the binaries and kept lea alignments to the global EA: 6 more at sim 1.0
+(DomanEnclaveManager, QuestCustomTodoManager, two ResourceHandles,
+ObjectManager, SchedulerResourceManagement). The remaining empty classes have
+no labeled function pair that loads their vtable in both binaries.

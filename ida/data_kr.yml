@@ -2456,7 +2456,9 @@ classes:
       0x140b1a620: UnsetCustomTalkActive
       0x140b1a250: GetRemainingFashionCheckTime
   Client::Game::QuestCustomTodoManager:
-    vtbls: []
+    vtbls:
+    - ea: 0x142328570
+      base: Client::Game::ServerRequestCallbackInterface
     instances:
     - ea: 0x142afddc8
       pointer: true
@@ -6050,7 +6052,9 @@ classes:
   Client::System::Resource::Handle::ShaderCodeResourceHandleFactory:
     vtbls: []
   Client::System::Resource::Handle::TerrainResourceHandle:
-    vtbls: []
+    vtbls:
+    - ea: 0x14214d2b8
+      base: Client::System::Resource::Handle::DefaultResourceHandle
     funcs:
       0x140323140: GetFileVersion
       0x140323160: GetTileCount
@@ -6116,7 +6120,9 @@ classes:
   Client::System::Resource::Handle::AutoShakeIkResourceHandleFactory:
     vtbls: []
   Client::System::Resource::Handle::SkeletonParamResourceHandle:
-    vtbls: []
+    vtbls:
+    - ea: 0x14214e638
+      base: Client::System::Resource::Handle::DefaultResourceHandle
     funcs:
       0x140326e00: HasLookAtData
       0x140326e20: HasSlopeData
@@ -18021,7 +18027,8 @@ classes:
     instances:
     - ea: 0x142acc220
       pointer: true
-    vtbls: []
+    vtbls:
+    - ea: 0x1421a3980
     vfuncs:
       0x0: dtor
     funcs:
@@ -26785,7 +26792,8 @@ classes:
     funcs:
       0x141ac3340: ctor
   Client::System::Scheduler::Object::ObjectManager:
-    vtbls: []
+    vtbls:
+    - ea: 0x1422da9b8
     funcs:
       0x141880a60: CreateInstance
     instances:
@@ -26834,7 +26842,8 @@ classes:
     instances:
     - ea: 0x142af2cc0
       pointer: true
-    vtbls: []
+    vtbls:
+    - ea: 0x1422e6d00
     funcs:
       0x1418c0a60: CreateInstance
       0x1418c0e00: LoadActionTmb
