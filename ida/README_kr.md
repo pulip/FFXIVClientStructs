@@ -6,10 +6,14 @@ Produced with the Ghidra version-tracking pipeline plus live verification agains
 KR client (see `docs/kr-verification.md`). Use it with `ffxiv_idarename.py` exactly like
 `data.yml`, but for the KR executable only.
 
-Contents: funcs 311 / class funcs 8,564 / vtbls 3,186 / globals 149.
+Contents: funcs 311 / class funcs 8,564 / vtbls 3,188 / globals 149.
 Unresolved: 109 vtbls (see the manual queue notes) - they are absent, not wrong.
 
 2026-12-09 live harvest: all 509 entries of `AgentModule::_agents` were recovered from
 their shadow (hooked) vtables; 36 missing agent vtables and 24 verified non-agent vtables
 were added. Two queue entries (`SceneManager`, `ExtraSkeletonLoadResourceHandle`) are now
 confirmed.
+
+2026-12-12 live re-verification added two actionable leftovers whose live objects were
+re-confirmed in the running client: `Common::Lua::LuaState` (`0x142174188`) and
+`Common::Component::Excel::ExcelSheetWaiter` (`0x142442008`).
