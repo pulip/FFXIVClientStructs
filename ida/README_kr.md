@@ -6,7 +6,7 @@ Produced with the Ghidra version-tracking pipeline plus live verification agains
 KR client (see `docs/kr-verification.md`). Use it with `ffxiv_idarename.py` exactly like
 `data.yml`, but for the KR executable only.
 
-Contents: funcs 311 / class funcs 8,564 / vtbls 3,237 / globals 149.
+Contents: funcs 311 / class funcs 8,564 / vtbls 3,304 / globals 149.
 Unresolved: 109 vtbls (see the manual queue notes) - they are absent, not wrong.
 
 2026-12-09 live harvest: all 509 entries of `AgentModule::_agents` were recovered from
@@ -34,3 +34,11 @@ whose .rdata run length equals the global run length, and in every case the
 global ctor is instruction-identical except that it loads the documented global
 EA. Those 39 (CameraBase, Kernel::Device, the Addon*/InfoProxy/Misc batch,
 LuaThread, MacroDecoder, ...) are now filled, with bases mirrored from global.
+
+A second pass paired labeled ctors between the binaries directly: disassemble
+both ctors, normalize (RIP-relative targets and call targets erased), align with
+SequenceMatcher, and take the KR lea target that aligns with the global lea
+loading the documented EA. 67 more classes matched this way (mostly sim 1.0;
+the five low scorers were checked by eye and are instruction-identical in the
+ctor head). Includes the BGCollision Collider family, the Apricot instances,
+the remaining Addon*/Misc modules, and ExcelPage. No EA is claimed twice.

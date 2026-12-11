@@ -1269,7 +1269,9 @@ classes:
     funcs:
       0x1407aac90: ctor
   Component::Text::Localize::NounCh:
-    vtbls: []
+    vtbls:
+    - ea: 0x14218c4c8
+      base: Component::Text::Localize::Noun
     funcs:
       0x1407ab050: ctor
   Component::Text::Localize::NounKo:
@@ -2224,7 +2226,9 @@ classes:
     instances:
     - ea: 0x142accb08
       pointer: true
-    vtbls: []
+    vtbls:
+    - ea: 0x1421a4c80
+      base: Client::Game::ServerRequestCallbackInterface
     funcs:
       0x140b2d390: Initialize
       0x140b2d510: ctor
@@ -2674,7 +2678,8 @@ classes:
       0x141a62bb0: ExecuteReleaseMinion
       0x141a62d70: ExecuteRecallMinion
   Client::Game::MJI::MJIFarmState:
-    vtbls: []
+    vtbls:
+    - ea: 0x14240d460
     funcs:
       0x141a5c850: ctor
       0x141a5c8f0: dtor
@@ -4645,14 +4650,18 @@ classes:
       0x1: AcceptIntersection
     funcs: {}
   Common::Component::BGCollision::ColliderStreamed:
-    vtbls: []
+    vtbls:
+    - ea: 0x142581780
+      base: Common::Component::BGCollision::Collider
     funcs:
       0x1420698a0: ctor
       0x142069a80: Finalizer
       0x14206a270: LoadInProgressAroundPoint
       0x14206a370: AllLoadedAroundPoint
   Common::Component::BGCollision::ColliderBox:
-    vtbls: []
+    vtbls:
+    - ea: 0x142581c48
+      base: Common::Component::BGCollision::Collider
     vfuncs:
       0x18: SweepSphereNonHorizCheckLayer
       0x19: SweepSphereSimpleCheckLayerAndMaterial
@@ -4683,14 +4692,18 @@ classes:
   Common::Component::BGCollision::ColliderBox::RayNonHorizIntersectFunctor2:
     vtbls: []
   Common::Component::BGCollision::ColliderCylinder:
-    vtbls: []
+    vtbls:
+    - ea: 0x142582000
+      base: Common::Component::BGCollision::Collider
     funcs:
       0x14207b8a0: FillResult
       0x14207bca0: RaycastSimple
       0x14207bf20: SweepSphereSimple
       0x14207c290: ctor
   Common::Component::BGCollision::ColliderSphere:
-    vtbls: []
+    vtbls:
+    - ea: 0x1425820f0
+      base: Common::Component::BGCollision::Collider
     vfuncs:
       0x18: SweepSphereNonHorizCheckLayer
       0x19: SweepSphereSimpleCheckLayerAndMaterial
@@ -4703,7 +4716,9 @@ classes:
       0x14207d7a0: FillResult
       0x14207d9c0: ctor
   Common::Component::BGCollision::ColliderPlane:
-    vtbls: []
+    vtbls:
+    - ea: 0x142582218
+      base: Common::Component::BGCollision::Collider
     vfuncs:
       0x18: SweepSphereNonHorizCheckLayer
       0x19: SweepSphereSimpleCheckLayerAndMaterial
@@ -4715,7 +4730,9 @@ classes:
     funcs:
       0x14207fdd0: ctor
   Common::Component::BGCollision::ColliderPlaneTwoSided:
-    vtbls: []
+    vtbls:
+    - ea: 0x142582330
+      base: Common::Component::BGCollision::ColliderPlane
     funcs:
       0x142080e10: ctor
   Common::Component::BGCollision::ColliderPlane::IIntersectFunctor:
@@ -4854,7 +4871,9 @@ classes:
     funcs:
       0x1420819d0: SetSheetName
   Component::Excel::ExcelPage:
-    vtbls: []
+    vtbls:
+    - ea: 0x1425826a8
+      base: Common::Component::Excel::LinkList<Component::Excel::ExcelPage>
     funcs:
       0x14208a3d0: ctor
       0x14208b250: ContainsRowId
@@ -5346,7 +5365,9 @@ classes:
       0x1409812c0: Leave
       0x140981020: InviteToNoviceNetwork
   Client::UI::Info::InfoProxyFreeCompany:
-    vtbls: []
+    vtbls:
+    - ea: 0x14219b440
+      base: Client::UI::Info::InfoProxyInterface
     funcs:
       0x140970f20: ctor
       0x140975ab0: RequestDataForCharacter
@@ -5525,7 +5546,9 @@ classes:
     funcs:
       0x14098d2c0: ctor
   Client::UI::Info::InfoProxyCircleList:
-    vtbls: []
+    vtbls:
+    - ea: 0x14219c228
+      base: Client::UI::Info::InfoProxyInterface
     funcs:
       0x14098e9f0: ctor
   Client::UI::Info::InfoProxyCircle:
@@ -6012,7 +6035,9 @@ classes:
   Client::System::Resource::Handle::ApricotTextureResourceHandleFactory:
     vtbls: []
   Client::System::Resource::Handle::ModelResourceHandle:
-    vtbls: []
+    vtbls:
+    - ea: 0x14214cfb8
+      base: Client::System::Resource::Handle::ResourceHandle
     funcs:
       0x14031d6c0: ctor
       0x14031e410: GetMaterialFileNameBySlot
@@ -6333,7 +6358,9 @@ classes:
       0x0: dtor
       0x1: OnReceivePacket
   Client::Network::PacketDispatcher:
-    vtbls: []
+    vtbls:
+    - ea: 0x142313520
+      base: Client::Network::Protocol::Zone::PacketReceiverCallbackInterface
     funcs:
       0x1418d55e0: ctor
       0x140b2f420: SendEventCompletePacket
@@ -6854,14 +6881,18 @@ classes:
       0x1402272c0: GatherCommands
       0x140223820: AssignThreadContext
   Client::Graphics::Kernel::DeviceWin:
-    vtbls: []
+    vtbls:
+    - ea: 0x14213ec30
+      base: Client::Graphics::Kernel::Device
     funcs:
       0x140220420: ctor
   Client::Graphics::Kernel::DeviceDX11:
     instances:
     - ea: 0x1428f2100
       pointer: true
-    vtbls: []
+    vtbls:
+    - ea: 0x14213ec40
+      base: Client::Graphics::Kernel::DeviceWin
     funcs:
       0x140222c60: ctor
       0x140222d10: Initialize
@@ -7290,7 +7321,9 @@ classes:
     instances:
     - ea: 0x1428f8890
       pointer: true
-    vtbls: []
+    vtbls:
+    - ea: 0x142148a38
+      base: Client::Graphics::Singleton
     funcs:
       0x1402d4ae0: ctor
       0x1402d4ee0: Initialize
@@ -7363,11 +7396,15 @@ classes:
   Apricot::Engine::Instance::SchedulerInstance:
     vtbls: []
   Apricot::Engine::Instance::TimelineInstance:
-    vtbls: []
+    vtbls:
+    - ea: 0x14215b110
+      base: Apricot::Engine::Instance::InstanceBase
     funcs:
       0x1403bcaa0: ctor
   Apricot::Engine::Instance::BinderInstance:
-    vtbls: []
+    vtbls:
+    - ea: 0x14215b358
+      base: Apricot::Engine::Instance::InstanceBase
     funcs:
       0x1403bf810: ctor
   Apricot::Engine::Instance::CameraBinderInstance:
@@ -7377,7 +7414,9 @@ classes:
     funcs:
       0x1403c0190: ctor
   Apricot::Engine::Instance::PointBinderInstance:
-    vtbls: []
+    vtbls:
+    - ea: 0x14215b608
+      base: Apricot::Engine::Instance::BinderInstance
     funcs:
       0x1403c0f40: ctor
   Apricot::Engine::Instance::LinearBinderInstance:
@@ -7417,7 +7456,9 @@ classes:
     - ea: 0x14215c0d0
       base: Apricot::Engine::Instance::InstanceBase
   Apricot::Engine::Instance::ParametricInstance:
-    vtbls: []
+    vtbls:
+    - ea: 0x14215cc10
+      base: Apricot::Engine::Instance::InstanceBase
     funcs:
       0x1403ca9a0: ctor
   Apricot::Engine::Instance::EmitterInstance:
@@ -7463,7 +7504,9 @@ classes:
     funcs:
       0x1403dc660: ctor
   Apricot::Engine::Instance::ParticleInstance:
-    vtbls: []
+    vtbls:
+    - ea: 0x14215d5f0
+      base: Apricot::Engine::Instance::ParametricInstance
     funcs:
       0x1403e0e30: ctor
   Client::Graphics::JobSystem<Apricot::Engine::Core>::JobQueue:
@@ -7509,7 +7552,8 @@ classes:
       0x140390810: Finalizer
       0x1403908d0: SetVfxDataListenner
   Apricot::Engine::Instance::InstanceBase:
-    vtbls: []
+    vtbls:
+    - ea: 0x14215ad98
     funcs:
       0x1403ae640: ctor
       0x1403ae130: ctor2
@@ -7769,7 +7813,9 @@ classes:
     funcs:
       0x140454e70: ctor
   Client::Graphics::Scene::Terrain:
-    vtbls: []
+    vtbls:
+    - ea: 0x142168f08
+      base: Client::Graphics::Scene::DrawObject
     funcs:
       0x14044d9d0: ctor
       0x14044de80: Load
@@ -7838,7 +7884,9 @@ classes:
     instances:
     - ea: 0x1428f9308
       pointer: true
-    vtbls: []
+    vtbls:
+    - ea: 0x1421699d8
+      base: Client::Graphics::Singleton
     funcs:
       0x1404640f0: ctor
       0x140464120: nullsub_1
@@ -8348,7 +8396,9 @@ classes:
     instances:
     - ea: 0x142a97048
       pointer: true
-    vtbls: []
+    vtbls:
+    - ea: 0x142174f88
+      base: Client::System::Framework::Task
     funcs:
       0x1405f4e50: Setup
       0x1405f4eb0: Destroy
@@ -8660,7 +8710,9 @@ classes:
       0x140642410: HideTooltip
       0x1406427d0: DetachTooltipByAddonId
   Component::GUI::AtkAddonControl:
-    vtbls: []
+    vtbls:
+    - ea: 0x14217b530
+      base: Component::GUI::AtkEventTarget
     funcs:
       0x1406e15b0: ctor
       0x1406e1800: Initialize
@@ -9835,7 +9887,8 @@ classes:
     - ea: 0x14217cf30
       base: Client::System::Common::NonCopyable
   Client::LayoutEngine::Environment::LayoutOBSetManager:
-    vtbls: []
+    vtbls:
+    - ea: 0x14217cfc0
     funcs:
       0x140724960: ctor
   Client::LayoutEngine::Layer::LayerManager:
@@ -10354,7 +10407,9 @@ classes:
       0x140784a10: ScreenShotCallback
       0x14078cb00: HandleZoneInitPacket
   Client::UI::Misc::PvpSetModule:
-    vtbls: []
+    vtbls:
+    - ea: 0x142190218
+      base: Client::UI::Misc::UserFileManager::UserFileEvent
     funcs:
       0x140800a20: ctor
   Client::UI::Misc::ItemContextCustomizeModule:
@@ -10365,7 +10420,9 @@ classes:
       0x1407ff450: ctor
       0x1407ff010: ResetAll
   Client::UI::Misc::EmoteHistoryModule:
-    vtbls: []
+    vtbls:
+    - ea: 0x142190290
+      base: Client::UI::Misc::UserFileManager::UserFileEvent
     funcs:
       0x140800c50: ctor
       0x1408010a0: AddToHistory
@@ -10376,7 +10433,9 @@ classes:
       0x140801750: IsUnseen
       0x1408017a0: SetSeen
   Client::UI::Misc::MinionListModule:
-    vtbls: []
+    vtbls:
+    - ea: 0x142190308
+      base: Client::UI::Misc::UserFileManager::UserFileEvent
     funcs:
       0x140801ab0: ctor
       0x140801d80: GetUnseenCompanionsPtrById
@@ -10390,7 +10449,9 @@ classes:
       0x1408020a0: HasAnyFavorites
       0x1408020c0: HasFreeFavoriteSlots
   Client::UI::Misc::MountListModule:
-    vtbls: []
+    vtbls:
+    - ea: 0x142190380
+      base: Client::UI::Misc::UserFileManager::UserFileEvent
     funcs:
       0x1408021d0: ctor
       0x1408024a0: GetUnseenMountPtrById
@@ -10439,7 +10500,9 @@ classes:
     funcs:
       0x140805eb0: ctor
   Client::UI::Misc::AchievementListModule:
-    vtbls: []
+    vtbls:
+    - ea: 0x1421904e8
+      base: Client::UI::Misc::UserFileManager::UserFileEvent
     funcs:
       0x140807a70: ctor
       0x140807cd0: UpdateWatchlistCount
@@ -10448,7 +10511,9 @@ classes:
       0x140807f30: IsOnWatchlist
       0x140807f60: IsWatchlistFull
   Client::UI::Misc::GroupPoseModule:
-    vtbls: []
+    vtbls:
+    - ea: 0x142190560
+      base: Client::UI::Misc::UserFileManager::UserFileEvent
     funcs:
       0x140807ff0: ctor
       0x140808240: SaveCameraSettings
@@ -10460,11 +10525,15 @@ classes:
     funcs:
       0x140808440: ctor
   Client::UI::Misc::MycNoteModule:
-    vtbls: []
+    vtbls:
+    - ea: 0x1421906c8
+      base: Client::UI::Misc::UserFileManager::UserFileEvent
     funcs:
       0x1408091f0: ctor
   Client::UI::Misc::OrnamentListModule:
-    vtbls: []
+    vtbls:
+    - ea: 0x142190740
+      base: Client::UI::Misc::UserFileManager::UserFileEvent
     funcs:
       0x140809930: ctor
       0x140809b00: AddUnseenOrnament
@@ -10482,11 +10551,15 @@ classes:
       0x14080a5a0: GetItemSetItemData
       0x14080a6b0: EnsureData
   Client::UI::Misc::GroupPoseStampModule:
-    vtbls: []
+    vtbls:
+    - ea: 0x142190830
+      base: Client::UI::Misc::UserFileManager::UserFileEvent
     funcs:
       0x14080a7a0: ctor
   Client::UI::Misc::McAggreModule:
-    vtbls: []
+    vtbls:
+    - ea: 0x14218fa38
+      base: Client::UI::Misc::UserFileManager::UserFileEvent
     funcs:
       0x1407d8800: ctor
   Client::UI::Misc::AdventureNoteModule:
@@ -10501,18 +10574,24 @@ classes:
       0x14080ce30: IsAdventureNoteUnseen
       0x14080ce70: SetAutomaticallyDisplayRecord
   Client::UI::Misc::AkatsukiNoteModule:
-    vtbls: []
+    vtbls:
+    - ea: 0x142190998
+      base: Client::UI::Misc::UserFileManager::UserFileEvent
     funcs:
       0x14080ced0: ctor
       0x14080d0e0: SetUnseenAkatsukiNoteSubEntry
       0x14080d140: SetAkatsukiNoteSeen
       0x14080d190: IsAkatsukiNoteUnseen
   Client::UI::Misc::VVDNotebookModule:
-    vtbls: []
+    vtbls:
+    - ea: 0x142190a10
+      base: Client::UI::Misc::UserFileManager::UserFileEvent
     funcs:
       0x14080d1c0: ctor
   Client::UI::Misc::VVDActionModule:
-    vtbls: []
+    vtbls:
+    - ea: 0x142190a88
+      base: Client::UI::Misc::UserFileManager::UserFileEvent
     funcs:
       0x14080d760: ctor
   Client::UI::Misc::TofuModule:
@@ -10610,15 +10689,21 @@ classes:
     funcs:
       0x140810dd0: ctor
   Client::UI::Misc::ReadyCheckModule:
-    vtbls: []
+    vtbls:
+    - ea: 0x142190ce0
+      base: Client::UI::Misc::UserFileManager::UserFileEvent
     funcs:
       0x140811850: ctor
   Client::UI::Misc::PartyRoleListModule:
-    vtbls: []
+    vtbls:
+    - ea: 0x142190d58
+      base: Client::UI::Misc::UserFileManager::UserFileEvent
     funcs:
       0x140813240: ctor
   Client::UI::Misc::CatalogSearchBookmarkModule:
-    vtbls: []
+    vtbls:
+    - ea: 0x142190dd0
+      base: Client::UI::Misc::UserFileManager::UserFileEvent
     funcs:
       0x140813640: ctor
       0x140813490: AddToWishlist
@@ -10626,15 +10711,21 @@ classes:
       0x1408135c0: IsOnWishlist
       0x1408135f0: GetWishlistItemByIndex
   Client::UI::Misc::DescriptionModule:
-    vtbls: []
+    vtbls:
+    - ea: 0x142190e48
+      base: Client::UI::Misc::UserFileManager::UserFileEvent
     funcs:
       0x140813940: ctor
   Client::UI::Misc::MJICraftworksPresetModule:
-    vtbls: []
+    vtbls:
+    - ea: 0x142190ec0
+      base: Client::UI::Misc::UserFileManager::UserFileEvent
     funcs:
       0x140813b40: ctor
   Client::UI::Misc::PerformanceModule:
-    vtbls: []
+    vtbls:
+    - ea: 0x142190f38
+      base: Client::UI::Misc::UserFileManager::UserFileEvent
     funcs:
       0x140814020: ctor
       0x140813df0: GetAssignAllNotesToKeyboard
@@ -10674,13 +10765,17 @@ classes:
     funcs:
       0x140815070: ctor
   Client::UI::Misc::MKDSupportJobNoteModule:
-    vtbls: []
+    vtbls:
+    - ea: 0x1421910a0
+      base: Client::UI::Misc::UserFileManager::UserFileEvent
     funcs:
       0x140815b70: ctor
       0x140815cd0: AddSeenSupportJob
       0x140815e60: IsSupportJobSeen
   Client::UI::Misc::GlassesModule:
-    vtbls: []
+    vtbls:
+    - ea: 0x142191190
+      base: Client::UI::Misc::UserFileManager::UserFileEvent
     funcs:
       0x140817220: ctor
       0x140817410: AddUnseenGlassesStyle
@@ -11358,7 +11453,9 @@ classes:
       0x1409c37b0: ctor
       0x1409c37d0: Finalizer
   Client::UI::Misc::GoldSaucerModule:
-    vtbls: []
+    vtbls:
+    - ea: 0x14218fbb8
+      base: Client::UI::Misc::UserFileManager::UserFileEvent
     funcs:
       0x1407def60: ctor
       0x1407df970: SetDeckName
@@ -11404,7 +11501,9 @@ classes:
       0x1407f86c0: GetUIFlag
       0x1407f86e0: SetUIFlag
   Client::UI::Misc::RecipeFavoriteModule:
-    vtbls: []
+    vtbls:
+    - ea: 0x14218ff38
+      base: Client::UI::Misc::UserFileManager::UserFileEvent
     funcs:
       0x1407f8710: ctor
       0x1407f8930: IsFavorited
@@ -11754,7 +11853,8 @@ classes:
       0x1406061c0: GetCurrentActionTimelineTimestamp
       0x140606be0: SetSlotTimeline
   Client::Game::Control::TimelineTransitController:
-    vtbls: []
+    vtbls:
+    - ea: 0x142175c88
     funcs:
       0x1406075e0: ctor
   Client::Game::Control::EmoteController:
@@ -14394,7 +14494,9 @@ classes:
     vfuncs:
       0x0: dtor
   Client::UI::Agent::AgentEmj::EmjGame:
-    vtbls: []
+    vtbls:
+    - ea: 0x1421fba78
+      base: Client::UI::Agent::AgentEmj::EmjGameInterface
     funcs:
       0x141100020: ctor
       0x141103830: GetEmjAddonText
@@ -19263,13 +19365,17 @@ classes:
     - ea: 0x1421b5150
       base: Client::Game::InstanceContent::PublicContentDirector
   Client::Game::InstanceContent::DynamicEventContainer:
-    vtbls: []
+    vtbls:
+    - ea: 0x1422d22a0
+      base: Client::Game::InstanceContent::ContentSheetWaiterInterface
     funcs:
       0x141785f30: ctor
       0x141785440: GetInstance
       0x1417857a0: GetCurrentEvent
   Client::Game::InstanceContent::DynamicEvent:
-    vtbls: []
+    vtbls:
+    - ea: 0x1424337b0
+      base: Common::Component::Excel::ExcelSheetWaiter
     funcs:
       0x141ab80e0: ctor
       0x141ab8270: Finalizer
@@ -20100,7 +20206,9 @@ classes:
     funcs:
       0x14131e2d0: ctor
   Client::UI::AddonActionMenuReplaceList:
-    vtbls: []
+    vtbls:
+    - ea: 0x1422446f8
+      base: Component::GUI::AtkUnitBase
     funcs:
       0x14131ecc0: ctor
   Client::UI::AddonConfig: null
@@ -22274,7 +22382,9 @@ classes:
     funcs:
       0x141253520: ctor
   Client::UI::AddonContentsFinderMenu:
-    vtbls: []
+    vtbls:
+    - ea: 0x1422253a8
+      base: Component::GUI::AtkUnitBase
     funcs:
       0x1411ebc10: ctor
   Client::UI::AddonGcArmyMemberList:
@@ -22397,7 +22507,9 @@ classes:
     funcs:
       0x1413a4420: ctor
   Client::UI::AddonDeepDungeonStatus:
-    vtbls: []
+    vtbls:
+    - ea: 0x142255f08
+      base: Component::GUI::AtkUnitBase
     funcs:
       0x1413a7d50: ctor
   Client::UI::AddonDeepDungeonSaveData:
@@ -23064,7 +23176,9 @@ classes:
     funcs:
       0x141355da0: ctor
   Client::UI::AddonInventoryBuddy:
-    vtbls: []
+    vtbls:
+    - ea: 0x14224e288
+      base: Component::GUI::AtkUnitBase
     funcs:
       0x14136cb90: ctor
       0x14136e670: SetTab
@@ -23799,7 +23913,9 @@ classes:
     funcs:
       0x14140d6b0: ctor
   Client::UI::AddonHWDGathererInspectionItemCount:
-    vtbls: []
+    vtbls:
+    - ea: 0x142263140
+      base: Component::GUI::AtkUnitBase
     funcs:
       0x14140e640: ctor
   Client::UI::AddonHWDMonument:
@@ -26429,7 +26545,9 @@ classes:
       0x1418a7890: ctor
       0x140790000: WorldToViewportPoint
   Client::Game::LowCutCamera:
-    vtbls: []
+    vtbls:
+    - ea: 0x1422e13b8
+      base: Client::Game::CameraBase
     funcs:
       0x1418ab610: ctor
   Client::Game::LobbyCamera:
@@ -26481,7 +26599,9 @@ classes:
     instances:
     - ea: 0x142a911e8
       pointer: true
-    vtbls: []
+    vtbls:
+    - ea: 0x1422d8da8
+      base: Client::Graphics::Singleton
     funcs:
       0x1417f3570: ctor
       0x1417f3700: Initialize
@@ -26723,7 +26843,9 @@ classes:
   Client::System::Scheduler::Resource::SchedulerResource::ResourceName:
     vtbls: []
   Client::System::Scheduler::Resource::SchedulerResource:
-    vtbls: []
+    vtbls:
+    - ea: 0x1424414a0
+      base: Client::System::Scheduler::Base::LinkList<Client::System::Scheduler::Resource::SchedulerResource>
     funcs:
       0x141bf8180: ctor
       0x141bf86d0: GetResourceData
@@ -27327,7 +27449,9 @@ classes:
     funcs:
       0x141c8a0e0: ctor
   Client::Graphics::Physics::CollisionEllipsoid:
-    vtbls: []
+    vtbls:
+    - ea: 0x14243f0c0
+      base: Client::Graphics::Physics::CollisionBase
     funcs:
       0x141bdde40: ctor
   Client::Graphics::Physics::CollisionPlane:
@@ -27355,7 +27479,9 @@ classes:
     funcs:
       0x141be02e0: ctor
   Client::Graphics::Physics::CollisionCapsule:
-    vtbls: []
+    vtbls:
+    - ea: 0x14243ef08
+      base: Client::Graphics::Physics::CollisionBase
     funcs:
       0x141bdb030: ctor
   Client::Graphics::Physics::ConstraintBase:
@@ -27374,11 +27500,15 @@ classes:
     funcs:
       0x141c30330: ctor
   Client::Graphics::Physics::ConstraintPin:
-    vtbls: []
+    vtbls:
+    - ea: 0x142445360
+      base: Client::Graphics::Physics::ConstraintBase
     funcs:
       0x141c30790: ctor
   Client::Graphics::Physics::ConstraintSpring:
-    vtbls: []
+    vtbls:
+    - ea: 0x142445388
+      base: Client::Graphics::Physics::ConstraintBase
     funcs:
       0x141c30980: ctor
   hkArrayUtil:
