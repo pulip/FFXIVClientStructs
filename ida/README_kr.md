@@ -7,7 +7,11 @@ KR client (see `docs/kr-verification.md`). Use it with `ffxiv_idarename.py` exac
 `data.yml`, but for the KR executable only.
 
 Contents: funcs 311 / class funcs 8,564 / vtbls 3,310 / globals 149.
-Unresolved: 109 vtbls (see the manual queue notes) - they are absent, not wrong.
+Unresolved: 95 manual-queue lines remain (67 window/shared-run/bad-EA classes
+plus 28 triage-suspect function names). They are absent, not wrong. Beyond the
+queue, 380 KR classes whose global counterpart has a vtable still have none
+here - mostly Addon* and other classes whose KR ctor/vfuncs were never mapped,
+so neither the live harvest nor ctor alignment can reach them yet.
 
 2026-12-09 live harvest: all 509 entries of `AgentModule::_agents` were recovered from
 their shadow (hooked) vtables; 36 missing agent vtables and 24 verified non-agent vtables
