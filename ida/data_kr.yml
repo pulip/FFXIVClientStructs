@@ -4305,7 +4305,8 @@ classes:
       0x1400d6130: GetProgramName
       0x1400dfce0: GetServerTime
   Common::Component::Excel::ExcelSheetWaiter:
-    vtbls: []
+    vtbls:
+    - ea: 0x142442008
     funcs:
       0x142089680: ctor_From
       0x142089770: ctor
@@ -7841,7 +7842,8 @@ classes:
     funcs:
       0x1405e4930: ctor
   Common::Lua::LuaState:
-    vtbls: []
+    vtbls:
+    - ea: 0x142174188
     vfuncs:
       0x0: dtor
     funcs:
