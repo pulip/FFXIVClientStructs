@@ -315,7 +315,10 @@ migration chain (2347 classes, 297 surviving to 5.0) loses classes at
 the same epoch boundaries as KR, and the global full signature matrix
 tracks KR hit counts within ~10 patterns per version - signatures are
 region-agnostic and driven by codegen epoch, not region. TextService's
-pre-7.0 size remains unverified in both regions (similarity ~0.5).
+size divergence is pinpointed: both regions pass 0x20 at 5.01/6.0/6.58
+(similarity-matched tables), global slot0 already passes 0x30 at 7.0
+while KR stays 0x20 through 7.58 - the -0x10 TextService difference
+originates in global 7.0 growing the struct, not in a KR-side shift.
 Era-specific upstream `data.yml` snapshots (git history from 5.45 on)
 confirm the counts differ by era - 510 classes at 5.58/6.0 (partial
 ymls), 2006 at 6.58, 2115 at 7.0, 3139 at 7.35, 3564 current - mixing
