@@ -18,8 +18,8 @@ globals:
   5418346312: g_SQEX::CDev::Engine::Sd::Driver::RootSound_IgnorePlayerCategoryVolume
   5403461984: g_NumberArraySizes
   5403462512: g_StringArraySizes
-  0x142136e48: g_ExtendArraySizes
-  0x142189780: g_HUDScaleTable
+  5403463376: g_ExtendArraySizes
+  5403806104: g_HUDScaleTable
   0x1428b2380: g_ClientInstanceLimit
   0x14289d9a0: g_EmptyUtf8String
   0x1428a1410: g_WindowStyle
@@ -38,14 +38,14 @@ globals:
   0x142906cf8: g_stdout
   0x1428f1b90: g_ffxiv_dx11_module
   0x1428f91f0: g_XInputWrapper_Library
-  0x14290ddf8: g_XInputWrapper_GetVersion
-  0x14290de00: g_XInputWrapper_Enable
-  0x14290de08: g_XInputWrapper_GetState
-  0x14290de10: g_XInputWrapper_SetState
-  0x14290df18: g_ThreadLocalPerformanceFrequency
-  0x14290df28: g_FrameCountAccum
-  0x14290df2c: g_FrameTimeAccum
-  0x14290e040: g_OSVersion
+  5411672568: g_XInputWrapper_GetVersion
+  5411672576: g_XInputWrapper_Enable
+  5411672584: g_XInputWrapper_GetState
+  5411672592: g_XInputWrapper_SetState
+  5411672856: g_ThreadLocalPerformanceFrequency
+  5411672872: g_FrameCountAccum
+  5411672876: g_FrameTimeAccum
+  5411673152: g_OSVersion
   0x1428fade0: g_NameplateColors
   0x1428fb328: g_Client::Graphics::Kernel::Notifier_ListHead
   0x1428fb330: g_Client::Graphics::Kernel::Notifier_PreviousBufferIndex
@@ -69,11 +69,11 @@ globals:
   0x142aa2b08: g_Client::Game::Control::Control_LocalPlayerEntityId
   0x142aa2b10: g_Client::Game::Control::Control_LocalPlayer
   0x142ab19e0: g_NounPlaceholder_n
-  0x142ac6870: g_NounPlaceholder_a
-  0x142ac68e0: g_NounPlaceholder_p
-  0x142ac6950: g_NounPlaceholder_pa
-  0x142ac69c0: g_NounPlaceholder_t
-  0x142ae07f0: g_LastTextCommand
+  5413477168: g_NounPlaceholder_a
+  5413477056: g_NounPlaceholder_p
+  5413476720: g_NounPlaceholder_pa
+  5413476944: g_NounPlaceholder_t
+  5413583856: g_LastTextCommand
   0x1428ac760: g_Client::Game::Character::CharacterManager_BattleCharaMemoryPtr
   0x1428ac770: g_Client::Game::Character::CharacterManager_CompanionMemoryPtr
   0x142acf02c: g_Client::Game::UI::Chain.MaxTime
@@ -99,16 +99,16 @@ globals:
   0x142ae2051: g_Client::Game::UI::ContentsFinder::UnrestrictedParty
   0x142ae2052: g_Client::Game::UI::ContentsFinder::MinimalIL
   0x142ae2053: g_Client::Game::UI::ContentsFinder::SilenceEcho
-  0x142af6c44: g_Client::Game::UI::ContentsFinder::ExplorerMode
-  0x142af6c45: g_Client::Game::UI::ContentsFinder::LevelSync
-  0x142af6c46: g_Client::Game::UI::ContentsFinder::LimitedLevelingRoulette
-  0x142afd1f4: g_Client::Game::UI::UnlockLinks
+  5413675092: g_Client::Game::UI::ContentsFinder::ExplorerMode
+  5413675093: g_Client::Game::UI::ContentsFinder::LevelSync
+  5413675094: g_Client::Game::UI::ContentsFinder::LimitedLevelingRoulette
+  5413701124: g_Client::Game::UI::UnlockLinks
   0x142ae8660: g_Client::Game::UI::UnlockedAetherytes
   0x142ae867e: g_Client::Game::UI::UnlockedHowTos
   5413701284: g_Client::Game::UI::UnlockedCompanions
   0x142ae86ef: g_Client::Game::UI::ChocoboTaxiStands
   0x142ae86fb: g_Client::Game::UI::SeenCutscenes
-  0x142afd3a3: g_Client::Game::UI::UnlockedTripleTriadCards
+  5413701555: g_Client::Game::UI::UnlockedTripleTriadCards
   0x142ae87f0: g_Client::Game::UI::UnlockedTripleTriadCardsCount
   0x142acdbbc: g_Client::Game::QuestManager::MapMarkersReceived
   0x142acdbbd: g_Client::Game::QuestManager::CompletedQuestsReceived
@@ -123,7 +123,7 @@ globals:
   0x1428ab298: g_Component::SteamApi::InterfaceContext::ISteamUser
   0x1428ab2e0: g_Component::SteamApi::InterfaceContext::ISteamApps
   0x1428ab2c8: g_Component::SteamApi::InterfaceContext::ISteamUtils
-  0x142aa5eb4: g_InvSqrt3
+  5413343924: g_InvSqrt3
   0x1428d73e8: g_OodleNew
   0x1428d73f0: g_OodleDelete
   0x1428d7400: g_OodlePrintf
@@ -141,7 +141,7 @@ globals:
   0x142f61ff8: ?hkMonitorStream__m_instance@@3V?$hkThreadLocalData@PEAVhkMonitorStream@@@@A
   0x142f64160: ?hkMeshShapeClass@@3VhkClass@@B
   5418404496: ?hkSkinnedRefMeshShapeClass@@3VhkClass@@B
-  0x142f7b160: ?hkRootLevelContainerClass@@3VhkClass@@B
+  5418349392: ?hkRootLevelContainerClass@@3VhkClass@@B
   0x142f666c0: ?s_instance@?$hkSingleton@VhkBuiltinTypeRegistry@@@@2PEAVhkBuiltinTypeRegistry@@EA
   0x142f66710: ?s_instance@?$hkSingleton@VhkSerializeDeprecated@@@@2PEAVhkSerializeDeprecated@@EA
   0x142f7ecd8: ?s_instance@?$hkSingleton@VhkVtableClassRegistry@@@@2PEAVhkVtableClassRegistry@@EA
