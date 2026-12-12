@@ -3,7 +3,7 @@
 KR client (2026.11.25.0000.0000) port of `data.yml`.
 
 Produced with the Ghidra version-tracking pipeline plus live verification against the running
-KR client (see `docs/kr-verification.md`). Use it with `ffxiv_idarename.py` exactly like
+KR client. Use it with `ffxiv_idarename.py` exactly like
 `data.yml`, but for the KR executable only.
 
 Contents: funcs 311 / class funcs 8,564 / vtbls 3,774 / globals 149.
@@ -31,7 +31,11 @@ Same day, static ctor evidence resolved `Client::Game::Object::GameObject`
 with dtor-delete sizes 0x80,0x88,0x88,0x88,0x88,0x90,0x90,0x88,0x88,0x88,0x88,
 identical in sequence to global, matching the FCS struct sizes; the live
 LuaPc object (vptr `0x1421AE768`, LuaState* field at +0x78) confirms the order.
-Two pairs in the run have no FCS class in either yml and stay unnamed.
+Two pairs in the run match the FCS `LuaCharacter`/`LuaNpc` structs (both 0x88)
+but have no entry in either yml; their ctors/dtors are exact clones in both
+binaries (normalized comparison similarity 1.000), so only TU order
+(LuaActor -> LuaCharacter -> LuaNpc) supports the assignment and they stay
+unnamed in the yml.
 
 Also same day: a ctor-LEA sweep over every class whose KR vtbls were empty but
 whose ctor is already labeled in KR yml. For each, the KR ctor must load the
@@ -70,7 +74,8 @@ Initialize registration sequence, Footprint/Raindrop Renderer). Live
 cross-check: the JobGaugeManager instance's current-gauge vptr read live is
 the already-mapped WhiteMageGauge EA, sitting at the exact 0x70 stride between
 the Bard and Machinist candidates. 324 tables added this pass; no EA claimed
-twice. Held out as probable but unproven: JobListTaskPtrArray#1, InfoProxyPageInterface.
+twice. (The JobListTaskPtrArray#1 and InfoProxyPageInterface candidates from
+this pass were both resolved later - see the IDA pass below.)
 
 IDA xref/decompile pass (same day, KR i64): dtor-reset patterns confirmed
 LobbyRequestCallback (derived dtor resets [a1] to it after member dtors);
@@ -90,10 +95,12 @@ at 0x14210F3B8), JobListArgArray and ExdModuleResourceHandle entry order
 swapped, ColliderMesh entry order scrambled, and the HousingObject family
 were each shifted by one class in the ctor chain (primaries/secondaries
 reassigned from the four ctor stores; base mismatches vs global now 0).
-Rejected by IDA evidence: InfoProxyPageInterface candidate (entries duplicate
-InfoProxyInterface's tail, zero xrefs - held out), JobListTaskPtrArray#1
-candidate (that slot is unreferenced; the real missing entry was the
-Interface table). Unexplained live tables 0x14213EB50 (ConstantBuffer +0x38
+Rejected by IDA evidence: JobListTaskPtrArray#1 candidate (that slot is
+unreferenced; the real missing entry was the Interface table at
+`0x14210F3B8`). InfoProxyPageInterface was initially held out for the same
+reason (zero xrefs), but later confirmed by entry-pattern identity with the
+global table (purecall slots at identical positions over 16 slots, like the
+Apricot listeners) and applied at `0x14219A9E0`. Unexplained live tables 0x14213EB50 (ConstantBuffer +0x38
 subobject, lea'd in its ctor) and CrossRealm secondary 0x14219B7A0 have no
 global counterpart entry and stay unfiled. Unnamed agents: all 15 have
 AddonId 0 live (addon-less agents); only Agent225's vfuncs reference a
@@ -159,3 +166,36 @@ NpcRepairCallback via its .data singleton referenced by
 EventSceneModuleUsualImpl.NpcRepair (backward-exact spacing from
 TalkCallback), FixedList/List<CoreSourceVoice/SubmixVoice> via consecutive
 1-slot table grid after SeadObject.
+
+Secondary-table parity (same day): the 28 net entries global lists but KR
+lacked were resolved from KR ctor stores (PadDevice x2, EnvironmentManager,
+JobListNoArg, RenderTargetManager, AtkAddonControl, UIModule x3,
+PacketDispatcher, AgentHousingGuestBook, InstanceContentDirector,
+Companion, CutsceneCharacter, CompletionModule x2, FaithReverb, Stringendo,
+SimpleFilter, BattleChara, and MJILivelyActor, all typically the +416
+CharacterData secondary or the +8/+16/+24 subobject stores), from dtor reset
+sequences (ResourceManager DebugInterface/ResourceEventListener,
+NetworkModulePacketReceiverCallback x2), and from ctor stores
+(OutdoorObjectLayoutInstance HousingEventListener at +48). ExdEnvironment's
+ResourceInterface entry was also corrected by 8 bytes (0x142174970 ->
+0x142174968, it pointed mid-table). Result: 3,774 entries = global 3,774,
+per-class counts identical, base mismatches 0. The suspected JobList gap at
+0x14210F408 dissolved on inspection: it is the interior of the
+JobListArgArray Interface table.
+
+Unnamed agents follow-up: all 15 are addon-less (AddonId 0 confirmed live and
+by call). Associations found via GetAgentByInternalId caller analysis and TU
+neighborhoods: 288=ManeuversHud-related, 295=EurekaElementalHud-related,
+311+291 and 329/330=Emj/TripleTriad TU, 349=JobHudNotice/LeveQuest,
+398=chat-log/KTG-related, 400=KTG TU, 435=MJIBuildingMove TU,
+144=Retainer TU, 225=beginner-chat TU (between AgentBeginnerChatList and
+AgentBeginnerChatInvite), 259=PvPMap TU. Live Show() calls are not usable for
+identification because the KR shadow-vtable hooks distort vcall results.
+Identities remain unproven; addresses are in kr_agent_vtbl_discoveries.json.
+
+Language enums: the CN slots at 4/5 and Korean at 6 were verified against
+both binaries (identical language-index -> CRT-locale switch:
+0=Japanese, 1=English, 2=German, 3=French, 4/5=Chinese, >=6 default) and
+against the live KR client (SystemConfig Language config value = 6), so
+SocialMemberLanguage/SelectedLanguages bit numbering (Korean = 6 / 1<<6)
+matches QueuePackets.Language and the other Language enums.
