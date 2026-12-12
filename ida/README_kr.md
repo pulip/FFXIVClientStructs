@@ -319,7 +319,13 @@ head hashes against each representative patch gives a stepwise curve -
 6.4, 150 by 7.0, 333 by 7.2, 488 by 7.3, 515 by 7.4, 537 by 7.5, 547 by
 7.58; most epoch-boundary jumps are codegen unlocks, not introductions
 (the separately verified introductions remain 288/295 at KR 7.3, the KTG
-family at KR 7.5, and 398 at KR 7.58).
+family at KR 7.5, and 398 at KR 7.58). Per-rep string diffs (5.01-7.58)
+show the usual hotfix churn (~100 strings) vs major-patch additions
+(~1000), with spikes at 7.0 (+6836, Dawntrail graphics) and 7.3
+(+2543, coinciding with the codegen hash change); the only new
+`/command` strings after 5.01 are the DC-travel commands at 6.0, and
+the KTG screen-text strings (_KTGStart/_KTGGameover/_KTGWave/...)
+cluster at 7.56-7.58, matching Agent398's appearance.
 
 Notifier-family leftover `0x14213E900` resolved cross-binary: it is the
 primary table (secondary at +0x20, `0x14213E928`) of a 0x98-byte Kernel
