@@ -294,6 +294,21 @@ indistinguishable by slot hashes. TextService's KR size 0x20 is also
 confirmed at KR 7.0 (scalar deleting dtor passes 0x20); pre-7.0 the
 dtor hash differs and the size there is unverified.
 
+Broad-history extracts (same full collection): PE linker version is
+14.0 for all 5.01-6.58 reps and 14.29 from 7.0 on, marking the toolchain
+epoch behind most codegen drift. The seven both-firing KR signatures
+(see the KR sig-fix log) hit zero times in every 5.x/6.x rep and enter
+staggered: IsInDifferentRegion/ExecuteMacro from 7.0, QueueRoulette/
+SetGlobalTempEntity1 from 7.3 (also where the Lua dtor codegen hash
+changes), HandleTofuConfirmationPacket/AtkResNode.IsVisible from 7.4,
+AtkComponentDropDownList.VirtualTable from 7.5; all fire exactly once
+from 7.5 through 7.58 on KR and on current global. Distinct printable
+strings (>=8 chars) per major rep: 5.01=15688, 6.0=16407, 7.0=18770,
+7.58=20176. Byte-pattern searches for the AtkModule/RaptureAtkModule
+-0x10 layout divergence gave no discriminating signal; its origin
+patch remains undetermined. Per-version tables are in the local KR
+notes (`global/kr_patch_history.md`).
+
 Notifier-family leftover `0x14213E900` resolved cross-binary: it is the
 primary table (secondary at +0x20, `0x14213E928`) of a 0x98-byte Kernel
 Resource subclass whose ctor (`0x14021DDD0`, sole lea site for both
