@@ -323,7 +323,12 @@ genuine additions with FCS discovery completeness and renames
 (86 era-only names at 6.58). Build-matched era ymls validate the
 global chain at 94-99% EA agreement; mismatched builds score ~0%
 because hotfix relinks shift every EA, so era comparisons must match
-the exe build date in the yml `version:` header. Distinct printable
+the exe build date in the yml `version:` header. The full era timeline
+(data.yml exists from 5.45 on; class counts 310 at 5.45 rising to 3564
+at 7.58, with jumps at 6.21/6.51/6.58/7.3 that are mostly FCS discovery
+completeness) is in the local KR notes. Same-version KR/global string
+sets are ~99% identical; differences are extraction-boundary variants,
+with no KR-only content strings beyond /pvpteam at 6.58. Distinct printable
 strings (>=8 chars) per major rep: 5.01=15688, 6.0=16407, 7.0=18770,
 7.58=20176. Byte-pattern searches for the AtkModule/RaptureAtkModule
 -0x10 layout divergence gave no discriminating signal; its origin
