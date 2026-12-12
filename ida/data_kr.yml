@@ -18916,7 +18916,7 @@ classes:
       0x1419afc20: OnFinishCutscene
   Client::Game::InstanceContent::InstanceContentGuildOrderDirector:
     vtbls:
-    - ea: 0x14242b850
+    - ea: 0x142362558
       base: Client::Game::InstanceContent::InstanceContentDirector
     funcs:
       0x1419b51e0: ctor
@@ -18946,33 +18946,33 @@ classes:
       0x1419d0a30: ctor
   Client::Game::InstanceContent::InstanceContentRivalWingDirector:
     vtbls:
-    - ea: 0x1423d2250
+    - ea: 0x1423c84c8
       base: Client::Game::InstanceContent::InstanceContentPvpDirector
     funcs:
       0x141a1a700: ctor
   Client::Game::InstanceContent::InstanceContentRaidCrystalTower001:
     vtbls:
-    - ea: 0x1424081c0
+    - ea: 0x142356bf8
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentRaidCrystalTower002:
     vtbls:
-    - ea: 0x1424074e8
+    - ea: 0x1423579f0
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentRaidWorldOfDarkness:
     vtbls:
-    - ea: 0x142406810
+    - ea: 0x142358840
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentRaidSeaBahamut001:
     vtbls:
-    - ea: 0x1424040f0
+    - ea: 0x1423596b8
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentRaidSeaBahamut002:
     vtbls:
-    - ea: 0x142403400
+    - ea: 0x14235a3d0
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentRaidSeaBahamut003:
     vtbls:
-    - ea: 0x142402728
+    - ea: 0x14235b0b8
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentRaidSeaBahamut004:
     vtbls:
@@ -18980,293 +18980,293 @@ classes:
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentRaidSeaBahamut005:
     vtbls:
-    - ea: 0x142401a38
+    - ea: 0x14235caa8
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentRaidForestBahamut001:
     vtbls:
-    - ea: 0x142400d60
+    - ea: 0x14235d790
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentRaidForestBahamut002:
     vtbls:
-    - ea: 0x142400088
+    - ea: 0x14235e480
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentRaidForestBahamut003:
     vtbls:
-    - ea: 0x1423ff360
+    - ea: 0x14235f178
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentRaidForestBahamut004:
     vtbls:
-    - ea: 0x1423fe678
+    - ea: 0x14235fe68
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentRaidFinalBahamut001:
     vtbls:
-    - ea: 0x1423fd990
+    - ea: 0x14236e360
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentRaidFinalBahamut002:
     vtbls:
-    - ea: 0x1423fcc08
+    - ea: 0x14236f050
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentRaidFinalBahamut003:
     vtbls:
-    - ea: 0x1423fbee8
+    - ea: 0x14236fd40
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentRaidFinalBahamut004:
     vtbls:
-    - ea: 0x1423fb1a8
+    - ea: 0x142370a28
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentRaidForestBahamut001Hard:
     vtbls:
-    - ea: 0x1423fa480
+    - ea: 0x14236afa0
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentRaidForestBahamut002Hard:
     vtbls:
-    - ea: 0x1423f9718
+    - ea: 0x14236bc90
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentRaidForestBahamut003Hard:
     vtbls:
-    - ea: 0x1423f89f0
+    - ea: 0x14236c988
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentRaidForestBahamut004Hard:
     vtbls:
-    - ea: 0x1423f7cb8
+    - ea: 0x14236d678
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentRaidVoidArk:
     vtbls:
-    - ea: 0x1423f6f28
+    - ea: 0x1423771f8
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentRaidWeepingCityOfMhach:
     vtbls:
-    - ea: 0x1423f61f0
+    - ea: 0x142378018
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentRaidDunScaith:
     vtbls:
-    - ea: 0x1423f5438
+    - ea: 0x142378de0
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentRaidAlexanderFather001:
     vtbls:
-    - ea: 0x1423f4730
+    - ea: 0x142371710
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentRaidAlexanderFather002:
     vtbls:
-    - ea: 0x1423f38f8
+    - ea: 0x142373118
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentRaidAlexanderFather003:
     vtbls:
-    - ea: 0x1423f2ba0
+    - ea: 0x142374b08
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentRaidAlexanderFather004:
     vtbls:
-    - ea: 0x1423f10c0
+    - ea: 0x1423764f0
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentRaidAlexanderSon001:
     vtbls:
-    - ea: 0x1423f03b0
+    - ea: 0x142379bc0
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentRaidAlexanderSon002:
     vtbls:
-    - ea: 0x1423ef6b0
+    - ea: 0x14237b600
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentRaidAlexanderSon003:
     vtbls:
-    - ea: 0x1423ee9b0
+    - ea: 0x14237cfe8
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentRaidAlexanderSon004:
     vtbls:
-    - ea: 0x1423edbd0
+    - ea: 0x14237e9d8
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentRaidAlexanderCreator001:
     vtbls:
-    - ea: 0x1423ecef8
+    - ea: 0x142380398
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentRaidAlexanderCreator002:
     vtbls:
-    - ea: 0x1423ec220
+    - ea: 0x142381160
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentRaidAlexanderCreator003:
     vtbls:
-    - ea: 0x1423eb500
+    - ea: 0x142382c40
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentRaidAlexanderCreator004:
     vtbls:
-    - ea: 0x1423ea7c0
+    - ea: 0x142384698
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentRaidAlexanderFather001Savage:
     vtbls:
-    - ea: 0x1423e9a90
+    - ea: 0x142372418
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentRaidAlexanderFather002Savage:
     vtbls:
-    - ea: 0x1423e8d58
+    - ea: 0x142373e20
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentRaidAlexanderFather003Savage:
     vtbls:
-    - ea: 0x1423e8030
+    - ea: 0x142375808
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentRaidAlexanderSon001Savage:
     vtbls:
-    - ea: 0x1423e70e0
+    - ea: 0x14237a8e8
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentRaidAlexanderSon002Savage:
     vtbls:
-    - ea: 0x1423e61d0
+    - ea: 0x14237c300
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentRaidAlexanderSon003Savage:
     vtbls:
-    - ea: 0x1423e2e40
+    - ea: 0x14237dcf0
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentRaidAlexanderCreator002Savage:
     vtbls:
-    - ea: 0x1423e2168
+    - ea: 0x142381ee0
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentRaidAlexanderCreator003Savage:
     vtbls:
-    - ea: 0x1423e1490
+    - ea: 0x142383948
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentRaidRoyalCityOfRabanastre:
     vtbls:
-    - ea: 0x1423dfa18
+    - ea: 0x1423c5ae0
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentRaidRidoranaLighthouse:
     vtbls:
-    - ea: 0x1423ded30
+    - ea: 0x1423c6918
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentRaidOrbonneMonastery:
     vtbls:
-    - ea: 0x1423de048
+    - ea: 0x1423c76f8
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentRaidDeltascape001:
     vtbls:
-    - ea: 0x1423dd360
+    - ea: 0x1423c0d50
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentRaidDeltascape002:
     vtbls:
-    - ea: 0x1423dc678
+    - ea: 0x1423c1a38
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentRaidDeltascape003:
     vtbls:
-    - ea: 0x1423db958
+    - ea: 0x1423c2720
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentRaidDeltascape004:
     vtbls:
-    - ea: 0x1423dac30
+    - ea: 0x1423c3408
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentRaidSigmascape001:
     vtbls:
-    - ea: 0x1423d2f50
+    - ea: 0x1423c9f30
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentRaidSigmascape002:
     vtbls:
-    - ea: 0x1423d0830
+    - ea: 0x1423cac28
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentRaidSigmascape003:
     vtbls:
-    - ea: 0x1423cfb30
+    - ea: 0x1423cb910
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentRaidSigmascape004:
     vtbls:
-    - ea: 0x1423cee38
+    - ea: 0x1423cc730
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentRaidAlphascape001:
     vtbls:
-    - ea: 0x1423ce138
+    - ea: 0x1423cd450
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentRaidAlphascape002:
     vtbls:
-    - ea: 0x1423cd450
+    - ea: 0x1423ce138
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentRaidAlphascape003:
     vtbls:
-    - ea: 0x1423cc730
+    - ea: 0x1423cee38
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentRaidAlphascape004:
     vtbls:
-    - ea: 0x1423cb910
+    - ea: 0x1423cfb30
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentRaidUnendingCoilOfBahamut:
     vtbls:
-    - ea: 0x1423cac28
+    - ea: 0x1423c40f0
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentRaidWeaponsRefrain:
     vtbls:
-    - ea: 0x1423c9f30
+    - ea: 0x1423c4dc8
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentRaidEpicOfAlexander:
     vtbls:
-    - ea: 0x1423c76f8
+    - ea: 0x1423e1490
       base: Client::Game::InstanceContent::InstanceContentDirector
     funcs:
       0x141a343e0: ctor
   Client::Game::InstanceContent::InstanceContentRaidDragonsongsReprise:
     vtbls:
-    - ea: 0x1423c6918
+    - ea: 0x142406810
       base: Client::Game::InstanceContent::InstanceContentDirector
     funcs:
       0x141a419c0: ctor
   Client::Game::InstanceContent::InstanceContentDungeonSastasha:
     vtbls:
-    - ea: 0x1423c5ae0
+    - ea: 0x1423e9a90
       base: Client::Game::InstanceContent::InstanceContentDirector
     funcs:
       0x141a3a7d0: ctor
   Client::Game::InstanceContent::InstanceContentDungeonTamtara:
     vtbls:
-    - ea: 0x1423c4dc8
+    - ea: 0x1423ea7c0
       base: Client::Game::InstanceContent::InstanceContentDirector
     funcs:
       0x141a3a880: ctor
   Client::Game::InstanceContent::InstanceContentDungeonCopperBell:
     vtbls:
-    - ea: 0x1423c40f0
+    - ea: 0x1423e8030
       base: Client::Game::InstanceContent::InstanceContentDirector
     funcs:
       0x141a3a6b0: ctor
   Client::Game::InstanceContent::InstanceContentDungeonHalatali:
     vtbls:
-    - ea: 0x1423c3408
+    - ea: 0x1421deec0
       base: Client::Game::InstanceContent::InstanceContentDirector
     funcs:
       0x140eb5cf0: ctor
   Client::Game::InstanceContent::InstanceContentDungeonResidence:
     vtbls:
-    - ea: 0x1423c2720
+    - ea: 0x1423e8d58
       base: Client::Game::InstanceContent::InstanceContentDirector
     funcs:
       0x141a3a740: ctor
   Client::Game::InstanceContent::InstanceContentDungeonBrayflox:
     vtbls:
-    - ea: 0x1423c1a38
+    - ea: 0x1423eb500
       base: Client::Game::InstanceContent::InstanceContentDirector
     funcs:
       0x141a3a910: ctor
   Client::Game::InstanceContent::InstanceContentDungeonQarn:
     vtbls:
-    - ea: 0x1423c0d50
+    - ea: 0x1421dfbc8
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentDungeonCuttersCry:
     vtbls:
-    - ea: 0x1423c0078
+    - ea: 0x1421e0920
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentDungeonDzemael:
     vtbls:
-    - ea: 0x1423bf3a0
+    - ea: 0x1421e2350
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentDungeonAurumVale:
     vtbls:
-    - ea: 0x1423be6c8
+    - ea: 0x1421e1638
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentDungeonWandererPalace:
     vtbls:
-    - ea: 0x1423bd910
+    - ea: 0x142331e08
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentDungeonCastrumMeridianum:
     vtbls:
-    - ea: 0x1423bcc38
+    - ea: 0x1423ec220
       base: Client::Game::InstanceContent::InstanceContentDirector
     funcs:
       0x141a3a960: ctor
   Client::Game::InstanceContent::InstanceContentDungeonPraetorium:
     vtbls:
-    - ea: 0x1423bbf60
+    - ea: 0x1423ecef8
       base: Client::Game::InstanceContent::InstanceContentDirector
     funcs:
       0x141a3a9d0: ctor
@@ -19276,135 +19276,135 @@ classes:
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentDungeonSirius:
     vtbls:
-    - ea: 0x1423bb288
+    - ea: 0x142335258
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentDungeonCopperBellHard:
     vtbls:
-    - ea: 0x1423ba5b0
+    - ea: 0x14232e9b0
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentDungeonResidenceHard:
     vtbls:
-    - ea: 0x1423b98c0
+    - ea: 0x14232f6b0
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentDungeonLostCityOfAmdapor:
     vtbls:
-    - ea: 0x1423b8bc0
+    - ea: 0x142335f70
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentDungeonHalataliHard:
     vtbls:
-    - ea: 0x1423b7ed8
+    - ea: 0x1423310e0
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentDungeonBrayfloxHard:
     vtbls:
-    - ea: 0x1423b71f0
+    - ea: 0x1423303b8
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentDungeonTreasureIsland?:
     vtbls:
-    - ea: 0x1423b6508
+    - ea: 0x142336c80
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentDungeonTamtaraHard:
     vtbls:
-    - ea: 0x1423b5820
+    - ea: 0x1423379b0
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentDungeonStoneVigilHard:
     vtbls:
-    - ea: 0x1423b4b18
+    - ea: 0x142332b30
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentDungeonSnowcloak:
     vtbls:
-    - ea: 0x1423b3e30
+    - ea: 0x1423f10c0
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentDungeonSastashaHard:
     vtbls:
-    - ea: 0x1423b3148
+    - ea: 0x142339418
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentDungeonQarnHard:
     vtbls:
-    - ea: 0x1423b2460
+    - ea: 0x1423386e0
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentDungeonKeeperOfTheLake:
     vtbls:
-    - ea: 0x1423b1778
+    - ea: 0x1423f03b0
       base: Client::Game::InstanceContent::InstanceContentDirector
     funcs:
       0x141a3ac00: ctor
   Client::Game::InstanceContent::InstanceContentDungeonWandererPalaceHard:
     vtbls:
-    - ea: 0x1423b0a90
+    - ea: 0x14233ae30
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentDungeonRuinsOfAmdaporHard:
     vtbls:
-    - ea: 0x1423afda8
+    - ea: 0x14233a130
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentDungeonDuskVigil:
     vtbls:
-    - ea: 0x1423af0c0
+    - ea: 0x1421e3058
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentDungeonSohmAl:
     vtbls:
-    - ea: 0x1423ae3d8
+    - ea: 0x1423ef6b0
       base: Client::Game::InstanceContent::InstanceContentDirector
     funcs:
       0x141a3abb0: ctor
   Client::Game::InstanceContent::InstanceContentDungeonAery:
     vtbls:
-    - ea: 0x1423ad688
+    - ea: 0x1423edbd0
       base: Client::Game::InstanceContent::InstanceContentDirector
     funcs:
       0x141a3aab0: ctor
   Client::Game::InstanceContent::InstanceContentDungeonVault:
     vtbls:
-    - ea: 0x1423ac9a0
+    - ea: 0x1423ee9b0
       base: Client::Game::InstanceContent::InstanceContentDirector
     funcs:
       0x141a3ab00: ctor
   Client::Game::InstanceContent::InstanceContentDungeonGreatGubalLibrary:
     vtbls:
-    - ea: 0x1423abcb8
+    - ea: 0x1423f61f0
       base: Client::Game::InstanceContent::InstanceContentDirector
     funcs:
       0x141a3b250: ctor
   Client::Game::InstanceContent::InstanceContentDungeonAetherochemicalResearchFacility:
     vtbls:
-    - ea: 0x1423aafd0
+    - ea: 0x1423f38f8
       base: Client::Game::InstanceContent::InstanceContentDirector
     funcs:
       0x141a3b070: ctor
   Client::Game::InstanceContent::InstanceContentDungeonNeverreap:
     vtbls:
-    - ea: 0x1423aa2e8
+    - ea: 0x14233bb70
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentDungeonFractalContinuum:
     vtbls:
-    - ea: 0x1423a9600
+    - ea: 0x14233c888
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentDungeonSaintMocianneArboretum:
     vtbls:
-    - ea: 0x1423a88f8
+    - ea: 0x14233e428
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentDungeonPharosSiriusHard:
     vtbls:
-    - ea: 0x1423a7c00
+    - ea: 0x14233d6b0
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentDungeonAntitower:
     vtbls:
-    - ea: 0x1423a6e80
+    - ea: 0x1423f2ba0
       base: Client::Game::InstanceContent::InstanceContentDirector
     funcs:
       0x141a3af60: ctor
   Client::Game::InstanceContent::InstanceContentDungeonLostCityOfAmdaporHard:
     vtbls:
-    - ea: 0x1423a6198
+    - ea: 0x14233f148
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentDungeonSohrKhai:
     vtbls:
-    - ea: 0x1423a5470
+    - ea: 0x1423f4730
       base: Client::Game::InstanceContent::InstanceContentDirector
     funcs:
       0x141a3b110: ctor
   Client::Game::InstanceContent::InstanceContentDungeonHullbreakerIsleHard:
     vtbls:
-    - ea: 0x1423a46c8
+    - ea: 0x14233ff68
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentDungeonXelphatol:
     vtbls:
@@ -19414,129 +19414,129 @@ classes:
       0x141a3ad20: ctor
   Client::Game::InstanceContent::InstanceContentDungeonGreatGubalLibraryHard:
     vtbls:
-    - ea: 0x1423a3980
+    - ea: 0x142340c88
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentDungeonBaelsarWall:
     vtbls:
-    - ea: 0x1423a2bc8
+    - ea: 0x1423f5438
       base: Client::Game::InstanceContent::InstanceContentDirector
     funcs:
       0x141a3b200: ctor
   Client::Game::InstanceContent::InstanceContentDungeonSohmAlHard:
     vtbls:
-    - ea: 0x1423a1e68
+    - ea: 0x1423419b0
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentDungeonSirensongSea:
     vtbls:
-    - ea: 0x1423a1128
+    - ea: 0x1423f6f28
       base: Client::Game::InstanceContent::InstanceContentDirector
     funcs:
       0x141a3b3d0: ctor
   Client::Game::InstanceContent::InstanceContentDungeonShisui:
     vtbls:
-    - ea: 0x1423a0398
+    - ea: 0x1421e3da0
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentDungeonBardamMettle:
     vtbls:
-    - ea: 0x14239f5e0
+    - ea: 0x1423f9718
       base: Client::Game::InstanceContent::InstanceContentDirector
     funcs:
       0x141a3b660: ctor
   Client::Game::InstanceContent::InstanceContentDungeonDomaCastle:
     vtbls:
-    - ea: 0x14238c4d0
+    - ea: 0x1423fa480
       base: Client::Game::InstanceContent::InstanceContentDirector
     funcs:
       0x141a3b700: ctor
   Client::Game::InstanceContent::InstanceContentDungeonCastrumAbania:
     vtbls:
-    - ea: 0x14238b7e8
+    - ea: 0x1423f89f0
       base: Client::Game::InstanceContent::InstanceContentDirector
     funcs:
       0x141a3b5e0: ctor
   Client::Game::InstanceContent::InstanceContentDungeonAlaMhigo:
     vtbls:
-    - ea: 0x14238aad0
+    - ea: 0x1423f7cb8
       base: Client::Game::InstanceContent::InstanceContentDirector
     funcs:
       0x141a3b4b0: ctor
   Client::Game::InstanceContent::InstanceContentDungeonKuganeCastle:
     vtbls:
-    - ea: 0x142389da8
+    - ea: 0x1423a1128
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentDungeonTempleOfTheFist:
     vtbls:
-    - ea: 0x142389090
+    - ea: 0x14239f5e0
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentDungeonDrownedCityOfSkalla:
     vtbls:
-    - ea: 0x1423883a8
+    - ea: 0x1423fb1a8
       base: Client::Game::InstanceContent::InstanceContentDirector
     funcs:
       0x141a3b7d0: ctor
   Client::Game::InstanceContent::InstanceContentDungeonHellsLid:
     vtbls:
-    - ea: 0x142387698
+    - ea: 0x1423a1e68
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentDungeonFractalContinuumHard:
     vtbls:
-    - ea: 0x1423869b8
+    - ea: 0x1423a2bc8
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentDungeonSwallowCompass:
     vtbls:
-    - ea: 0x142385cd8
+    - ea: 0x1423a3980
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentDungeonBurn:
     vtbls:
-    - ea: 0x142384698
+    - ea: 0x1423fbee8
       base: Client::Game::InstanceContent::InstanceContentDirector
     funcs:
       0x141a3b850: ctor
   Client::Game::InstanceContent::InstanceContentDungeonSaintMocianneArboretumHard:
     vtbls:
-    - ea: 0x142383948
+    - ea: 0x1423a46c8
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentDungeonGhimlytDark:
     vtbls:
-    - ea: 0x142382c40
+    - ea: 0x1423fcc08
       base: Client::Game::InstanceContent::InstanceContentDirector
     funcs:
       0x141a3b8a0: ctor
   Client::Game::InstanceContent::InstanceContentDungeonDohnMheg:
     vtbls:
-    - ea: 0x142381ee0
+    - ea: 0x1423a5470
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentDungeonTwinning:
     vtbls:
-    - ea: 0x142381160
+    - ea: 0x1423dac30
       base: Client::Game::InstanceContent::InstanceContentDirector
     funcs:
       0x141a32e10: ctor
   Client::Game::InstanceContent::InstanceContentDungeonGrandCosmos:
     vtbls:
-    - ea: 0x142380398
+    - ea: 0x1423db958
       base: Client::Game::InstanceContent::InstanceContentDirector
     funcs:
       0x141a32e90: ctor
   Client::Game::InstanceContent::InstanceContentGuildOrder001:
     vtbls:
-    - ea: 0x14242ab58
+    - ea: 0x1424229a8
       base: Client::Game::InstanceContent::InstanceContentGuildOrderDirector
   Client::Game::InstanceContent::InstanceContentGuildOrder002:
     vtbls:
-    - ea: 0x142429e60
+    - ea: 0x1424236a0
       base: Client::Game::InstanceContent::InstanceContentGuildOrderDirector
   Client::Game::InstanceContent::InstanceContentGuildOrder003:
     vtbls:
-    - ea: 0x142427778
+    - ea: 0x142363250
       base: Client::Game::InstanceContent::InstanceContentGuildOrderDirector
   Client::Game::InstanceContent::InstanceContentGuildOrder004:
     vtbls:
-    - ea: 0x142426a80
+    - ea: 0x142424398
       base: Client::Game::InstanceContent::InstanceContentGuildOrderDirector
   Client::Game::InstanceContent::InstanceContentGuildOrder005:
     vtbls:
-    - ea: 0x142428470
+    - ea: 0x142425090
       base: Client::Game::InstanceContent::InstanceContentGuildOrderDirector
   Client::Game::InstanceContent::InstanceContentGuildOrder006:
     vtbls:
@@ -19544,19 +19544,19 @@ classes:
       base: Client::Game::InstanceContent::InstanceContentGuildOrderDirector
   Client::Game::InstanceContent::InstanceContentGuildOrder007:
     vtbls:
-    - ea: 0x142424398
+    - ea: 0x142426a80
       base: Client::Game::InstanceContent::InstanceContentGuildOrderDirector
   Client::Game::InstanceContent::InstanceContentGuildOrder008:
     vtbls:
-    - ea: 0x1424236a0
+    - ea: 0x142427778
       base: Client::Game::InstanceContent::InstanceContentGuildOrderDirector
   Client::Game::InstanceContent::InstanceContentGuildOrder009:
     vtbls:
-    - ea: 0x1424229a8
+    - ea: 0x142363f70
       base: Client::Game::InstanceContent::InstanceContentGuildOrderDirector
   Client::Game::InstanceContent::InstanceContentGuildOrder010:
     vtbls:
-    - ea: 0x142425090
+    - ea: 0x142428470
       base: Client::Game::InstanceContent::InstanceContentGuildOrderDirector
   Client::Game::InstanceContent::InstanceContentGuildOrder011:
     vtbls:
@@ -19564,59 +19564,59 @@ classes:
       base: Client::Game::InstanceContent::InstanceContentGuildOrderDirector
   Client::Game::InstanceContent::InstanceContentGuildOrder012:
     vtbls:
-    - ea: 0x142363f70
+    - ea: 0x142429e60
       base: Client::Game::InstanceContent::InstanceContentGuildOrderDirector
   Client::Game::InstanceContent::InstanceContentGuildOrder013:
     vtbls:
-    - ea: 0x142363250
+    - ea: 0x14242ab58
       base: Client::Game::InstanceContent::InstanceContentGuildOrderDirector
   Client::Game::InstanceContent::InstanceContentGuildOrder014:
     vtbls:
-    - ea: 0x142362558
+    - ea: 0x14242b850
       base: Client::Game::InstanceContent::InstanceContentGuildOrderDirector
   Client::Game::InstanceContent::InstanceContentBattleNavel:
     vtbls:
-    - ea: 0x14237f6c0
+    - ea: 0x1423ff360
       base: Client::Game::InstanceContent::InstanceContentDirector
     funcs:
       0x141a3bbc0: ctor
   Client::Game::InstanceContent::InstanceContentBattlePortaDecumana:
     vtbls:
-    - ea: 0x14237e9d8
+    - ea: 0x142400088
       base: Client::Game::InstanceContent::InstanceContentDirector
     funcs:
       0x141a3bc20: ctor
   Client::Game::InstanceContent::InstanceContentBattleNabriales:
     vtbls:
-    - ea: 0x14237dcf0
+    - ea: 0x14234ead8
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentBattleEpicDhormeChimera:
     vtbls:
-    - ea: 0x14237cfe8
+    - ea: 0x1423483d0
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentBattleEpicHydra:
     vtbls:
-    - ea: 0x14237c300
+    - ea: 0x1423490a8
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentBattleGilgamesh:
     vtbls:
-    - ea: 0x14237b600
+    - ea: 0x142349d80
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentBattleUltrosTyphon:
     vtbls:
-    - ea: 0x14237a8e8
+    - ea: 0x14234c408
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentBattleGilgameshEnkidu:
     vtbls:
-    - ea: 0x142379bc0
+    - ea: 0x14234f7b0
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentBattleGaruda:
     vtbls:
-    - ea: 0x142378de0
+    - ea: 0x1423427b0
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentBattleIfrit:
     vtbls:
-    - ea: 0x142378018
+    - ea: 0x142344390
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentBattleTitan:
     vtbls:
@@ -19626,101 +19626,101 @@ classes:
       0x1419b1a50: ctor
   Client::Game::InstanceContent::InstanceContentBattleMoogle:
     vtbls:
-    - ea: 0x1423771f8
+    - ea: 0x142345068
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentBattleLeviathan:
     vtbls:
-    - ea: 0x1423764f0
+    - ea: 0x1423476f0
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentBattleRamuh:
     vtbls:
-    - ea: 0x142375808
+    - ea: 0x14234aa58
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentBattleShiva:
     vtbls:
-    - ea: 0x142374b08
+    - ea: 0x14234b730
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentBattleOdin:
     vtbls:
-    - ea: 0x142373e20
+    - ea: 0x14234d0e0
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentBattleUltimaWeapon:
     vtbls:
-    - ea: 0x142373118
+    - ea: 0x142345d40
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentBattleRavana:
     vtbls:
-    - ea: 0x142372418
+    - ea: 0x142350488
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentBattleBismarck:
     vtbls:
-    - ea: 0x142371710
+    - ea: 0x142351178
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentBattleThordan:
     vtbls:
-    - ea: 0x142370a28
+    - ea: 0x142351e90
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentBattleNidhogg:
     vtbls:
-    - ea: 0x14236fd40
+    - ea: 0x142353880
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentBattleSephirot:
     vtbls:
-    - ea: 0x14236f050
+    - ea: 0x142352b90
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentBattleSophia:
     vtbls:
-    - ea: 0x14236e360
+    - ea: 0x142354558
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentBattleZurvan:
     vtbls:
-    - ea: 0x14236d678
+    - ea: 0x142355f08
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentBattleSusano:
     vtbls:
-    - ea: 0x14236c988
+    - ea: 0x1423ba5b0
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentBattleLakshmi:
     vtbls:
-    - ea: 0x14236bc90
+    - ea: 0x1423bb288
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentBattleShinryu:
     vtbls:
-    - ea: 0x14236afa0
+    - ea: 0x1423b98c0
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentBattleTsukuyomi:
     vtbls:
-    - ea: 0x142361860
+    - ea: 0x1423bd910
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentBattleYojimbo:
     vtbls:
-    - ea: 0x14235fe68
+    - ea: 0x1423be6c8
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentBattleRathalos:
     vtbls:
-    - ea: 0x14235f178
+    - ea: 0x1423bcc38
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentBattleByakko:
     vtbls:
-    - ea: 0x14235e480
+    - ea: 0x1423bbf60
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentBattleSuzaku:
     vtbls:
-    - ea: 0x14235d790
+    - ea: 0x1423bf3a0
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentBattleSeiryu:
     vtbls:
-    - ea: 0x14235caa8
+    - ea: 0x1423c0078
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentBattleElidibus:
     vtbls:
-    - ea: 0x14235b0b8
+    - ea: 0x1423e2168
       base: Client::Game::InstanceContent::InstanceContentDirector
     funcs:
       0x141a345c0: ctor
   Client::Game::InstanceContent::InstanceContentBattleEmeraldWeapon:
     vtbls:
-    - ea: 0x14235a3d0
+    - ea: 0x1423e2e40
       base: Client::Game::InstanceContent::InstanceContentDirector
     funcs:
       0x141a34610: ctor
@@ -19745,167 +19745,167 @@ classes:
       0x141a331d0: ctor
   Client::Game::InstanceContent::InstanceContentQuestBattle:
     vtbls:
-    - ea: 0x1423596b8
+    - ea: 0x1423883a8
       base: Client::Game::InstanceContent::InstanceContentDirector
     funcs:
       0x1419caad0: ctor
   Client::Game::InstanceContent::InstanceContentQuestBattleASpectacleForTheAges:
     vtbls:
-    - ea: 0x142358840
+    - ea: 0x142389090
       base: Client::Game::InstanceContent::InstanceContentQuestBattle
   Client::Game::InstanceContent::InstanceContentQuestBattleABloodyReunion:
     vtbls:
-    - ea: 0x1423579f0
+    - ea: 0x142389da8
       base: Client::Game::InstanceContent::InstanceContentQuestBattle
   Client::Game::InstanceContent::InstanceContentQuestBattleOneLifeForOneWorld:
     vtbls:
-    - ea: 0x142356bf8
+    - ea: 0x14238aad0
       base: Client::Game::InstanceContent::InstanceContentQuestBattle
   Client::Game::InstanceContent::InstanceContentQuestBattleCarteneauFlatsHeliodrome:
     vtbls:
-    - ea: 0x142355f08
+    - ea: 0x14238b7e8
       base: Client::Game::InstanceContent::InstanceContentQuestBattle
   Client::Game::InstanceContent::InstanceContentQuestBattleItProbablyATrap:
     vtbls:
-    - ea: 0x142355230
+    - ea: 0x1423a6198
       base: Client::Game::InstanceContent::InstanceContentQuestBattle
   Client::Game::InstanceContent::InstanceContentQuestBattleInThalName:
     vtbls:
-    - ea: 0x142354558
+    - ea: 0x1423ae3d8
       base: Client::Game::InstanceContent::InstanceContentQuestBattle
   Client::Game::InstanceContent::InstanceContentQuestBattleWithHeartAndSteel:
     vtbls:
-    - ea: 0x142353880
+    - ea: 0x1423a88f8
       base: Client::Game::InstanceContent::InstanceContentQuestBattle
   Client::Game::InstanceContent::InstanceContentQuestBattleNaadam:
     vtbls:
-    - ea: 0x142352b90
+    - ea: 0x1423a6e80
       base: Client::Game::InstanceContent::InstanceContentQuestBattle
   Client::Game::InstanceContent::InstanceContentQuestBattleBloodOnTheDeck:
     vtbls:
-    - ea: 0x142351e90
+    - ea: 0x1423a9600
       base: Client::Game::InstanceContent::InstanceContentQuestBattle
   Client::Game::InstanceContent::InstanceContentQuestBattleFaceOfTrueEvil:
     vtbls:
-    - ea: 0x142351178
+    - ea: 0x1423aa2e8
       base: Client::Game::InstanceContent::InstanceContentQuestBattle
   Client::Game::InstanceContent::InstanceContentQuestBattleMatsubaMayhem:
     vtbls:
-    - ea: 0x142350488
+    - ea: 0x1423aafd0
       base: Client::Game::InstanceContent::InstanceContentQuestBattle
   Client::Game::InstanceContent::InstanceContentQuestBattleBattleOnBekko:
     vtbls:
-    - ea: 0x14234f7b0
+    - ea: 0x1423abcb8
       base: Client::Game::InstanceContent::InstanceContentQuestBattle
   Client::Game::InstanceContent::InstanceContentQuestBattleCuriousGorgeMeetsHisMatch:
     vtbls:
-    - ea: 0x14234ead8
+    - ea: 0x1423ac9a0
       base: Client::Game::InstanceContent::InstanceContentQuestBattle
   Client::Game::InstanceContent::InstanceContentQuestBattleOurUnsungHeroes:
     vtbls:
-    - ea: 0x14234ddb8
+    - ea: 0x1423ad688
       base: Client::Game::InstanceContent::InstanceContentQuestBattle
   Client::Game::InstanceContent::InstanceContentQuestBattleHeartOfTheProblem:
     vtbls:
-    - ea: 0x14234d0e0
+    - ea: 0x1423afda8
       base: Client::Game::InstanceContent::InstanceContentQuestBattle
   Client::Game::InstanceContent::InstanceContentQuestBattleDarkAsTheNightSky:
     vtbls:
-    - ea: 0x14234c408
+    - ea: 0x1423b0a90
       base: Client::Game::InstanceContent::InstanceContentQuestBattle
   Client::Game::InstanceContent::InstanceContentQuestBattleResonant:
     vtbls:
-    - ea: 0x14234b730
+    - ea: 0x1423a7c00
       base: Client::Game::InstanceContent::InstanceContentQuestBattle
   Client::Game::InstanceContent::InstanceContentQuestBattleRaisingTheSword:
     vtbls:
-    - ea: 0x14234aa58
+    - ea: 0x1423af0c0
       base: Client::Game::InstanceContent::InstanceContentQuestBattle
   Client::Game::InstanceContent::InstanceContentQuestBattleOrphansAndTheBrokenBlade:
     vtbls:
-    - ea: 0x142349d80
+    - ea: 0x1423b2460
       base: Client::Game::InstanceContent::InstanceContentQuestBattle
   Client::Game::InstanceContent::InstanceContentQuestBattleOurCompromise:
     vtbls:
-    - ea: 0x1423490a8
+    - ea: 0x1423b3148
       base: Client::Game::InstanceContent::InstanceContentQuestBattle
   Client::Game::InstanceContent::InstanceContentQuestBattleDragonSound:
     vtbls:
-    - ea: 0x1423483d0
+    - ea: 0x1423b1778
       base: Client::Game::InstanceContent::InstanceContentQuestBattle
   Client::Game::InstanceContent::InstanceContentQuestBattleWhenClansCollide:
     vtbls:
-    - ea: 0x1423476f0
+    - ea: 0x1423b3e30
       base: Client::Game::InstanceContent::InstanceContentQuestBattle
   Client::Game::InstanceContent::InstanceContentQuestBattleInterdimensionalRift:
     vtbls:
-    - ea: 0x142346a18
+    - ea: 0x1423b4b18
       base: Client::Game::InstanceContent::InstanceContentQuestBattle
   Client::Game::InstanceContent::InstanceContentQuestBattleReturnOfTheBull:
     vtbls:
-    - ea: 0x142345d40
+    - ea: 0x1423b5820
       base: Client::Game::InstanceContent::InstanceContentQuestBattle
   Client::Game::InstanceContent::InstanceContentQuestBattleEmissaryOfTheDawn:
     vtbls:
-    - ea: 0x142345068
+    - ea: 0x1423b6508
       base: Client::Game::InstanceContent::InstanceContentQuestBattle
   Client::Game::InstanceContent::InstanceContentQuestBattleWillOfTheMoon:
     vtbls:
-    - ea: 0x142344390
+    - ea: 0x1423b71f0
       base: Client::Game::InstanceContent::InstanceContentQuestBattle
   Client::Game::InstanceContent::InstanceContentQuestBattleMessengerOfTheWinds:
     vtbls:
-    - ea: 0x1423427b0
+    - ea: 0x1423b7ed8
       base: Client::Game::InstanceContent::InstanceContentQuestBattle
   Client::Game::InstanceContent::InstanceContentQuestBattleARequiemForHeroes:
     vtbls:
-    - ea: 0x1423419b0
+    - ea: 0x1423b8bc0
       base: Client::Game::InstanceContent::InstanceContentQuestBattle
   Client::Game::InstanceContent::InstanceContentQuestBattleHardenedHeart:
     vtbls:
-    - ea: 0x142340c88
+    - ea: 0x1423dc678
       base: Client::Game::InstanceContent::InstanceContentQuestBattle
     funcs:
       0x141a32f10: ctor
   Client::Game::InstanceContent::InstanceContentQuestBattleComingClean:
     vtbls:
-    - ea: 0x14233ff68
+    - ea: 0x1423de048
       base: Client::Game::InstanceContent::InstanceContentQuestBattle
     funcs:
       0x141a33040: ctor
   Client::Game::InstanceContent::InstanceContentQuestBattleLegendOfTheNotSoHiddenTemple:
     vtbls:
-    - ea: 0x14233f148
+    - ea: 0x1423dd360
       base: Client::Game::InstanceContent::InstanceContentQuestBattle
     funcs:
       0x141a32f70: ctor
   Client::Game::InstanceContent::InstanceContentQuestBattleAsTheHeartBids:
     vtbls:
-    - ea: 0x14233e428
+    - ea: 0x1423ded30
       base: Client::Game::InstanceContent::InstanceContentQuestBattle
     funcs:
       0x141a33090: ctor
   Client::Game::InstanceContent::InstanceContentQuestBattleSleepNowInSapphire:
     vtbls:
-    - ea: 0x14233d6b0
+    - ea: 0x1423dfa18
       base: Client::Game::InstanceContent::InstanceContentQuestBattle
     funcs:
       0x141a33100: ctor
   Client::Game::InstanceContent::InstanceContentQuestBattleInFromTheCold:
     vtbls:
-    - ea: 0x14233c888
+    - ea: 0x1423fd990
       base: Client::Game::InstanceContent::InstanceContentQuestBattle
     funcs:
       0x141a3b960: ctor
   Client::Game::InstanceContent::InstanceContentBeginnerTrainingExercise:
     vtbls:
-    - ea: 0x14233bb70
+    - ea: 0x142385cd8
       base: Client::Game::InstanceContent::InstanceContentDirector
     funcs:
       0x1419ca760: ctor
   Client::Game::InstanceContent::InstanceContentBeginnerTrainingFinalExercise:
     vtbls:
-    - ea: 0x14233ae30
+    - ea: 0x142387698
       base: Client::Game::InstanceContent::InstanceContentBeginnerTrainingExercise
   Client::Game::InstanceContent::InstanceContentCrucibleOfTheUnbroken:
     vtbls:
@@ -19915,7 +19915,7 @@ classes:
       0x140ebc270: UseItem
   Client::Game::InstanceContent::InstanceContentDeepDungeon:
     vtbls:
-    - ea: 0x14233a130
+    - ea: 0x14238c4d0
       base: Client::Game::InstanceContent::InstanceContentDirector
     funcs:
       0x1419cce50: ctor
@@ -19928,7 +19928,7 @@ classes:
       0x1419cb9c0: HandleBlacklistPacket
   Client::Game::InstanceContent::InstanceContentDeepDungeon2:
     vtbls:
-    - ea: 0x142339418
+    - ea: 0x1421ebf78
       base: Client::Game::InstanceContent::InstanceContentDeepDungeon
     funcs:
       0x140eb84a0: ctor
@@ -19946,7 +19946,7 @@ classes:
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentSeasonalDungeon2:
     vtbls:
-    - ea: 0x1423386e0
+    - ea: 0x1423d0830
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentRivalWing1:
     vtbls:
@@ -19954,11 +19954,11 @@ classes:
       base: Client::Game::InstanceContent::InstanceContentRivalWingDirector
   Client::Game::InstanceContent::InstanceContentRivalWing2:
     vtbls:
-    - ea: 0x1423c84c8
+    - ea: 0x1423d2250
       base: Client::Game::InstanceContent::InstanceContentRivalWingDirector
   Client::Game::InstanceContent::InstanceContentMaskedCarnivale:
     vtbls:
-    - ea: 0x1423379b0
+    - ea: 0x1421e6488
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentMahjong:
     vtbls:
@@ -19983,7 +19983,7 @@ classes:
       base: Client::Game::InstanceContent::InstanceContentDirector
   Client::Game::InstanceContent::InstanceContentVariantDungeon:
     vtbls:
-    - ea: 0x142336c80
+    - ea: 0x1421ee728
       base: Client::Game::InstanceContent::InstanceContentDirector
     funcs:
       0x140eba910: ctor
@@ -19995,7 +19995,7 @@ classes:
       0x141a41f20: ctor
   Client::Game::InstanceContent::InstanceContentVariantDungeon2:
     vtbls:
-    - ea: 0x142335f70
+    - ea: 0x1424081c0
       base: Client::Game::InstanceContent::InstanceContentVariantDungeon
     funcs:
       0x141a41b70: ctor
@@ -20013,13 +20013,13 @@ classes:
       0x140ebac80: ctor
   Client::Game::InstanceContent::InstanceContentCriterionDungeon:
     vtbls:
-    - ea: 0x142335258
+    - ea: 0x14240a858
       base: Client::Game::InstanceContent::InstanceContentDirector
     funcs:
       0x141a42330: ctor
   Client::Game::InstanceContent::InstanceContentAozStage:
     vtbls:
-    - ea: 0x142333840
+    - ea: 0x1423d2f50
       base: Client::Game::InstanceContent::InstanceContentDirector
     funcs:
       0x141a1dea0: ctor
