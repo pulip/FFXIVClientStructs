@@ -6521,7 +6521,9 @@ classes:
     - ea: 0x1421505d0
       base: Client::System::Resource::Handle::ResourceHandleFactory
   Client::System::Resource::Handle::BonePhysicsResourceHandle:
-    vtbls: []
+    vtbls:
+    - ea: 0x1422daa10
+      base: Client::System::Resource::Handle::DefaultResourceHandle
   Client::System::Resource::Handle::BonePhysicsResourceHandleFactory:
     vtbls:
     - ea: 0x14214b7c8
@@ -10350,9 +10352,13 @@ classes:
     - ea: 0x142184f10
       base: Client::LayoutEngine::Housing::HousingObjectLayoutInstance
   Client::LayoutEngine::Node::PointLayoutInstance:
-    vtbls: []
+    vtbls:
+    - ea: 0x142185ac0
+      base: Client::LayoutEngine::ILayoutInstance
   Client::LayoutEngine::Layer::SoundPointLayoutInstanc:
-    vtbls: []
+    vtbls:
+    - ea: 0x1421855d0
+      base: Client::LayoutEngine::Node::PointLayoutInstance
   Client::LayoutEngine::Layer::TriggerBoxLayoutInstance:
     vtbls:
     - ea: 0x142180158
@@ -10585,17 +10591,27 @@ classes:
       0x1406faa50: SetScale
       0x1406faba0: SetTransform
   Client::LayoutEngine::Group::SGDoorActionController:
-    vtbls: []
+    vtbls:
+    - ea: 0x142185848
+      base: Client::LayoutEngine::Group::SGActionController
   Client::LayoutEngine::Group::SGRotationActionController:
-    vtbls: []
+    vtbls:
+    - ea: 0x1421858a8
+      base: Client::LayoutEngine::Group::SGActionController
   Client::LayoutEngine::Group::SGClockActionController:
-    vtbls: []
+    vtbls:
+    - ea: 0x142185968
+      base: Client::LayoutEngine::Group::SGActionController
   Client::LayoutEngine::Group::SGTransformActionController:
-    vtbls: []
+    vtbls:
+    - ea: 0x1421859c8
+      base: Client::LayoutEngine::Group::SGActionController
     funcs:
       0x140759060: LoadFromFile
   Client::LayoutEngine::Group::SGMovePathActionController:
-    vtbls: []
+    vtbls:
+    - ea: 0x142185a28
+      base: Client::LayoutEngine::Group::SGActionController
   Client::LayoutEngine::FileSceneTimelineDescription:
     funcs:
       0x141bf4da0: GetC010Data
@@ -11281,7 +11297,8 @@ classes:
     funcs:
       0x140818540: ctor
   Client::UI::Misc::HelperInterface:
-    vtbls: []
+    vtbls:
+    - ea: 0x1421bea98
     vfuncs:
       0x0: dtor
       0x1: OnLogin
@@ -11295,13 +11312,17 @@ classes:
       0x140bc1960: PropagateUpdate
       0x140bc1880: Finalizer
   Client::UI::Misc::CurrencySettingHelper:
-    vtbls: []
+    vtbls:
+    - ea: 0x1421beaf8
+      base: Client::UI::Misc::HelperInterface
     funcs:
       0x140bc4400: GetDefaultCurrencySetting
       0x140bc42c0: GetRotationArray
       0x140bc42e0: GetRotationCount
   Client::UI::Misc::BannerHelper:
-    vtbls: []
+    vtbls:
+    - ea: 0x1421beac8
+      base: Client::UI::Misc::HelperInterface
     funcs:
       0x140bc1b30: CreatePortraitClientObject
       0x140bc1bd0: DestroyPortraitClientObject
@@ -11671,7 +11692,8 @@ classes:
     instances:
     - ea: 0x142a967c8
       pointer: true
-    vtbls: []
+    vtbls:
+    - ea: 0x142313598
     funcs:
       0x1418db190: IsCharacterBlocked
   Client::UI::Misc::RaptureHotbarModule:
@@ -26928,7 +26950,9 @@ classes:
       0x14177ca30: Finalizer
       0x14177c200: TryGetPositionAndRadius
   Client::Game::Object::EventObject:
-    vtbls: []
+    vtbls:
+    - ea: 0x1422cc420
+      base: Client::Game::Object::GameObject
     funcs:
       0x140897ae0: GetEventHandlers
       0x141753ee0: SetSharedTimelineState
@@ -26937,7 +26961,8 @@ classes:
   Client::Game::Object::Treasure:
     vtbls: []
   Client::Game::Object::GatheringPointObject::GatheringPointObjectImplBase:
-    vtbls: []
+    vtbls:
+    - ea: 0x1422cc900
     vfuncs:
       0x0: dtor
       0xc: GetName
@@ -26952,7 +26977,9 @@ classes:
     funcs:
       0x1417565e0: Setup
   Client::Game::Object::AreaObject:
-    vtbls: []
+    vtbls:
+    - ea: 0x1422ccc50
+      base: Client::Game::Object::GameObject
   Client::Game::Object::ReactionEventObject:
     vtbls:
     - ea: 0x1424461f0
@@ -28030,7 +28057,9 @@ classes:
     - ea: 0x14211ad78
       base: Client::System::Memory::IMemoryModule
   Client::System::Memory::Regular::FixedSpace:
-    vtbls: []
+    vtbls:
+    - ea: 0x14211aed8
+      base: Client::System::Memory::IMemorySpace
   Client::System::Memory::Regular::DefaultSpace:
     instances:
     - ea: 0x1428f8998
