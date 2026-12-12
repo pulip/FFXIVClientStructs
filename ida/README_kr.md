@@ -248,6 +248,27 @@ searches) are brackets, not proofs. No identity is proven by this;
 first-appearance brackets only corroborate the TU associations above
 (e.g. 288/295 arriving together in the 7.35 window).
 
+Patch-notes cross-check (2026-12-12): KR and global patch timing synced
+from 7.5 (2026-04-28), so KR binary dates before that lag global by
+~2 months. The 288/295 bracket therefore spans KR 7.3/7.31/7.35 (global
+7.3 San d'Oria alliance raid + chat bubbles, 7.35 Pilgrim's Traverse
+deep dungeon + Monster Hunter Wilds crossover + CC season 17); neither
+headline feature matches their TU associations (288 is referenced only
+from PvP-team-TU functions, together with 311; 295 is dispatched
+alongside EurekaElementalHud 292 and EurekaChainInfo 294 in one helper
+and referenced from AgentEurekaElementalHud's ctor), so patch notes do
+not name them. The KTG family is the exception: AgentKTGHud (397),
+AgentKTGEnterDialogue (399), AgentKTGResult (401) and Unk400 all first
+appear at KR 7.50, while 398 is still absent there (slot0-level search)
+and present in current 7.58. KTG = Keybound Brawler (Dalamud glossary),
+the Gold Saucer typing duty introduced in patch 7.57 (2026-10-28);
+398's only callers are ProcessChatBoxEntry, AgentKTGHud's ctor TU and
+InstanceContentCrucibleOfTheUnbroken::UseItem, matching the FCS comment
+"deals with input for KTG". 398 was therefore introduced in the
+7.51-7.58 window, most plausibly with 7.57's Keybound Brawler launch,
+as the KTG typing-input agent (hypothesis: AgentKTGInput; not filed,
+global enum also remains Unk398).
+
 Notifier-family leftover `0x14213E900` resolved cross-binary: it is the
 primary table (secondary at +0x20, `0x14213E928`) of a 0x98-byte Kernel
 Resource subclass whose ctor (`0x14021DDD0`, sole lea site for both
