@@ -1435,7 +1435,9 @@ classes:
     - ea: 0x1424a1430
       base: Component::Network::IpcChannel::PrimaryEntityFactoryClass<Application::Network::ZoneProtoChannel::ZoneProtoUp,Application::Network::ZoneProtoChannel::ZoneProtoDown>
   Application::Network::ChatClient::RaptureChannelManager:
-    vtbls: []
+    vtbls:
+    - ea: 0x14249c948
+      base: Component::Network::IpcChannel::ChannelManagerOnSingleConnectionTmpl<Application::Network::ZoneProtoChannel::ChatProtoUp,Application::Network::ZoneProtoChannel::ChatProtoDown>
   ? Component::Network::IpcChannel::ChannelManagerOnSingleConnectionTmpl<Application::Network::ZoneProtoChannel::ChatProtoUp,Application::Network::ZoneProtoChannel::ChatProtoDown>
   : vtbls:
     - ea: 0x14249c878
@@ -26306,9 +26308,13 @@ classes:
     funcs:
       0x1415a82a0: ctor
   Client::UI::AddonJobHudAST0::ArcanaGaugeData:
-    vtbls: []
+    vtbls:
+    - ea: 0x1422991d8
+      base: Client::UI::AddonJobHud::AddonJobHudGaugeData
   Client::UI::AddonJobHudAST0::ArcanaGauge:
-    vtbls: []
+    vtbls:
+    - ea: 0x1422991e8
+      base: Client::UI::AddonJobHud::AddonJobHudGauge
   Client::UI::AddonJobHudAST0::ArcanaGaugeSimple:
     vtbls:
     - ea: 0x142299228
@@ -26338,9 +26344,13 @@ classes:
     funcs:
       0x1415abc60: ctor
   Client::UI::AddonJobHudBLM1::AstralGaugeData:
-    vtbls: []
+    vtbls:
+    - ea: 0x142299818
+      base: Client::UI::AddonJobHud::AddonJobHudGaugeData
   Client::UI::AddonJobHudBLM1::AstralGauge:
-    vtbls: []
+    vtbls:
+    - ea: 0x142299828
+      base: Client::UI::AddonJobHud::AddonJobHudGauge
   Client::UI::AddonJobHudBLM1::AstralGaugeSimple:
     vtbls:
     - ea: 0x142299868
@@ -26460,9 +26470,13 @@ classes:
     funcs:
       0x1415cd730: ctor
   Client::UI::AddonJobHudGFF0::EukrasiaGaugeData:
-    vtbls: []
+    vtbls:
+    - ea: 0x14229e6d8
+      base: Client::UI::AddonJobHud::AddonJobHudGaugeData
   Client::UI::AddonJobHudGFF0::EukrasiaGauge:
-    vtbls: []
+    vtbls:
+    - ea: 0x14229e6e8
+      base: Client::UI::AddonJobHud::AddonJobHudGauge
   Client::UI::AddonJobHudGFF0::EukrasiaGaugeSimple:
     vtbls:
     - ea: 0x14229e728
@@ -26474,9 +26488,13 @@ classes:
     funcs:
       0x1415ce9e0: ctor
   Client::UI::AddonJobHudGFF1::AddersgallGaugeData:
-    vtbls: []
+    vtbls:
+    - ea: 0x14229e9f8
+      base: Client::UI::AddonJobHud::AddonJobHudGaugeData
   Client::UI::AddonJobHudGFF1::AddersgallGauge:
-    vtbls: []
+    vtbls:
+    - ea: 0x14229ea08
+      base: Client::UI::AddonJobHud::AddonJobHudGauge
   Client::UI::AddonJobHudGFF1::AddersgallGaugeSimple:
     vtbls:
     - ea: 0x14229ea48
@@ -26524,9 +26542,13 @@ classes:
     funcs:
       0x1415b5790: ctor
   Client::UI::AddonJobHudMNK0::BeastChakraGaugeData:
-    vtbls: []
+    vtbls:
+    - ea: 0x14229aad8
+      base: Client::UI::AddonJobHud::AddonJobHudGaugeData
   Client::UI::AddonJobHudMNK0::BeastChakraGauge:
-    vtbls: []
+    vtbls:
+    - ea: 0x14229aae8
+      base: Client::UI::AddonJobHud::AddonJobHudGauge
   Client::UI::AddonJobHudMNK0::BeastChakraGaugeSimple:
     vtbls:
     - ea: 0x14229ab28
@@ -26580,9 +26602,13 @@ classes:
     funcs:
       0x1415b8850: ctor
   Client::UI::AddonJobHudNIN1v70::KazematoiGaugeData:
-    vtbls: []
+    vtbls:
+    - ea: 0x14229b498
+      base: Client::UI::AddonJobHud::AddonJobHudGaugeData
   Client::UI::AddonJobHudNIN1v70::KazematoiGauge:
-    vtbls: []
+    vtbls:
+    - ea: 0x14229b4a8
+      base: Client::UI::AddonJobHud::AddonJobHudGauge
   Client::UI::AddonJobHudNIN1v70::KazematoiGaugeSimple:
     vtbls:
     - ea: 0x14229b4e8
@@ -26831,9 +26857,13 @@ classes:
     funcs:
       0x1415c0dd0: ctor
   Client::UI::AddonJobHudSMN0::AetherflowSMNGaugeData:
-    vtbls: []
+    vtbls:
+    - ea: 0x14229cab8
+      base: Client::UI::AddonJobHud::AddonJobHudGaugeData
   Client::UI::AddonJobHudSMN0::AetherflowSMNGauge:
-    vtbls: []
+    vtbls:
+    - ea: 0x14229cac8
+      base: Client::UI::AddonJobHud::AddonJobHudGauge
   Client::UI::AddonJobHudSMN0::AetherflowSMNGaugeSimple:
     vtbls:
     - ea: 0x14229fb88
