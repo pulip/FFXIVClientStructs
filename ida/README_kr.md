@@ -325,7 +325,15 @@ show the usual hotfix churn (~100 strings) vs major-patch additions
 (+2543, coinciding with the codegen hash change); the only new
 `/command` strings after 5.01 are the DC-travel commands at 6.0, and
 the KTG screen-text strings (_KTGStart/_KTGGameover/_KTGWave/...)
-cluster at 7.56-7.58, matching Agent398's appearance.
+cluster at 7.56-7.58, matching Agent398's appearance. A full signature
+matrix (all 2,413 extracted FCS patterns x every KR rep + global
+current) shows unique-hit counts rising stepwise (694 at 5.01, 979 at
+6.58, 1633 at 7.0, 2197 at 7.3, 2385 at 7.5, 2408 at 7.58 = global), and
+ - importantly - zero patterns that fire on global-current but not on
+KR 7.58: the only two zero patterns are commented-out attributes in
+ExcelRowDescriptor.cs. Three short E8 patterns are multi-hit on both
+binaries (AtkServer/Telepo/InventoryItem), and the only patterns first
+firing at 7.58 are the new XBM agents' signatures.
 
 Notifier-family leftover `0x14213E900` resolved cross-binary: it is the
 primary table (secondary at +0x20, `0x14213E928`) of a 0x98-byte Kernel
