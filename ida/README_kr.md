@@ -315,7 +315,15 @@ migration chain (2347 classes, 297 surviving to 5.0) loses classes at
 the same epoch boundaries as KR, and the global full signature matrix
 tracks KR hit counts within ~10 patterns per version - signatures are
 region-agnostic and driven by codegen epoch, not region. TextService's
-pre-7.0 size remains unverified in both regions (similarity ~0.5). Distinct printable
+pre-7.0 size remains unverified in both regions (similarity ~0.5).
+Era-specific upstream `data.yml` snapshots (git history from 5.45 on)
+confirm the counts differ by era - 510 classes at 5.58/6.0 (partial
+ymls), 2006 at 6.58, 2115 at 7.0, 3139 at 7.35, 3564 current - mixing
+genuine additions with FCS discovery completeness and renames
+(86 era-only names at 6.58). Build-matched era ymls validate the
+global chain at 94-99% EA agreement; mismatched builds score ~0%
+because hotfix relinks shift every EA, so era comparisons must match
+the exe build date in the yml `version:` header. Distinct printable
 strings (>=8 chars) per major rep: 5.01=15688, 6.0=16407, 7.0=18770,
 7.58=20176. Byte-pattern searches for the AtkModule/RaptureAtkModule
 -0x10 layout divergence gave no discriminating signal; its origin
