@@ -6,10 +6,10 @@ Produced with the Ghidra version-tracking pipeline plus live verification agains
 KR client (see `docs/kr-verification.md`). Use it with `ffxiv_idarename.py` exactly like
 `data.yml`, but for the KR executable only.
 
-Contents: funcs 311 / class funcs 8,564 / vtbls 3,693 / globals 149.
+Contents: funcs 311 / class funcs 8,564 / vtbls 3,725 / globals 149.
 Unresolved: 29 manual-queue lines remain (1 window class:
 InfoProxyPageInterface, plus 28 triage-suspect function names). They are
-absent, not wrong. Beyond the queue, 53 KR classes whose global counterpart
+absent, not wrong. Beyond the queue, 21 KR classes whose global counterpart
 has a vtable still have none here.
 
 2026-12-09 live harvest: all 509 entries of `AgentModule::_agents` were recovered from

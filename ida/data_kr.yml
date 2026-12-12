@@ -5375,7 +5375,8 @@ classes:
       0x140147740: OnClipboardDataChanged
       0x1401477d0: OnClipboardViewerChainChanged
   Common::Configuration::ConfigBase::ChangeEventInterface:
-    vtbls: []
+    vtbls:
+    - ea: 0x14210e848
     vfuncs:
       0x0: dtor
       0x1: OnConfigChange
@@ -7934,17 +7935,22 @@ classes:
   Client::Graphics::JobSystem<Apricot::Engine::Core>::JobQueue:
     vtbls: []
   Apricot::ILoaderListenner:
-    vtbls: []
+    vtbls:
+    - ea: 0x14215a8f8
   Apricot::IInstanceListenner:
-    vtbls: []
+    vtbls:
+    - ea: 0x14215a918
     vfuncs:
       0x0: dtor
       0x1: GetCaster
       0x6: GetTarget
   Apricot::IHandleListenner:
-    vtbls: []
+    vtbls:
+    - ea: 0x14215a9a0
   Apricot::ApricotListenner:
-    vtbls: []
+    vtbls:
+    - ea: 0x14215ab50
+      base: Client::System::Threading::Thread
     funcs:
       0x14038aeb0: SoundPlay
   Apricot::ApricotInstanceListenner:
