@@ -324,6 +324,28 @@ is KR+0x10-smaller in global at every sampled version from 5.01/5.0
 through 7.58 (divergence predates 5.0), while RaptureAtkModule is
 identical at 6.0 (0x28050) and global = KR+0x10 from 6.1 onward
 (divergence origin: global 6.1 growth).
+
+Correction (2026-12-12, deleting-size audit): comparing per-class
+deleting-dtor sizes between KR and global exposed a systematic
+misassignment in the InstanceContent factory family. The KR factory
+dispatch (content id -> case -> ctor -> primary vtable) is identical
+in structure to global's, with alloc sizes matching at all 447 ids,
+but KR .rdata order for this family differs from global's, so the
+order-alignment assignment behind this file had permuted identities:
+e.g. the table filed as InstanceContentDungeonAery is constructed for
+a different content id, and the true Aery table was filed as
+InstanceContentRaidAlexanderSon004. 218 primary vtables across 234
+factory-family classes have been reassigned by dispatch-id /
+factory-case correspondence (BeginnerTrainingExercise and the
+GuildOrder/RivalWing director swaps resolved via ctor store
+patterns); all 234 now match global deleting sizes, with zero
+duplicate primaries and entry counts unchanged (3774). Remaining
+deleting-size mismatches outside this factory - PublicContent (9),
+AddonJobHud (33) and a few singletons (LobbyClientModule,
+AutoCraft/NormalCraftCallback, ExcelSheetWaiter,
+MyGameLoginCallback, GroupPoseEventHandler, AtkComponentTextInput) -
+are suspected misassignments in other factories and are not yet
+remapped.
 Era-specific upstream `data.yml` snapshots (git history from 5.45 on)
 confirm the counts differ by era - 510 classes at 5.58/6.0 (partial
 ymls), 2006 at 6.58, 2115 at 7.0, 3139 at 7.35, 3564 current - mixing
