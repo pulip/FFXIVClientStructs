@@ -18053,11 +18053,15 @@ classes:
       0x14175f9d0: RequestBuybackUpdate
       0x14175fba0: StartReadGilShopItems
   Client::Game::Event::ShopEventHandler::ProxyInterface:
-    vtbls: []
+    vtbls:
+    - ea: 0x1422cdf58
+      base: Component::GUI::AtkModuleInterface::AtkEventInterface
   Client::Game::Event::ShopEventHandler::AgentProxy:
     instances:
     - ea: 0x1428c2900
-    vtbls: []
+    vtbls:
+    - ea: 0x1422cd5d8
+      base: Client::Game::Event::ShopEventHandler::ProxyInterface
   Client::Game::Event::ShopEventHandler::YesNoProxy:
     instances:
     - ea: 0x1428c2930
