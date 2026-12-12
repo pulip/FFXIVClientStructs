@@ -1311,9 +1311,13 @@ classes:
     - ea: 0x14249d0f8
       base: Application::Network::WorkDefinitions::Base
   Application::Network::WorkDefinitions::QuestWork:
-    vtbls: []
+    vtbls:
+    - ea: 0x1421a5480
+      base: Application::Network::WorkDefinitions::Base
   Application::Network::WorkDefinitions::LeveWork:
-    vtbls: []
+    vtbls:
+    - ea: 0x1421a5488
+      base: Application::Network::WorkDefinitions::Base
   Application::Network::WorkDefinitions::DailyQuestWork:
     vtbls:
     - ea: 0x14249f3a8
@@ -1369,7 +1373,9 @@ classes:
     vtbls:
     - ea: 0x14243ee20
   Sqex::Socket::Socket:
-    vtbls: []
+    vtbls:
+    - ea: 0x14249cc30
+      base: Client::Network::Socket::Socket
   ? Component::Network::IpcChannel::ConnectionManagerTmpl<Application::Network::ZoneProtoChannel::ZoneProtoUp,Application::Network::ZoneProtoChannel::ZoneProtoDown>
   : vtbls:
     - ea: 0x14249f590
@@ -3571,7 +3577,9 @@ classes:
       0x140bf2fa0: Finalizer
   Client::Game::SheetWaiter<Client::Game::UI::ScenarioTextReader>: null
   Client::Game::UI::ScenarioTextSheetWaiter:
-    vtbls: []
+    vtbls:
+    - ea: 0x1421c0cb8
+      base: Client::Game::SheetWaiter<Client::Game::UI::ScenarioTextReader>
   Client::Game::UI::ScenarioTextReader:
     vtbls:
     - ea: 0x1421bf880
@@ -6587,25 +6595,33 @@ classes:
     - ea: 0x14214bcd8
       base: Client::System::Resource::Handle::ResourceHandleFactory
   Client::System::Resource::Handle::ControlPointResourceHandle:
-    vtbls: []
+    vtbls:
+    - ea: 0x1422dcf20
+      base: Client::System::Resource::Handle::DefaultResourceHandle
   Client::System::Resource::Handle::ControlPointResourceHandleFactory:
     vtbls:
     - ea: 0x14214f0b8
       base: Client::System::Resource::Handle::ResourceHandleFactory
   Client::System::Resource::Handle::CameraShakeResourceHandle:
-    vtbls: []
+    vtbls:
+    - ea: 0x1422dd220
+      base: Client::System::Resource::Handle::DefaultResourceHandle
   Client::System::Resource::Handle::CameraShakeResourceHandleFactory:
     vtbls:
     - ea: 0x14214f0d0
       base: Client::System::Resource::Handle::ResourceHandleFactory
   Client::System::Resource::Handle::FontdataResourceHandle:
-    vtbls: []
+    vtbls:
+    - ea: 0x1422dd530
+      base: Client::System::Resource::Handle::DefaultResourceHandle
   Client::System::Resource::Handle::FontdataResourceHandleFactory:
     vtbls:
     - ea: 0x1421505e8
       base: Client::System::Resource::Handle::ResourceHandleFactory
   Client::System::Resource::Handle::GaijiFontdataResourceHandle:
-    vtbls: []
+    vtbls:
+    - ea: 0x1422dd6d8
+      base: Client::System::Resource::Handle::DefaultResourceHandle
   Client::System::Resource::Handle::GaijiFontdataResourceHandleFactory:
     vtbls:
     - ea: 0x142150600
@@ -13068,9 +13084,13 @@ classes:
     - ea: 0x14219a780
       base: Client::UI::Shell::RaptureShellCommandInterface
   Client::UI::Shell::ShellCommandSoundConfig:
-    vtbls: []
+    vtbls:
+    - ea: 0x14219a7a0
+      base: Client::UI::Shell::RaptureShellCommandInterface
   Client::UI::Shell::ShellCommandNameplateConfig:
-    vtbls: []
+    vtbls:
+    - ea: 0x14219a7b8
+      base: Client::UI::Shell::RaptureShellCommandInterface
   Client::Game::Character::BattleChara:
     vtbls:
     - ea: 0x1421a15f8
@@ -27005,7 +27025,9 @@ classes:
       0x141754030: PlayAnimation
       0x141754160: UpdateTimelinesByBitmask
   Client::Game::Object::Treasure:
-    vtbls: []
+    vtbls:
+    - ea: 0x1422cc690
+      base: Client::Game::Object::GameObject
   Client::Game::Object::GatheringPointObject::GatheringPointObjectImplBase:
     vtbls:
     - ea: 0x1422cc900
