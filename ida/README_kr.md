@@ -6,11 +6,11 @@ Produced with the Ghidra version-tracking pipeline plus live verification agains
 KR client (see `docs/kr-verification.md`). Use it with `ffxiv_idarename.py` exactly like
 `data.yml`, but for the KR executable only.
 
-Contents: funcs 311 / class funcs 8,564 / vtbls 3,678 / globals 149.
-Unresolved: 30 manual-queue lines remain (2 window classes:
-ChatClient::RaptureChannelManager and InfoProxyPageInterface, plus 28
-triage-suspect function names). They are absent, not wrong. Beyond the queue,
-68 KR classes whose global counterpart has a vtable still have none here.
+Contents: funcs 311 / class funcs 8,564 / vtbls 3,693 / globals 149.
+Unresolved: 29 manual-queue lines remain (1 window class:
+InfoProxyPageInterface, plus 28 triage-suspect function names). They are
+absent, not wrong. Beyond the queue, 53 KR classes whose global counterpart
+has a vtable still have none here.
 
 2026-12-09 live harvest: all 509 entries of `AgentModule::_agents` were recovered from
 their shadow (hooked) vtables; 36 missing agent vtables and 24 verified non-agent vtables
@@ -114,3 +114,8 @@ ChannelManagerBase from its ctor, NetBufferFactoryTmpl<ChatUp>, plus real
 tables replacing 588-block claims for NetBufferFactoryInterface<ChatUp>,
 Primary/TargetEntityFactoryClass<Chat>, ChannelManagerCoreTmpl<Chat> -
 spacings 0x18/0x98 mirror the Zone chain exactly).
+
+IDA pass 3: ChatClient::RaptureChannelManager (ctor pattern identical to
+ZoneClient's: core-ctor call, vptr store at 0x14249C948, 624-byte connection
+alloc), and AddonJobHud gauge pairs for AST0/BLM1/GFF0/GFF1/MNK0/NIN1v70/SMN0
+(ctor stores at FCS DataPrevious/DataCurrent/GaugeStandard offsets).
