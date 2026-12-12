@@ -200,19 +200,20 @@ against the live KR client (SystemConfig Language config value = 6), so
 SocialMemberLanguage/SelectedLanguages bit numbering (Korean = 6 / 1<<6)
 matches QueuePackets.Language and the other Language enums.
 
-Previous-patch sweep (2026-12-12, KR builds 6.58, 7.00-7.50 x2 in
-`../korean` plus current 7.58): the language switch is byte-stable across
-all 17 binaries (lea order japanese/english/german/french/china,
+Previous-patch sweep (2026-12-12, extended same day to the full
+`../korean` collection, representative latest build per patch version,
+5.01-7.58): the language switch is byte-stable across the entire range
+(lea order japanese/english/german/french/china,
 `cmp edx, 5`, no korean/taiwanese strings), so the 4/5 China slots and the
->=6 default predate 6.58; Korean = 6 was never a language-helper case.
+>=6 default already exist in 5.01; Korean = 6 was never a language-helper case.
 The LuaActor family (11 two-entry tables sharing slot1) exists in every
 build with the same dtor-delete sizes (LuaActor 0x80, the two abstract
 tables and most subclasses 0x88, LuaRetainer/LuaCompanion 0x90). In
-6.58-7.05 the tables are split in .rdata (LuaActor + one abstract
+5.4-7.05 the tables are split in .rdata (LuaActor + one abstract
 adjacent, an 8-table run starting with the other abstract followed by
 LuaEventNpc/LuaBattleNpc/LuaRetainer/LuaCompanion/LuaEventObject/
 LuaHousingEventObject/LuaAetheryte in factory-branch order, LuaPc
-separate); from 7.10 on they form one contiguous run
+separate; the run is 9 tables in 5.01-5.3); from 7.10 on they form one contiguous run
 (`0x80,0x88,0x88,0x88,0x88,0x90,0x90,0x88,0x88,0x88,0x88`, KR 7.58 at
 `0x1421AE6C8`, global at `0x1421BED60`). Cluster run-start EAs per KR
 patch: 6.58 `0x141A51128`, 7.00 `0x141F33248`, 7.01 `0x141F32D98`,
@@ -236,36 +237,43 @@ Unnamed-agent patch history (same sweep; tables tracked across builds by
 normalized slot-function head hashes, slots 0-7): present already in 6.58
 are 225, 237, 287, 435 (and 259 by TU position, its slot0 being generic);
 144 (two tables share its first-8 slot hashes in every build - live vptr
-pick is `0x1421C2580`), 311, 329, 330 and 349 first appear by 7.00;
-291 by 7.10 (7.00 inconclusive, slots 4-7 changed); 288 and 295 are absent
-through 7.25 and present from 7.35; 400 is absent through 7.45hotfix and
-present from 7.50; 398 matches in none of the 16 previous-patch binaries
-and only in current 7.58, so it was introduced after 7.50 (2026.05). From
+pick is `0x1421C2580`), and 291, 311, 329, 330 and 349 first appear at
+7.00 (291 matches at its TU-consistent address from 7.00 on, best=3 until
+the 7.20 codegen shift); 288 and 295 are absent through KR 7.25 and
+present (8/8 slots) from KR 7.3 on - introduced exactly in 7.3; 400 is
+absent through 7.45hotfix and present from 7.50; 398 is absent in the
+7.51, 7.55, 7.56 and 7.57 representative builds and present only from
+7.58 - introduced exactly in 7.58. From
 7.20 onward most agents match all 8 fingerprint slots; before that,
 codegen differences in slots 4-7 cause partial matches, so
 pre-7.20 "absent" verdicts other than 288/295/400/398 (slot0-level
-searches) are brackets, not proofs. No identity is proven by this;
+searches) are brackets, not proofs. Hash matching is unreliable before
+6.4 (only slot0 matches for 225/259/287, nothing for the rest); for 225
+the slot16 string "/beginnerchannelinvitation on" and its sole lea site
+are present from 5.01, which bounds its handler code to <=5.01. No identity is proven by this;
 first-appearance brackets only corroborate the TU associations above
-(e.g. 288/295 arriving together in the 7.35 window).
+(e.g. 288/295 arriving together in KR 7.3).
 
 Patch-notes cross-check (2026-12-12): KR and global patch timing synced
 from 7.5 (2026-04-28), so KR binary dates before that lag global by
-~2 months. The 288/295 bracket therefore spans KR 7.3/7.31/7.35 (global
-7.3 San d'Oria alliance raid + chat bubbles, 7.35 Pilgrim's Traverse
-deep dungeon + Monster Hunter Wilds crossover + CC season 17); neither
-headline feature matches their TU associations (288 is referenced only
-from PvP-team-TU functions, together with 311; 295 is dispatched
+~2 months. With the full binary set, 288/295 are now pinpointed to
+KR 7.3 itself (absent in KR 7.25, 8/8-slot match in KR 7.3): global 7.3
+brought the San d'Oria alliance raid, chat bubbles, a new CC arena and
+treasure dungeon; none matches their TU associations (288 is referenced
+only from PvP-team-TU functions, together with 311; 295 is dispatched
 alongside EurekaElementalHud 292 and EurekaChainInfo 294 in one helper
 and referenced from AgentEurekaElementalHud's ctor), so patch notes do
 not name them. The KTG family is the exception: AgentKTGHud (397),
 AgentKTGEnterDialogue (399), AgentKTGResult (401) and Unk400 all first
-appear at KR 7.50, while 398 is still absent there (slot0-level search)
-and present in current 7.58. KTG = Keybound Brawler (Dalamud glossary),
-the Gold Saucer typing duty introduced in patch 7.57 (2026-10-28);
+appear at KR 7.50, while 398 is still absent in the 7.51/7.55/7.56/7.57
+representative builds and present from KR 7.58. KTG = Keybound Brawler
+(Dalamud glossary), the Gold Saucer typing duty that launched
+2026-10-28 (KR 7.58 exe builds start 2026-10-27; global patch numbering
+calls it 7.57 content);
 398's only callers are ProcessChatBoxEntry, AgentKTGHud's ctor TU and
 InstanceContentCrucibleOfTheUnbroken::UseItem, matching the FCS comment
-"deals with input for KTG". 398 was therefore introduced in the
-7.51-7.58 window, most plausibly with 7.57's Keybound Brawler launch,
+"deals with input for KTG". 398 was therefore introduced exactly in
+KR 7.58, with the Keybound Brawler launch window,
 as the KTG typing-input agent (hypothesis: AgentKTGInput; not filed,
 global enum also remains Unk398).
 
