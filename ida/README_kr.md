@@ -309,6 +309,18 @@ strings (>=8 chars) per major rep: 5.01=15688, 6.0=16407, 7.0=18770,
 patch remains undetermined. Per-version tables are in the local KR
 notes (`global/kr_patch_history.md`).
 
+All-class coverage (deep pass): matching current-KR classes' slot0+slot1
+head hashes against each representative patch gives a stepwise curve -
+~11% across 5.x, 13% at 5.5, 15% through 6.0-6.38, 18% at 6.4-6.58, 35% at
+7.0, 38% at 7.1, 68% at 7.2, 80% at 7.3, 93% at 7.4, 99% at 7.5, 100% at
+7.58 - i.e. per-area codegen/PGO epochs at 5.5, 6.0, 6.4, 7.0, 7.1, 7.2,
+7.3, 7.4, 7.5 on top of the 7.0 linker change. Of 549 agent fingerprints
+(534 named + 15 unnamed), exact-hash first matches accumulate as 15 by
+6.4, 150 by 7.0, 333 by 7.2, 488 by 7.3, 515 by 7.4, 537 by 7.5, 547 by
+7.58; most epoch-boundary jumps are codegen unlocks, not introductions
+(the separately verified introductions remain 288/295 at KR 7.3, the KTG
+family at KR 7.5, and 398 at KR 7.58).
+
 Notifier-family leftover `0x14213E900` resolved cross-binary: it is the
 primary table (secondary at +0x20, `0x14213E928`) of a 0x98-byte Kernel
 Resource subclass whose ctor (`0x14021DDD0`, sole lea site for both
