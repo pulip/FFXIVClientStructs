@@ -1431,7 +1431,9 @@ classes:
   : vtbls:
     - ea: 0x1424a1398
   ? Component::Network::IpcChannel::PrimaryEntityFactoryClass_LF<Application::Network::ZoneProtoChannel::ZoneProtoUp,Application::Network::ZoneProtoChannel::ZoneProtoDown>
-  : vtbls: []
+  : vtbls:
+    - ea: 0x1424a1430
+      base: Component::Network::IpcChannel::PrimaryEntityFactoryClass<Application::Network::ZoneProtoChannel::ZoneProtoUp,Application::Network::ZoneProtoChannel::ZoneProtoDown>
   Application::Network::ChatClient::RaptureChannelManager:
     vtbls: []
   ? Component::Network::IpcChannel::ChannelManagerOnSingleConnectionTmpl<Application::Network::ZoneProtoChannel::ChatProtoUp,Application::Network::ZoneProtoChannel::ChatProtoDown>
@@ -1444,13 +1446,15 @@ classes:
       base: Component::Network::IpcChannel::ChannelManagerCoreTmpl<Application::Network::ChatProtoChannel::ChatProtoUp,Application::Network::ChatProtoChannel::ChatProtoDown>
   ? Component::Network::IpcChannel::ChannelManagerCoreTmpl<Application::Network::ChatProtoChannel::ChatProtoUp,Application::Network::ChatProtoChannel::ChatProtoDown>
   : vtbls:
-    - ea: 0x142588108
+    - ea: 0x14249c5a8
       base: Component::Network::IpcChannel::ChannelManagerBase
   Component::Network::IpcChannel::NetBufferFactoryInterface<Application::Network::ZoneProtoChannel::ChatProtoUp>:
     vtbls:
-    - ea: 0x142588178
+    - ea: 0x14249c678
   Component::Network::IpcChannel::NetBufferFactoryTmpl<Application::Network::ZoneProtoChannel::ChatProtoUp>:
-    vtbls: []
+    vtbls:
+    - ea: 0x14249c6a0
+      base: Component::Network::IpcChannel::NetBufferFactoryInterface<Application::Network::ZoneProtoChannel::ChatProtoUp>
   Component::Network::IpcChannel::NetBufferFactoryTmpl_LF<Application::Network::ZoneProtoChannel::ChatProtoUp>:
     vtbls:
     - ea: 0x14249c6d8
@@ -1468,14 +1472,17 @@ classes:
       base: Component::Network::IpcChannel::NetBufferFactoryTmpl<Application::Network::ZoneProtoChannel::ChatProtoDown>
   ? Component::Network::IpcChannel::PrimaryEntityFactoryClass<Application::Network::ZoneProtoChannel::ChatProtoUp,Application::Network::ZoneProtoChannel::ChatProtoDown>
   : vtbls:
-    - ea: 0x142588238
+    - ea: 0x14249cb20
   ? Component::Network::IpcChannel::TargetEntityFactoryClass<Application::Network::ZoneProtoChannel::ChatProtoUp,Application::Network::ZoneProtoChannel::ChatProtoDown>
   : vtbls:
-    - ea: 0x142588250
+    - ea: 0x14249cb38
   ? Component::Network::IpcChannel::PrimaryEntityFactoryClass_LF<Application::Network::ZoneProtoChannel::ChatProtoUp,Application::Network::ZoneProtoChannel::ChatProtoDown>
-  : vtbls: []
+  : vtbls:
+    - ea: 0x14249cbd0
+      base: Component::Network::IpcChannel::PrimaryEntityFactoryClass<Application::Network::ZoneProtoChannel::ChatProtoUp,Application::Network::ZoneProtoChannel::ChatProtoDown>
   Component::Network::IpcChannel::ChannelManagerBase:
-    vtbls: []
+    vtbls:
+    - ea: 0x1424a1490
     vfuncs:
       0x0: dtor
   Client::Game::Network::PacketElement:
@@ -2418,7 +2425,7 @@ classes:
       0x140842660: SetNameForContentId
   Client::Game::WeatherManager::WeatherInterface:
     vtbls:
-    - ea: 0x142588288
+    - ea: 0x1421cb180
     vfuncs:
       0x0: dtor
       0x1: IsActive
@@ -2430,9 +2437,13 @@ classes:
       0x7: GetIsCurrentWeatherForced
       0x8: GetIsNextWeatherForced
   Client::Game::WeatherManager::ServerWeather:
-    vtbls: []
+    vtbls:
+    - ea: 0x1421cb1c8
+      base: Client::Game::WeatherManager::WeatherInterface
   Client::Game::WeatherManager::Weather:
-    vtbls: []
+    vtbls:
+    - ea: 0x1421cb210
+      base: Client::Game::WeatherManager::ServerWeather
   Client::Game::WeatherManager:
     instances:
     - ea: 0x1428b1f50
@@ -3302,7 +3313,9 @@ classes:
   Client::Game::UI::Revive:
     instances:
     - ea: 0x142acf970
-    vtbls: []
+    vtbls:
+    - ea: 0x1421befc8
+      base: Component::GUI::AtkModuleInterface::AtkEventInterface
   Client::Game::UI::Inspect:
     instances:
     - ea: 0x142acf9a0
@@ -3642,7 +3655,8 @@ classes:
   Client::Game::UI::LimitBreakController:
     instances:
     - ea: 0x142adf280
-    vtbls: []
+    vtbls:
+    - ea: 0x1421befb0
     vfuncs:
       0x0: dtor
     funcs:
@@ -3651,7 +3665,8 @@ classes:
   Client::Game::TitleController:
     instances:
     - ea: 0x142af3e80
-    vtbls: []
+    vtbls:
+    - ea: 0x1421befb8
     vfuncs:
       0x0: dtor
     funcs:
@@ -3659,7 +3674,8 @@ classes:
   Client::Game::TitleList:
     instances:
     - ea: 0x142adf298
-    vtbls: []
+    vtbls:
+    - ea: 0x1421befc0
     vfuncs:
       0x0: dtor
     funcs:

@@ -6,12 +6,11 @@ Produced with the Ghidra version-tracking pipeline plus live verification agains
 KR client (see `docs/kr-verification.md`). Use it with `ffxiv_idarename.py` exactly like
 `data.yml`, but for the KR executable only.
 
-Contents: funcs 311 / class funcs 8,564 / vtbls 3,652 / globals 149.
-Unresolved: 40 manual-queue lines remain (12 window/shared-run/bad-EA classes
-plus 28 triage-suspect function names). They are absent, not wrong. Beyond the
-queue, 94 KR classes whose global counterpart has a vtable still have none
-here - mostly classes in order-inverted regions or with no lea-referenced
-vtable start in KR at all.
+Contents: funcs 311 / class funcs 8,564 / vtbls 3,678 / globals 149.
+Unresolved: 30 manual-queue lines remain (2 window classes:
+ChatClient::RaptureChannelManager and InfoProxyPageInterface, plus 28
+triage-suspect function names). They are absent, not wrong. Beyond the queue,
+68 KR classes whose global counterpart has a vtable still have none here.
 
 2026-12-09 live harvest: all 509 entries of `AgentModule::_agents` were recovered from
 their shadow (hooked) vtables; 36 missing agent vtables and 24 verified non-agent vtables
@@ -96,3 +95,22 @@ subobject, lea'd in its ctor) and CrossRealm secondary 0x14219B7A0 have no
 global counterpart entry and stay unfiled. Unnamed agents: all 15 have
 AddonId 0 live (addon-less agents); only Agent225's vfuncs reference a
 /beginnerchannelinvitation string.
+
+IDA pass 2: SG Door/Rotation/Clock/Transform/MovePath controllers and
+SoundPoint/PointLayoutInstance (InitAnimationHandlers + alloc-site lea
+sequence aligned with global, exact spacings), FixedSpace (0x78 spacing chain
+plus RegularAllocator.vf5 xrefs), BonePhysicsResourceHandle (ctor vptr store),
+BlacklistManager (ctor sets instance global before final vptr store),
+HelperInterface/BannerHelper/CurrencySettingHelper (exact 6-slot spacing
+chain backward from TofuHelper; BannerHelper alloc 0x50 = FCS Size),
+EventObject/AreaObject/GatheringPointObjectImplBase (EventObjectManager
+Create* memset/GameObject_ctor/vptr-store patterns), Revive/LimitBreak/
+TitleController/TitleList (UIState.ctor stores at FCS member offsets
+0x1360/0x10C70/0x10C80/0x10C88 exactly), WeatherInterface (real 9-entry
+dtor+8xpurecall table at 0x1421CB180 replaces the bogus 0x142588288 claim;
+ServerWeather/Weather follow at +0x48 spacings with dtors resetting to it),
+and the IpcChannel factory chain (PrimaryEntityFactory_LF Zone/Chat,
+ChannelManagerBase from its ctor, NetBufferFactoryTmpl<ChatUp>, plus real
+tables replacing 588-block claims for NetBufferFactoryInterface<ChatUp>,
+Primary/TargetEntityFactoryClass<Chat>, ChannelManagerCoreTmpl<Chat> -
+spacings 0x18/0x98 mirror the Zone chain exactly).
