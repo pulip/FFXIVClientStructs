@@ -3,8 +3,8 @@ globals:
   0x142119e7c: g_Common::Math::HalfPI
   0x142119e8c: g_Common::Math::PI
   0x142119ea8: g_Common::Math::TwoPI
-  0x14290d5c0: g_MemoryPoolsStart
-  0x14290d610: g_MemoryPoolsEnd
+  5411670464: g_MemoryPoolsStart
+  5411670544: g_MemoryPoolsEnd
   0x142c65bd8: g_SQEX::CDev::Engine::Sd::Driver::Bus_Buses
   0x142c65be8: g_SQEX::CDev::Engine::Sd::Driver::Bus_BusCount
   0x142c65e40: g_SQEX::Sd::Driver::Core::CoreMasterVoice_Instances
@@ -15,9 +15,9 @@ globals:
   0x142f54ac0: g_SQEX::Sd::Driver::Core::CoreSystem_SpatialAudioActive
   0x142f54ae0: g_SQEX::Sd::Driver::Core::CoreSystem_CaptureMode
   0x142f55050: g_SQEX::Sd::Driver::WASAPI::AudioRenderer_Instances
-  0x142f6b268: g_SQEX::CDev::Engine::Sd::Driver::RootSound_IgnorePlayerCategoryVolume
-  0x142136e80: g_NumberArraySizes
-  0x142137090: g_StringArraySizes
+  5418346312: g_SQEX::CDev::Engine::Sd::Driver::RootSound_IgnorePlayerCategoryVolume
+  5403461984: g_NumberArraySizes
+  5403462512: g_StringArraySizes
   0x142136e48: g_ExtendArraySizes
   0x142189780: g_HUDScaleTable
   0x1428b2380: g_ClientInstanceLimit
@@ -28,11 +28,11 @@ globals:
   0x1428a60a0: g_LanguageCharArr
   0x1428a84d8: g_Client::Game::Control::InputManager_MouseButtonHoldState
   0x1428a85d0: g_GlobalUIScale
-  0x1428bd640: g_Component::GUI::AtkFontManager_GameFontTable
-  0x1428bda20: g_Component::GUI::AtkFontManager_LobbyFontTableStandardResolution
-  0x1428bde00: g_Component::GUI::AtkFontManager_LobbyFontTableHighResolution
+  5411341888: g_Component::GUI::AtkFontManager_GameFontTable
+  5411342880: g_Component::GUI::AtkFontManager_LobbyFontTableStandardResolution
+  5411343872: g_Component::GUI::AtkFontManager_LobbyFontTableHighResolution
   0x1428c4490: g_BoneSimulatorFrameRate
-  0x1428d90c4: g_ForceOverrideSimulationTime
+  5411456148: g_ForceOverrideSimulationTime
   0x1428d6058: g_StackCookie
   0x1428d6050: g_InverseStackCookie
   0x142906cf8: g_stdout
@@ -53,8 +53,8 @@ globals:
   0x1428fb338: g_Client::Graphics::Kernel::Notifier_FrameCount
   0x1428fb340: g_Client::Graphics::Kernel::Notifier_ListLock
   0x142a95188: g_Client::UI::Agent::CharaSelectCharacterList_CurrentCharaSelectCharacter
-  0x142a9d580: g_Client::Graphics::Render::Skeleton_SortedSkeletons
-  0x142aa5580: g_Client::Graphics::Render::Skeleton_SortedSkeletonDepthChanged
+  5413308800: g_Client::Graphics::Render::Skeleton_SortedSkeletons
+  5413341568: g_Client::Graphics::Render::Skeleton_SortedSkeletonDepthChanged
   0x142a91180: g_RenderSkeletonLinkedListStart
   0x142a91188: g_RenderSkeletonLinkedListEnd
   0x142a911d8: g_RenderModelLinkedListStart
@@ -64,7 +64,7 @@ globals:
   0x142a91490: g_Common::Math::Vector4::Zero
   0x142a919d4: g_animationFactorRemainder
   0x142a91f30: g_animationFactor
-  0x142aab420: g_PerformanceFrequency
+  5413365792: g_PerformanceFrequency
   0x142aa2af8: g_Client::Game::Control::Control_SpectatorSystem
   0x142aa2b08: g_Client::Game::Control::Control_LocalPlayerEntityId
   0x142aa2b10: g_Client::Game::Control::Control_LocalPlayer
@@ -85,12 +85,12 @@ globals:
   0x142acf718: g_Client::Game::UI::PlayerState.UnlockedTrials
   0x142acf726: g_Client::Game::UI::PlayerState.UnlockedCrystallineConflicts
   0x142acf729: g_Client::Game::UI::PlayerState.UnlockedFrontlines
-  0x142ae431b: g_Client::Game::UI::PlayerState.CompletedRaids
-  0x142ae4337: g_Client::Game::UI::PlayerState.CompletedDungeons
-  0x142ae4349: g_Client::Game::UI::PlayerState.CompletedGuildOrders
-  0x142ae4353: g_Client::Game::UI::PlayerState.CompletedTrials
-  0x142ae4361: g_Client::Game::UI::PlayerState.CompletedCrystallineConflicts
-  0x142ae4364: g_Client::Game::UI::PlayerState.CompletedFrontlines
+  5413599019: g_Client::Game::UI::PlayerState.CompletedRaids
+  5413599047: g_Client::Game::UI::PlayerState.CompletedDungeons
+  5413599065: g_Client::Game::UI::PlayerState.CompletedGuildOrders
+  5413599075: g_Client::Game::UI::PlayerState.CompletedTrials
+  5413599089: g_Client::Game::UI::PlayerState.CompletedCrystallineConflicts
+  5413599092: g_Client::Game::UI::PlayerState.CompletedFrontlines
   0x142ad2878: g_Client::Game::UI::Buddy.CompanionStats.TimeRemaining
   0x142ad28d0: g_Client::Game::UI::Buddy.BattleBuddyListPtr
   0x142adaba0: g_Client::Game::UI::ActiveDirector
@@ -105,7 +105,7 @@ globals:
   0x142afd1f4: g_Client::Game::UI::UnlockLinks
   0x142ae8660: g_Client::Game::UI::UnlockedAetherytes
   0x142ae867e: g_Client::Game::UI::UnlockedHowTos
-  0x142afd294: g_Client::Game::UI::UnlockedCompanions
+  5413701284: g_Client::Game::UI::UnlockedCompanions
   0x142ae86ef: g_Client::Game::UI::ChocoboTaxiStands
   0x142ae86fb: g_Client::Game::UI::SeenCutscenes
   0x142afd3a3: g_Client::Game::UI::UnlockedTripleTriadCards
@@ -117,9 +117,9 @@ globals:
   0x142acdbc8: g_Client::Game::QuestManager::QuestRepeatFlagsReceived
   0x142acdbc9: g_Client::Game::QuestManager::LeveQuestsReceived
   0x142acdbca: g_Client::Game::QuestManager::CompletedLeveQuestsReceived
-  0x142ae27e0: g_InitializeSceneDataValues
+  5413592032: g_InitializeSceneDataValues
   0x142acdfdc: g_InitializeSceneDataCount
-  0x1428bfee0: g_Component::SteamApi::InterfaceContext::ISteamFriends
+  5411353264: g_Component::SteamApi::InterfaceContext::ISteamFriends
   0x1428ab298: g_Component::SteamApi::InterfaceContext::ISteamUser
   0x1428ab2e0: g_Component::SteamApi::InterfaceContext::ISteamApps
   0x1428ab2c8: g_Component::SteamApi::InterfaceContext::ISteamUtils
@@ -135,17 +135,17 @@ globals:
   0x142aeb490: g_NvAPI_QueryInterface
   0x142aeb4a0: g_NvAPI_Diag_ReportCallStart
   0x142aeb4a8: g_NvAPI_Diag_ReportCallReturn
-  0x142f6bca0: ?hkaSkeletonMapperClass@@3VhkClass@@B
+  5418347872: ?hkaSkeletonMapperClass@@3VhkClass@@B
   0x142f56fd0: ?hkaAnimationContainerClass@@3VhkClass@@B
   0x142f57840: ?hkReferencedObjectClass@@3VhkClass@@B
   0x142f61ff8: ?hkMonitorStream__m_instance@@3V?$hkThreadLocalData@PEAVhkMonitorStream@@@@A
   0x142f64160: ?hkMeshShapeClass@@3VhkClass@@B
-  0x142f795b0: ?hkSkinnedRefMeshShapeClass@@3VhkClass@@B
+  5418404496: ?hkSkinnedRefMeshShapeClass@@3VhkClass@@B
   0x142f7b160: ?hkRootLevelContainerClass@@3VhkClass@@B
   0x142f666c0: ?s_instance@?$hkSingleton@VhkBuiltinTypeRegistry@@@@2PEAVhkBuiltinTypeRegistry@@EA
   0x142f66710: ?s_instance@?$hkSingleton@VhkSerializeDeprecated@@@@2PEAVhkSerializeDeprecated@@EA
   0x142f7ecd8: ?s_instance@?$hkSingleton@VhkVtableClassRegistry@@@@2PEAVhkVtableClassRegistry@@EA
-  0x1428aa350: g_Client::Game::Control::PoseTypeInfoList
+  5403794256: g_Client::Game::Control::PoseTypeInfoList
   0x1428d754c: g_SQEX::CDev::Engine::Sd::Driver::RootSound_PlayerCategoryVolumes
   0x14211b060: g_MemoryPoolConfig
   0x142130870: g_UIColorTable
