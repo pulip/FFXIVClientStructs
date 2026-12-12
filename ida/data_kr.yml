@@ -20045,7 +20045,7 @@ classes:
       0x141aafe50: OnFinishCutscene
   Client::Game::InstanceContent::PublicContentTripleTriad:
     vtbls:
-    - ea: 0x1421bc128
+    - ea: 0x1421b1360
       base: Client::Game::InstanceContent::PublicContentDirector
   Client::Game::InstanceContent::PublicContentEureka:
     vtbls:
@@ -20056,11 +20056,11 @@ classes:
       0x140bb40a0: GetState
   Client::Game::InstanceContent::PublicContentRising:
     vtbls:
-    - ea: 0x1421ba858
+    - ea: 0x1421b38b0
       base: Client::Game::InstanceContent::PublicContentDirector
   Client::Game::InstanceContent::PublicContentLeapOfFaith:
     vtbls:
-    - ea: 0x1421b9bd8
+    - ea: 0x1421b4500
       base: Client::Game::InstanceContent::PublicContentDirector
   Client::Game::InstanceContent::PublicContentEurekaHydatos:
     vtbls:
@@ -20088,7 +20088,7 @@ classes:
       0x141ab7370: IsActive
   Client::Game::InstanceContent::PublicContentBozja:
     vtbls:
-    - ea: 0x1421b8f58
+    - ea: 0x1421b69f0
       base: Client::Game::InstanceContent::PublicContentDirector
     funcs:
       0x140bb92f0: GetInstance
@@ -20101,15 +20101,15 @@ classes:
       base: Client::Game::InstanceContent::PublicContentBozja
   Client::Game::InstanceContent::PublicContentDelubrum:
     vtbls:
-    - ea: 0x1421b7668
+    - ea: 0x1421b9bd8
       base: Client::Game::InstanceContent::PublicContentBozja
   Client::Game::InstanceContent::PublicContentDelubrumSavage:
     vtbls:
-    - ea: 0x1421b69f0
+    - ea: 0x1421ba858
       base: Client::Game::InstanceContent::PublicContentDelubrum
   Client::Game::InstanceContent::PublicContentZadnor:
     vtbls:
-    - ea: 0x1421b4500
+    - ea: 0x1421b7668
       base: Client::Game::InstanceContent::PublicContentBozja
   Client::Game::InstanceContent::PublicContentMJI:
     vtbls:
@@ -20121,7 +20121,7 @@ classes:
       base: Client::Game::InstanceContent::PublicContentDirector
   Client::Game::InstanceContent::PublicContentOccultCrescent:
     vtbls:
-    - ea: 0x1421b38b0
+    - ea: 0x1421bc128
       base: Client::Game::InstanceContent::PublicContentDirector
     funcs:
       0x140bbd2f0: GetInstance
@@ -20138,7 +20138,7 @@ classes:
       0x140bc02f0: ctor
   Client::Game::InstanceContent::PublicContentNorthHorn:
     vtbls:
-    - ea: 0x1421b1360
+    - ea: 0x1421bda08
       base: Client::Game::InstanceContent::PublicContentOccultCrescent
     funcs: {}
   Client::Game::MassivePcContent::MassivePcContentDirector:
@@ -26341,7 +26341,7 @@ classes:
       0x141201e50: ctor
   Client::UI::AddonJobHud:
     vtbls:
-    - ea: 0x14229c508
+    - ea: 0x142298f48
       base: Component::GUI::AtkUnitBase
     funcs:
       0x1415a67f0: ctor
@@ -26372,7 +26372,7 @@ classes:
       0x7: Reset
   Client::UI::AddonJobHudACN0:
     vtbls:
-    - ea: 0x1422a0358
+    - ea: 0x14229c508
       base: Client::UI::AddonJobHud
     funcs:
       0x1415beca0: ctor
@@ -26390,7 +26390,7 @@ classes:
       base: Client::UI::AddonJobHudACN0::AetherflowACNGauge
   Client::UI::AddonJobHudAST0:
     vtbls:
-    - ea: 0x14229fee8
+    - ea: 0x142299268
       base: Client::UI::AddonJobHud
     funcs:
       0x1415a82a0: ctor
@@ -26408,7 +26408,7 @@ classes:
       base: Client::UI::AddonJobHudAST0::ArcanaGauge
   Client::UI::AddonJobHudBLM0:
     vtbls:
-    - ea: 0x14229fbc8
+    - ea: 0x142299588
       base: Client::UI::AddonJobHud
     funcs:
       0x1415aabe0: ctor
@@ -26426,7 +26426,7 @@ classes:
       base: Client::UI::AddonJobHudBLM0::ElementalGauge
   Client::UI::AddonJobHudBLM1:
     vtbls:
-    - ea: 0x14229f748
+    - ea: 0x1422998a8
       base: Client::UI::AddonJobHud
     funcs:
       0x1415abc60: ctor
@@ -26444,7 +26444,7 @@ classes:
       base: Client::UI::AddonJobHudBLM1::AstralGauge
   Client::UI::AddonJobHudBRD0:
     vtbls:
-    - ea: 0x14229f358
+    - ea: 0x142299bc8
       base: Client::UI::AddonJobHud
     funcs:
       0x1415ae740: ctor
@@ -26462,7 +26462,7 @@ classes:
       base: Client::UI::AddonJobHudBRD0::SongGauge
   Client::UI::AddonJobHudDNC0:
     vtbls:
-    - ea: 0x14229eef0
+    - ea: 0x14229dae8
       base: Client::UI::AddonJobHud
     funcs:
       0x1415c85c0: ctor
@@ -26480,7 +26480,7 @@ classes:
       base: Client::UI::AddonJobHudDNC0::StepGauge
   Client::UI::AddonJobHudDNC1:
     vtbls:
-    - ea: 0x14229ea88
+    - ea: 0x14229de08
       base: Client::UI::AddonJobHud
     funcs:
       0x1415c9cf0: ctor
@@ -26498,7 +26498,7 @@ classes:
       base: Client::UI::AddonJobHudDNC1::FeatherGauge
   Client::UI::AddonJobHudDRG0:
     vtbls:
-    - ea: 0x14229e768
+    - ea: 0x14229a528
       base: Client::UI::AddonJobHud
     funcs:
       0x1415b1a70: ctor
@@ -26516,7 +26516,7 @@ classes:
       base: Client::UI::AddonJobHudDRG0::DragonGauge
   Client::UI::AddonJobHudDRK0:
     vtbls:
-    - ea: 0x14229e448
+    - ea: 0x142299ee8
       base: Client::UI::AddonJobHud
     funcs:
       0x1415af8e0: ctor
@@ -26534,7 +26534,7 @@ classes:
       base: Client::UI::AddonJobHudDRK0::BloodGauge
   Client::UI::AddonJobHudDRK1:
     vtbls:
-    - ea: 0x14229e128
+    - ea: 0x14229a208
       base: Client::UI::AddonJobHud
     funcs:
       0x1415b0900: ctor
@@ -26552,7 +26552,7 @@ classes:
       base: Client::UI::AddonJobHudDRK1::DarksideGauge
   Client::UI::AddonJobHudGFF0:
     vtbls:
-    - ea: 0x14229de08
+    - ea: 0x14229e768
       base: Client::UI::AddonJobHud
     funcs:
       0x1415cd730: ctor
@@ -26570,7 +26570,7 @@ classes:
       base: Client::UI::AddonJobHudGFF0::EukrasiaGauge
   Client::UI::AddonJobHudGFF1:
     vtbls:
-    - ea: 0x14229dae8
+    - ea: 0x14229ea88
       base: Client::UI::AddonJobHud
     funcs:
       0x1415ce9e0: ctor
@@ -26606,7 +26606,7 @@ classes:
       base: Client::UI::AddonJobHudGNB0::PowderGauge
   Client::UI::AddonJobHudMCH0:
     vtbls:
-    - ea: 0x14229d4a8
+    - ea: 0x14229a848
       base: Client::UI::AddonJobHud
     funcs:
       0x1415b2c60: ctor
@@ -26666,7 +26666,7 @@ classes:
     - ea: 0x14229ae88
   Client::UI::AddonJobHudNIN0:
     vtbls:
-    - ea: 0x14229d188
+    - ea: 0x14229b208
       base: Client::UI::AddonJobHud
     funcs:
       0x1415b79a0: ctor
@@ -26684,7 +26684,7 @@ classes:
       base: Client::UI::AddonJobHudNIN0::NinkiGauge
   Client::UI::AddonJobHudNIN1v70:
     vtbls:
-    - ea: 0x14229ce68
+    - ea: 0x14229b528
       base: Client::UI::AddonJobHud
     funcs:
       0x1415b8850: ctor
@@ -26702,7 +26702,7 @@ classes:
       base: Client::UI::AddonJobHudNIN1v70::KazematoiGauge
   Client::UI::AddonJobHudPLD0:
     vtbls:
-    - ea: 0x14229cb48
+    - ea: 0x14229b848
       base: Client::UI::AddonJobHud
     funcs:
       0x1415b9ba0: ctor
@@ -26720,7 +26720,7 @@ classes:
       base: Client::UI::AddonJobHudPLD0::OathGauge
   Client::UI::AddonJobHudRDB0:
     vtbls:
-    - ea: 0x14229c828
+    - ea: 0x14229eef0
       base: Client::UI::AddonJobHud
     funcs:
       0x1415d0210: ctor
@@ -26750,7 +26750,7 @@ classes:
     - ea: 0x14229ee80
   Client::UI::AddonJobHudRDB1:
     vtbls:
-    - ea: 0x14229c1a8
+    - ea: 0x14229f358
       base: Client::UI::AddonJobHud
     funcs:
       0x1415d1dc0: ctor
@@ -26798,7 +26798,7 @@ classes:
       base: Client::UI::AddonJobHudRDM0::BalanceGauge
   Client::UI::AddonJobHudRPM0:
     vtbls:
-    - ea: 0x14229be88
+    - ea: 0x14229f748
       base: Client::UI::AddonJobHud
     funcs:
       0x1415d32f0: ctor
@@ -26816,7 +26816,7 @@ classes:
       base: Client::UI::AddonJobHudRPM0::CanvasGauge
   Client::UI::AddonJobHudRPM1:
     vtbls:
-    - ea: 0x14229b848
+    - ea: 0x14229fbc8
       base: Client::UI::AddonJobHud
     funcs:
       0x1415d50e0: ctor
@@ -26846,7 +26846,7 @@ classes:
     - ea: 0x14229fb50
   Client::UI::AddonJobHudRRP0:
     vtbls:
-    - ea: 0x14229b528
+    - ea: 0x14229e128
       base: Client::UI::AddonJobHud
     funcs:
       0x1415cb7e0: ctor
@@ -26864,7 +26864,7 @@ classes:
       base: Client::UI::AddonJobHudRRP0::SoulGauge
   Client::UI::AddonJobHudRRP1:
     vtbls:
-    - ea: 0x14229b208
+    - ea: 0x14229e448
       base: Client::UI::AddonJobHud
     funcs:
       0x1415cd050: ctor
@@ -26885,7 +26885,7 @@ classes:
       base: Client::UI::AddonJobHudRRP1::DeathGauge
   Client::UI::AddonJobHudSAM0:
     vtbls:
-    - ea: 0x14229a848
+    - ea: 0x14229be88
       base: Client::UI::AddonJobHud
     funcs:
       0x1415bd350: ctor
@@ -26903,7 +26903,7 @@ classes:
       base: Client::UI::AddonJobHudSAM0::KenkiGauge
   Client::UI::AddonJobHudSAM1:
     vtbls:
-    - ea: 0x14229a528
+    - ea: 0x14229c1a8
       base: Client::UI::AddonJobHud
     funcs:
       0x1415be1e0: ctor
@@ -26921,7 +26921,7 @@ classes:
       base: Client::UI::AddonJobHudSAM1::SenGauge
   Client::UI::AddonJobHudSCH0:
     vtbls:
-    - ea: 0x14229a208
+    - ea: 0x14229c828
       base: Client::UI::AddonJobHud
     funcs:
       0x1415c0100: ctor
@@ -26939,7 +26939,7 @@ classes:
       base: Client::UI::AddonJobHudSCH0::FaerieGauge
   Client::UI::AddonJobHudSMN0:
     vtbls:
-    - ea: 0x142299ee8
+    - ea: 0x14229cb48
       base: Client::UI::AddonJobHud
     funcs:
       0x1415c0dd0: ctor
@@ -26957,7 +26957,7 @@ classes:
       base: Client::UI::AddonJobHudSMN0::AetherflowSMNGauge
   Client::UI::AddonJobHudSMN1:
     vtbls:
-    - ea: 0x142299bc8
+    - ea: 0x14229ce68
       base: Client::UI::AddonJobHud
     funcs:
       0x1415c3710: ctor
@@ -26975,7 +26975,7 @@ classes:
       base: Client::UI::AddonJobHudSMN1::TranceGauge
   Client::UI::AddonJobHudWAR0:
     vtbls:
-    - ea: 0x1422998a8
+    - ea: 0x14229d188
       base: Client::UI::AddonJobHud
     funcs:
       0x1415c4a30: ctor
@@ -26993,7 +26993,7 @@ classes:
       base: Client::UI::AddonJobHudWAR0::BeastGauge
   Client::UI::AddonJobHudWHM0:
     vtbls:
-    - ea: 0x142299588
+    - ea: 0x14229d4a8
       base: Client::UI::AddonJobHud
     funcs:
       0x1415c5e60: ctor
@@ -27011,7 +27011,7 @@ classes:
       base: Client::UI::AddonJobHudWHM0::HealingGauge
   Client::UI::AddonJobHudXBM0:
     vtbls:
-    - ea: 0x142299268
+    - ea: 0x14229fee8
       base: Client::UI::AddonJobHud
     funcs:
       0x1415d6710: ctor
@@ -27029,7 +27029,7 @@ classes:
       base: Client::UI::AddonJobHud::AddonJobHudGauge
   Client::UI::AddonJobHudXBM1:
     vtbls:
-    - ea: 0x142298f48
+    - ea: 0x1422a0358
       base: Client::UI::AddonJobHud
     funcs:
       0x1415d9660: ctor
