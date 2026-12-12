@@ -5394,7 +5394,9 @@ classes:
       0x7: HandleZoneInitPacket
       0xa: EndRequest
   Client::UI::Info::InfoProxyPageInterface:
-    vtbls: []
+    vtbls:
+    - ea: 0x14219a9e0
+      base: Client::UI::Info::InfoProxyInterface
     vfuncs:
       0xb: AddPage
   Client::UI::Info::InfoProxyInvitedInterface:
@@ -7933,7 +7935,8 @@ classes:
     funcs:
       0x1403e0e30: ctor
   Client::Graphics::JobSystem<Apricot::Engine::Core>::JobQueue:
-    vtbls: []
+    vtbls:
+    - ea: 0x14215e930
   Apricot::ILoaderListenner:
     vtbls:
     - ea: 0x14215a8f8
@@ -27128,7 +27131,8 @@ classes:
       0x1417ea2a0: Finalizer
       0x1417ea310: Initialize
   ? Client::Graphics::JobSystem<Client::Graphics::Culling::CullingGridManager,Client::Graphics::Culling::CullingGridManager::CullingGridJob>
-  : vtbls: []
+  : vtbls:
+    - ea: 0x1422d8460
   Client::Graphics::Kernel::VertexShader:
     vtbls:
     - ea: 0x14213e6f0
@@ -27572,7 +27576,8 @@ classes:
       0x141bf8180: ctor
       0x141bf86d0: GetResourceData
   Client::System::Scheduler::Base::BaseInstanceObject:
-    vtbls: []
+    vtbls:
+    - ea: 0x1422e2f10
   Client::System::Scheduler::SchedulerInstanceObject:
     vtbls:
     - ea: 0x1422e3150
@@ -27819,11 +27824,17 @@ classes:
     - ea: 0x142530588
       base: SQEX::CDev::Engine::Sd::SdMemoryAllocator
   SQEX::Sd::FixedList<1,SQEX::Sd::Driver::Core::CoreSourceVoice*>:
-    vtbls: []
+    vtbls:
+    - ea: 0x142530610
+      base: SQEX::Sd::SeadObject<1,8>
   SQEX::Sd::FixedList<1,SQEX::Sd::Driver::Core::CoreSubmixVoice*>:
-    vtbls: []
+    vtbls:
+    - ea: 0x142530618
+      base: SQEX::Sd::SeadObject<1,8>
   SQEX::Sd::List<1,SQEX::Sd::Driver::Core::CoreSourceVoice*>:
-    vtbls: []
+    vtbls:
+    - ea: 0x142530620
+      base: SQEX::Sd::SeadObject<1,8>
   SQEX::Sd::SeadObject<1,8>:
     vtbls:
     - ea: 0x1425308a0
