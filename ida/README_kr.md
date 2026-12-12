@@ -277,6 +277,23 @@ KR 7.58, with the Keybound Brawler launch window,
 as the KTG typing-input agent (hypothesis: AgentKTGInput; not filed,
 global enum also remains Unk398).
 
+Deep-history similarity pass (same day, 5.01/5.58/6.0/6.38 reps,
+normalized-insn similarity on slots 0/2/3 instead of exact hashes):
+225 (0.90 by 6.0, string handler already in 5.01), 237 and 259 (0.95-0.98
+by 6.0; the two are not individually separable in 5.x, where both score
+~0.72 against the same candidate tables) and 435 (0.82 by 6.0) are all
+present well before their first exact-hash matches (6.4/6.58) - those
+were code generation shifts, not introductions. 287 stays weaker
+(0.61-0.64) and is only exact-hash confirmed from 6.4. A per-patch
+migration table (language-switch function EA and Lua cluster EA/sizes
+per version, 5.01-7.58) is kept in the local KR notes
+(`global/kr_patch_history.md`, unversioned). The Kernel five-slot
+family containing `0x14213E900` (six tables sharing slot0/slot1 head
+hashes) already exists in 5.01; the specific E900 table remains
+indistinguishable by slot hashes. TextService's KR size 0x20 is also
+confirmed at KR 7.0 (scalar deleting dtor passes 0x20); pre-7.0 the
+dtor hash differs and the size there is unverified.
+
 Notifier-family leftover `0x14213E900` resolved cross-binary: it is the
 primary table (secondary at +0x20, `0x14213E928`) of a 0x98-byte Kernel
 Resource subclass whose ctor (`0x14021DDD0`, sole lea site for both
