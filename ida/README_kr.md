@@ -6,12 +6,12 @@ Produced with the Ghidra version-tracking pipeline plus live verification agains
 KR client (see `docs/kr-verification.md`). Use it with `ffxiv_idarename.py` exactly like
 `data.yml`, but for the KR executable only.
 
-Contents: funcs 311 / class funcs 8,564 / vtbls 3,310 / globals 149.
-Unresolved: 95 manual-queue lines remain (67 window/shared-run/bad-EA classes
+Contents: funcs 311 / class funcs 8,564 / vtbls 3,634 / globals 149.
+Unresolved: 52 manual-queue lines remain (24 window/shared-run/bad-EA classes
 plus 28 triage-suspect function names). They are absent, not wrong. Beyond the
-queue, 380 KR classes whose global counterpart has a vtable still have none
-here - mostly Addon* and other classes whose KR ctor/vfuncs were never mapped,
-so neither the live harvest nor ctor alignment can reach them yet.
+queue, 107 KR classes whose global counterpart has a vtable still have none
+here - mostly classes in order-inverted regions or with no lea-referenced
+vtable start in KR at all.
 
 2026-12-09 live harvest: all 509 entries of `AgentModule::_agents` were recovered from
 their shadow (hooked) vtables; 36 missing agent vtables and 24 verified non-agent vtables
@@ -52,3 +52,20 @@ the binaries and kept lea alignments to the global EA: 6 more at sim 1.0
 (DomanEnclaveManager, QuestCustomTodoManager, two ResourceHandles,
 ObjectManager, SchedulerResourceManagement). The remaining empty classes have
 no labeled function pair that loads their vtable in both binaries.
+
+Fourth pass (same day): .rdata order alignment. Global and KR vtable order
+agree for ~92% of mapped entries (266 inversions in 3,310). Between consecutive
+mapped anchors whose order agrees, if the KR slot distance exactly equals the
+global slot distance, segment boundaries from global spacings predict each
+empty table's KR start; 267 such candidates also have a KR lea reference and a
+code-pointer first entry (225 with fully clean segments). A delta<=8 variant
+added 52 more, mostly the ResourceHandle/Factory 45/3 alternating sequence
+whose chain is lea'd from ResourceManager::Initialize in order. Five further
+candidates whose gaps were inexact were confirmed individually by ctor-shaped
+lea stores (SpectatorSystem from Control::CreateSpectatorControl, NounKo from
+its sibling-shaped ctor, GaijiFontdataResourceHandleFactory from the
+Initialize registration sequence, Footprint/Raindrop Renderer). Live
+cross-check: the JobGaugeManager instance's current-gauge vptr read live is
+the already-mapped WhiteMageGauge EA, sitting at the exact 0x70 stride between
+the Bard and Machinist candidates. 324 tables added this pass; no EA claimed
+twice. Held out as probable but unproven: JobListTaskPtrArray#1, InfoProxyPageInterface.
