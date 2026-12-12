@@ -310,7 +310,12 @@ losses concentrated at the epoch boundaries above (largest: 7.2->7.15
 is in the local KR notes (`global/kr_vtbl_migration.csv`). The same
 sweeps on global binaries (5.0-7.58, 66 versions) give identical
 language-switch and Lua-cluster eras, and TextService's KR/global size
-split (0x20 vs 0x30) already exists at 7.0 in both regions. Distinct printable
+split (0x20 vs 0x30) already exists at 7.0 in both regions. The global
+migration chain (2347 classes, 297 surviving to 5.0) loses classes at
+the same epoch boundaries as KR, and the global full signature matrix
+tracks KR hit counts within ~10 patterns per version - signatures are
+region-agnostic and driven by codegen epoch, not region. TextService's
+pre-7.0 size remains unverified in both regions (similarity ~0.5). Distinct printable
 strings (>=8 chars) per major rep: 5.01=15688, 6.0=16407, 7.0=18770,
 7.58=20176. Byte-pattern searches for the AtkModule/RaptureAtkModule
 -0x10 layout divergence gave no discriminating signal; its origin
