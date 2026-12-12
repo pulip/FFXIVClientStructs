@@ -302,7 +302,15 @@ staggered: IsInDifferentRegion/ExecuteMacro from 7.0, QueueRoulette/
 SetGlobalTempEntity1 from 7.3 (also where the Lua dtor codegen hash
 changes), HandleTofuConfirmationPacket/AtkResNode.IsVisible from 7.4,
 AtkComponentDropDownList.VirtualTable from 7.5; all fire exactly once
-from 7.5 through 7.58 on KR and on current global. Distinct printable
+from 7.5 through 7.58 on KR and on current global. Adjacent-patch
+vtable chaining (7.58 -> 5.01, exact hash + collision-order + anchor-gap
+interpolation) tracks 3602 classes at 7.58 down to 295 at 5.01, with
+losses concentrated at the epoch boundaries above (largest: 7.2->7.15
+-978, 7.0->6.58 -523, 7.5->7.45 -327); the full class x version EA table
+is in the local KR notes (`global/kr_vtbl_migration.csv`). The same
+sweeps on global binaries (5.0-7.58, 66 versions) give identical
+language-switch and Lua-cluster eras, and TextService's KR/global size
+split (0x20 vs 0x30) already exists at 7.0 in both regions. Distinct printable
 strings (>=8 chars) per major rep: 5.01=15688, 6.0=16407, 7.0=18770,
 7.58=20176. Byte-pattern searches for the AtkModule/RaptureAtkModule
 -0x10 layout divergence gave no discriminating signal; its origin
