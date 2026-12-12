@@ -319,6 +319,11 @@ size divergence is pinpointed: both regions pass 0x20 at 5.01/6.0/6.58
 (similarity-matched tables), global slot0 already passes 0x30 at 7.0
 while KR stays 0x20 through 7.58 - the -0x10 TextService difference
 originates in global 7.0 growing the struct, not in a KR-side shift.
+Deleting-dtor size series for the other two -0x10 structs: AtkModule
+is KR+0x10-smaller in global at every sampled version from 5.01/5.0
+through 7.58 (divergence predates 5.0), while RaptureAtkModule is
+identical at 6.0 (0x28050) and global = KR+0x10 from 6.1 onward
+(divergence origin: global 6.1 growth).
 Era-specific upstream `data.yml` snapshots (git history from 5.45 on)
 confirm the counts differ by era - 510 classes at 5.58/6.0 (partial
 ymls), 2006 at 6.58, 2115 at 7.0, 3139 at 7.35, 3564 current - mixing
