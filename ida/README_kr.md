@@ -6,11 +6,14 @@ Produced with the Ghidra version-tracking pipeline plus live verification agains
 KR client (see `docs/kr-verification.md`). Use it with `ffxiv_idarename.py` exactly like
 `data.yml`, but for the KR executable only.
 
-Contents: funcs 311 / class funcs 8,564 / vtbls 3,725 / globals 149.
-Unresolved: 29 manual-queue lines remain (1 window class:
-InfoProxyPageInterface, plus 28 triage-suspect function names). They are
-absent, not wrong. Beyond the queue, 21 KR classes whose global counterpart
-has a vtable still have none here.
+Contents: funcs 311 / class funcs 8,564 / vtbls 3,746 / globals 149.
+Unresolved: every class that has a vtable in global data.yml now has one
+here (0 empty). Remaining gaps: 28 triage-suspect function names in the
+manual queue, secondary tables with no global counterpart entry
+(ConstantBuffer +0x38 at 0x14213EB50, CrossRealm secondary 0x14219B7A0,
+Singleton secondary 0x1422D8D68), and 28 net entries fewer than global
+(3774) spread over classes whose secondary tables global lists but KR
+mapping has not reached.
 
 2026-12-09 live harvest: all 509 entries of `AgentModule::_agents` were recovered from
 their shadow (hooked) vtables; 36 missing agent vtables and 24 verified non-agent vtables
@@ -119,3 +122,40 @@ IDA pass 3: ChatClient::RaptureChannelManager (ctor pattern identical to
 ZoneClient's: core-ctor call, vptr store at 0x14249C948, 624-byte connection
 alloc), and AddonJobHud gauge pairs for AST0/BLM1/GFF0/GFF1/MNK0/NIN1v70/SMN0
 (ctor stores at FCS DataPrevious/DataCurrent/GaugeStandard offsets).
+
+IDA passes 4-7 (same day): ResourceHandle TU-order alignment (ControlPoint/
+CameraShake/Fontdata/GaijiFontdata after BonamikLoad), Treasure/EventObject/
+AreaObject/GatheringPointObjectImplBase via EventObjectManager Create*
+patterns, QuestWork/LeveWork via forward-exact spacings + packet-handler lea
+sites, Socket via ctor member store, ScenarioTextSheetWaiter via
+ScenarioTextReader alloc site, ShellCommandSoundConfig/NameplateConfig via
+RaptureShellModule alloc sites + exact spacings, ShopEventHandler proxies
+(AgentProxy via live singleton vptr from StaticAddress sig scan; ProxyInterface
+via ctor subobject store), Aetheryte via StandObjectManager.Update creation
+sites, SQEX Sd controllers via ctor-shaped lea stores, StreamingManager +
+JobSystem<StreamingManager> via ctor/dtor stores, SchedulerState via
+CutSceneController dtor reset, ActionTimelineThread via CreateInstance
+alloc/Thread_ctor/store, WeaponObject/ResourceName/BaseInstanceObject via
+ctor stores and FCS size match, SG controllers + SoundPoint/PointLayoutInstance
+via InitAnimationHandlers sequence alignment, FixedSpace via spacing chain,
+BonePhysicsResourceHandle, BlacklistManager, helpers via spacing chain +
+alloc sizes, Revive/LimitBreak/TitleController/TitleList via UIState.ctor
+stores at exact FCS offsets, WeatherInterface/ServerWeather/Weather via
+9-entry purecall pattern + dtor resets (replacing bogus 588-block claim),
+IpcChannel factory chain via core-ctor alloc sites (Zone/Chat spacings
+0x18/0x98 mirror), JobSystem<Apricot>::JobQueue + CullingGrid JobSystem via
+ctor/array-destructor stores, ShellCommands via ctor store at
+0x14218CA10, ControlPointData via PathLayoutInstance.SetProperties alloc +
+ctor store (0x70 = FCS Size), Steam callback grid via SteamApi ctor/dtor
+member offsets (0x4A0/0x4B0/0x4C0) on an exact 0x20 grid, Apricot listeners
+via slot-for-slot purecall pattern matching against global tables,
+ChangeEventInterface via purecall-slot1 scan + dtor calling
+ConfigBase_UnregisterChangeEvent, Craft callbacks
+(UICallbackBase/NormalCraft/AutoCraft) via dtor chain-link pattern
+(slot6 of each = next slot0), CallbackSheetWaiter via ExcelSheetWaiter
+alloc site, CBalanceSet via ShaderPackage.CreateShaderPackage alloc site,
+CompletionCacheFunc via CompletionModule.vf1 stack-functor store,
+NpcRepairCallback via its .data singleton referenced by
+EventSceneModuleUsualImpl.NpcRepair (backward-exact spacing from
+TalkCallback), FixedList/List<CoreSourceVoice/SubmixVoice> via consecutive
+1-slot table grid after SeadObject.
