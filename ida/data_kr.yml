@@ -5152,7 +5152,8 @@ classes:
       0x1400c1ca0: ctor
       0x1400c2500: SetHardwareCursorSize
   Component::Shell::ShellCommands:
-    vtbls: []
+    vtbls:
+    - ea: 0x14218ca10
     funcs:
       0x1407ad570: TryInvokeDebugCommand
   Component::Shell::ShellCommandModule:
@@ -10437,7 +10438,8 @@ classes:
     - ea: 0x142184178
       base: Client::LayoutEngine::ILayoutInstance
   Client::LayoutEngine::Layer::PathLayoutInstance::ControlPointData:
-    vtbls: []
+    vtbls:
+    - ea: 0x14232c5c0
     vfuncs:
       0x0: dtor
       0x1: GetPointPosition
@@ -17782,7 +17784,9 @@ classes:
     - ea: 0x1422d57f0
       base: Component::GUI::AtkModuleInterface::AtkEventInterface
   Client::Game::Event::NpcRepairCallback:
-    vtbls: []
+    vtbls:
+    - ea: 0x1422d4650
+      base: Client::Game::Event::TalkCallback
   Client::Game::Event::EventSceneModule:
     funcs:
       0x1417c52a0: ctor
@@ -17884,7 +17888,9 @@ classes:
       0x140ba4110: GetBitFlag80
       0x140b6a750: IsTourism
   Client::Game::CallbackSheetWaiter<Client::Game::UI::QuestTodoList>:
-    vtbls: []
+    vtbls:
+    - ea: 0x1421c0d20
+      base: Common::Component::Excel::ExcelSheetWaiter
   Client::Game::Event::DailyQuestMap:
     funcs:
       0x140e079d0: AddHandler
@@ -18013,11 +18019,17 @@ classes:
     - ea: 0x1421c94d8
       base: Component::GUI::AtkModuleInterface::AtkEventInterface
   Client::Game::Event::UICallbackBase<Client::Game::Event::CraftEventHandler>:
-    vtbls: []
+    vtbls:
+    - ea: 0x1421da160
+      base: Client::Game::Event::UICallbackBaseInterface
   Client::Game::Event::NormalCraftCallback:
-    vtbls: []
+    vtbls:
+    - ea: 0x1421da190
+      base: Client::Game::Event::UICallbackBase<Client::Game::Event::CraftEventHandler>
   Client::Game::Event::AutoCraftCallback:
-    vtbls: []
+    vtbls:
+    - ea: 0x1421da1c0
+      base: Client::Game::Event::UICallbackBase<Client::Game::Event::CraftEventHandler>
   Client::Game::Event::GatheringEventHandler:
     vtbls:
     - ea: 0x1421da2a0
@@ -27176,7 +27188,8 @@ classes:
     vtbls:
     - ea: 0x1422d87c8
   Client::Graphics::Kernel::CBalanceSet<Client::Graphics::Kernel::ShaderPackage::SItem>:
-    vtbls: []
+    vtbls:
+    - ea: 0x1422d8bf0
   Client::Graphics::Kernel::ShaderPackage:
     vtbls:
     - ea: 0x1422d87d0
@@ -27402,7 +27415,9 @@ classes:
     vfuncs:
       0x5: GetSelection
   ? Component::Completion::CompletionModule::CompletionCacheFunc<Common::Component::Excel::ExcelEntryKey,Common::Component::Excel::ExcelEntry*>
-  : vtbls: []
+  : vtbls:
+    - ea: 0x14232cac0
+      base: Common::Component::Excel::CacheInterface<Common::Component::Excel::ExcelEntryKey,Common::Component::Excel::ExcelEntry*>::CacheExecInterface
   Client::System::Data::BlockMemory:
     vtbls:
     - ea: 0x142448a00
@@ -27436,20 +27451,29 @@ classes:
       0x140791680: ShowGamepadTextInput
       0x140791700: ShowFloatingGamepadTextInput
   Component::SteamApi::SteamCallbackBase:
-    vtbls: []
+    vtbls:
+    - ea: 0x14218aa60
     vfuncs:
       0x0: RunExtended
       0x1: Run
       0x2: GetSize
       0x3: dtor
   Component::SteamApi::SteamCallbackBase2:
-    vtbls: []
+    vtbls:
+    - ea: 0x14218aaa0
+      base: Component::SteamApi::SteamCallbackBase
   Component::SteamApi::Callbacks::AuthSessionTicketResponseCallback:
-    vtbls: []
+    vtbls:
+    - ea: 0x14218aa80
+      base: Component::SteamApi::SteamCallbackBase
   Component::SteamApi::Callbacks::FloatingGamepadTextInputDismissedCallback:
-    vtbls: []
+    vtbls:
+    - ea: 0x14218aac0
+      base: Component::SteamApi::SteamCallbackBase2
   Component::SteamApi::Callbacks::GamepadTextInputDismissedCallback:
-    vtbls: []
+    vtbls:
+    - ea: 0x14218ab00
+      base: Component::SteamApi::SteamCallbackBase
   Component::SteamApi::Interface::ISteamApps:
     instances:
     - ea: 0x1428ab2e0
