@@ -20,7 +20,7 @@ globals:
   5403462512: g_StringArraySizes
   5403463376: g_ExtendArraySizes
   5403806104: g_HUDScaleTable
-  0x1428b2380: g_ClientInstanceLimit
+  5411296128: g_ClientInstanceLimit
   0x14289d9a0: g_EmptyUtf8String
   0x1428a1410: g_WindowStyle
   0x14289ea68: g_FPS
@@ -35,7 +35,7 @@ globals:
   5411456148: g_ForceOverrideSimulationTime
   0x1428d6058: g_StackCookie
   0x1428d6050: g_InverseStackCookie
-  0x142906cf8: g_stdout
+  5411643640: g_stdout
   0x1428f1b90: g_ffxiv_dx11_module
   0x1428f91f0: g_XInputWrapper_Library
   5411672568: g_XInputWrapper_GetVersion
@@ -725,7 +725,7 @@ classes:
       0x14014d9a0: ctor
   Client::Game::UI::ContentInterface:
     vtbls:
-    - ea: 0x1425880d0
+    - ea: 0x142131520
     vfuncs:
       0x0: dtor
       0x1: GetName
@@ -1406,7 +1406,7 @@ classes:
       base: Component::Network::IpcChannel::ChannelManagerTmpl_LF<Application::Network::ZoneProtoChannel::ZoneProtoUp,Application::Network::ZoneProtoChannel::ZoneProtoDown>
   ? Component::Network::IpcChannel::ChannelManagerTmpl_LF<Application::Network::ZoneProtoChannel::ZoneProtoUp,Application::Network::ZoneProtoChannel::ZoneProtoDown>
   : vtbls:
-    - ea: 0x1425881d8
+    - ea: 0x14249f870
       base: Component::Network::IpcChannel::ChannelManagerCoreTmpl<Application::Network::ZoneProtoChannel::ZoneProtoUp,Application::Network::ZoneProtoChannel::ZoneProtoDown>
   ? Component::Network::IpcChannel::ChannelManagerCoreTmpl<Application::Network::ZoneProtoChannel::ZoneProtoUp,Application::Network::ZoneProtoChannel::ZoneProtoDown>
   : vtbls:
@@ -7961,7 +7961,7 @@ classes:
       0x1403e0e30: ctor
   Client::Graphics::JobSystem<Apricot::Engine::Core>::JobQueue:
     vtbls:
-    - ea: 0x14215e930
+    - ea: 0x14215e928
   Apricot::ILoaderListenner:
     vtbls:
     - ea: 0x14215a8f8
@@ -18060,7 +18060,7 @@ classes:
       base: Component::GUI::AtkModuleInterface::AtkEventInterface
   Client::Game::Event::UICallbackBase<Client::Game::Event::CraftEventHandler>:
     vtbls:
-    - ea: 0x1421da160
+    - ea: 0x1421da150
       base: Client::Game::Event::UICallbackBaseInterface
   Client::Game::Event::NormalCraftCallback:
     vtbls:
