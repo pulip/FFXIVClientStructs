@@ -199,3 +199,61 @@ both binaries (identical language-index -> CRT-locale switch:
 against the live KR client (SystemConfig Language config value = 6), so
 SocialMemberLanguage/SelectedLanguages bit numbering (Korean = 6 / 1<<6)
 matches QueuePackets.Language and the other Language enums.
+
+Previous-patch sweep (2026-12-12, KR builds 6.58, 7.00-7.50 x2 in
+`../korean` plus current 7.58): the language switch is byte-stable across
+all 17 binaries (lea order japanese/english/german/french/china,
+`cmp edx, 5`, no korean/taiwanese strings), so the 4/5 China slots and the
+>=6 default predate 6.58; Korean = 6 was never a language-helper case.
+The LuaActor family (11 two-entry tables sharing slot1) exists in every
+build with the same dtor-delete sizes (LuaActor 0x80, the two abstract
+tables and most subclasses 0x88, LuaRetainer/LuaCompanion 0x90). In
+6.58-7.05 the tables are split in .rdata (LuaActor + one abstract
+adjacent, an 8-table run starting with the other abstract followed by
+LuaEventNpc/LuaBattleNpc/LuaRetainer/LuaCompanion/LuaEventObject/
+LuaHousingEventObject/LuaAetheryte in factory-branch order, LuaPc
+separate); from 7.10 on they form one contiguous run
+(`0x80,0x88,0x88,0x88,0x88,0x90,0x90,0x88,0x88,0x88,0x88`, KR 7.58 at
+`0x1421AE6C8`, global at `0x1421BED60`). Cluster run-start EAs per KR
+patch: 6.58 `0x141A51128`, 7.00 `0x141F33248`, 7.01 `0x141F32D98`,
+7.05 `0x141F35680`, 7.10 `0x141FA1240`, 7.15 `0x141F9B240`,
+7.20 `0x142067488`, 7.21 `0x142068F28`, 7.25 `0x142067348`,
+7.35 `0x142071478`, 7.40 `0x1420D9A60`, 7.40hf `0x1420DC398`,
+7.45 `0x1420DDCF8`, 7.45hf `0x1420DC098`, 7.50 `0x1421A2380` /
+`0x1421A3590`. The two abstract tables' ctors/dtors are normalized-
+identical in every patch (padding aside), derived ctors store the
+LuaActor vptr then their own (skipping the intermediate), and neither
+abstract is ever factory-instantiated (its only lea site is its own
+ctor). Their positions correspond across both layouts (after LuaActor
+<-> index 1; before LuaEventNpc <-> index 2), which strengthens but does
+not prove the TU-order assignment LuaCharacter = first abstract,
+LuaNpc = second; both stay unfiled in either yml. (Method note: .pdata
+ranges in these builds are fragmented and unusable as function
+boundaries; clusters were located by .rdata runs and ctor sites by
+CC-padding walkback.)
+
+Unnamed-agent patch history (same sweep; tables tracked across builds by
+normalized slot-function head hashes, slots 0-7): present already in 6.58
+are 225, 237, 287, 435 (and 259 by TU position, its slot0 being generic);
+144 (two tables share its first-8 slot hashes in every build - live vptr
+pick is `0x1421C2580`), 311, 329, 330 and 349 first appear by 7.00;
+291 by 7.10 (7.00 inconclusive, slots 4-7 changed); 288 and 295 are absent
+through 7.25 and present from 7.35; 400 is absent through 7.45hotfix and
+present from 7.50; 398 matches in none of the 16 previous-patch binaries
+and only in current 7.58, so it was introduced after 7.50 (2026.05). From
+7.20 onward most agents match all 8 fingerprint slots; before that,
+codegen differences in slots 4-7 cause partial matches, so
+pre-7.20 "absent" verdicts other than 288/295/400/398 (slot0-level
+searches) are brackets, not proofs. No identity is proven by this;
+first-appearance brackets only corroborate the TU associations above
+(e.g. 288/295 arriving together in the 7.35 window).
+
+Notifier-family leftover `0x14213E900` resolved cross-binary: it is the
+primary table (secondary at +0x20, `0x14213E928`) of a 0x98-byte Kernel
+Resource subclass whose ctor (`0x14021DDD0`, sole lea site for both
+tables) is called by two DeviceDX11-area factory functions allocating
+0x98 bytes; the table sits between ComputeShader and VertexBuffer in
+both binaries, and all six leading slot functions are normalized-
+identical to the global table at `0x142150670` (also unfiled in global
+data.yml), so it is the same unnamed-in-both class, not a KR-only
+secondary. It stays unfiled to preserve global index parity.
