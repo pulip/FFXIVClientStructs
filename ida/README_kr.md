@@ -6,10 +6,10 @@ Produced with the Ghidra version-tracking pipeline plus live verification agains
 KR client (see `docs/kr-verification.md`). Use it with `ffxiv_idarename.py` exactly like
 `data.yml`, but for the KR executable only.
 
-Contents: funcs 311 / class funcs 8,564 / vtbls 3,634 / globals 149.
-Unresolved: 52 manual-queue lines remain (24 window/shared-run/bad-EA classes
+Contents: funcs 311 / class funcs 8,564 / vtbls 3,652 / globals 149.
+Unresolved: 40 manual-queue lines remain (12 window/shared-run/bad-EA classes
 plus 28 triage-suspect function names). They are absent, not wrong. Beyond the
-queue, 107 KR classes whose global counterpart has a vtable still have none
+queue, 94 KR classes whose global counterpart has a vtable still have none
 here - mostly classes in order-inverted regions or with no lea-referenced
 vtable start in KR at all.
 
@@ -69,3 +69,30 @@ cross-check: the JobGaugeManager instance's current-gauge vptr read live is
 the already-mapped WhiteMageGauge EA, sitting at the exact 0x70 stride between
 the Bard and Machinist candidates. 324 tables added this pass; no EA claimed
 twice. Held out as probable but unproven: JobListTaskPtrArray#1, InfoProxyPageInterface.
+
+IDA xref/decompile pass (same day, KR i64): dtor-reset patterns confirmed
+LobbyRequestCallback (derived dtor resets [a1] to it after member dtors);
+ctor sequences confirmed the QuestEffect handler grid (QuestEffectManager
+ctor lea order aligned slot-for-slot with global: QuestStatusParam/FreeWork/
+InventoryItem/Demiatma/PlayerLevel at grid slots 2/3/4/5/9), ExcelReloadEvent
++ LinkList<ExdModuleResourceHandle> (13/13 slot-exact window once the swapped
+ExdModuleResourceHandle entries are paired by base), InfoProxyNoviceNetwork
+(InfoModule.ctor alloc 0x28 = FCS Size, sequence position before
+NoviceNetworkList), ContentInventoryItem (InventoryItem_ctor then vptr store),
+ClearCallback (Hotbar.dtor base reset), HousingTerritory (Outdoor/Indoor
+dtors reset to it; Outdoor->Indoor spacing matches global), and
+MyGameLoginCallback (48-byte alloc site + dtor freeing 48, slot0 found by
+pointer scan). Also fixed pre-existing index errors the audit exposed:
+JobListTaskPtrArray missing its JobListInterface entry (found via ctor store
+at 0x14210F3B8), JobListArgArray and ExdModuleResourceHandle entry order
+swapped, ColliderMesh entry order scrambled, and the HousingObject family
+were each shifted by one class in the ctor chain (primaries/secondaries
+reassigned from the four ctor stores; base mismatches vs global now 0).
+Rejected by IDA evidence: InfoProxyPageInterface candidate (entries duplicate
+InfoProxyInterface's tail, zero xrefs - held out), JobListTaskPtrArray#1
+candidate (that slot is unreferenced; the real missing entry was the
+Interface table). Unexplained live tables 0x14213EB50 (ConstantBuffer +0x38
+subobject, lea'd in its ctor) and CrossRealm secondary 0x14219B7A0 have no
+global counterpart entry and stay unfiled. Unnamed agents: all 15 have
+AddonId 0 live (addon-less agents); only Agent225's vfuncs reference a
+/beginnerchannelinvitation string.

@@ -672,7 +672,9 @@ classes:
       0x141d2c400: ctor
       0x14034a050: Finalizer
   Application::Network::MyGameLoginCallback:
-    vtbls: []
+    vtbls:
+    - ea: 0x14249d878
+      base: Application::Network::LobbyClient::LobbyRequestCallback
   Application::Network::LobbyClientModule:
     vtbls:
     - ea: 0x142493788
@@ -683,7 +685,8 @@ classes:
       0x141d00f00: SetWorld
       0x141d00fc0: SetZone
   Application::Network::LobbyClient::LobbyRequestCallback:
-    vtbls: []
+    vtbls:
+    - ea: 0x142131360
     vfuncs:
       0x0: dtor
       0x4: ReportError
@@ -2177,7 +2180,9 @@ classes:
       0x14198bd90: GetInventoryContainer
       0x14198be50: GetInventoryTypeByItemId
   Client::Game::ContentInventoryItem:
-    vtbls: []
+    vtbls:
+    - ea: 0x142468450
+      base: Client::Game::InventoryItem
   Client::Game::ContentInventoryContainer:
     vtbls:
     - ea: 0x142492e30
@@ -2337,7 +2342,8 @@ classes:
       0x140e20b20: GetTerritoryTypeId
       0x140e20b30: GetWorldId
   Client::Game::HousingTerritory:
-    vtbls: []
+    vtbls:
+    - ea: 0x1421cbb98
     vfuncs:
       0x0: dtor
       0x1: Update
@@ -2573,7 +2579,9 @@ classes:
     funcs:
       0x141c34460: ctor
   Client::Game::QuestEffectQuestStatusParam:
-    vtbls: []
+    vtbls:
+    - ea: 0x142327b60
+      base: Client::Game::QuestEffectBase
   Client::Game::QuestEffectSequentialEvent:
     vtbls:
     - ea: 0x142445710
@@ -2581,13 +2589,21 @@ classes:
     funcs:
       0x141c34700: ctor
   Client::Game::QuestEffectFreeWork:
-    vtbls: []
+    vtbls:
+    - ea: 0x142327b98
+      base: Client::Game::QuestEffectBase
   Client::Game::QuestEffectInventoryItem:
-    vtbls: []
+    vtbls:
+    - ea: 0x142327bd0
+      base: Client::Game::QuestEffectBase
   Client::Game::QuestEffectDemiatma:
-    vtbls: []
+    vtbls:
+    - ea: 0x142327c08
+      base: Client::Game::QuestEffectBase
   Client::Game::QuestEffectPlayerLevel:
-    vtbls: []
+    vtbls:
+    - ea: 0x142327ce8
+      base: Client::Game::QuestEffectBase
   Client::Game::DawnManager:
     instances:
     - ea: 0x142acc208
@@ -4260,14 +4276,16 @@ classes:
       0x4: GetTaskCount
   Client::System::Framework::JobListTaskPtrArray:
     vtbls:
+    - ea: 0x14210f3b8
+      base: Client::System::Framework::JobListInterface
     - ea: 0x14210f3e0
       base: Client::System::Framework::Task
   Client::System::Framework::JobListArgArray:
     vtbls:
-    - ea: 0x14210f420
-      base: Client::System::Framework::Task
     - ea: 0x14210f3f8
       base: Client::System::Framework::JobListInterface
+    - ea: 0x14210f420
+      base: Client::System::Framework::Task
   Client::System::Framework::JobListArgArrayAndIndex:
     vtbls:
     - ea: 0x14210f438
@@ -4666,14 +4684,14 @@ classes:
     vtbls:
     - ea: 0x142581a48
       base: Common::Component::BGCollision::Collider
+    - ea: 0x142581b20
+      base: Common::Component::BGCollision::NodeLink
     - ea: 0x142581b28
       base: Common::Component::BGCollision::QuadtreeNode
     - ea: 0x142581b30
       base: Common::Component::BGCollision::QuadtreeNodeLink
     - ea: 0x142581b38
       base: Common::Component::Excel::ExcelResourceListener
-    - ea: 0x142581b20
-      base: Common::Component::BGCollision::NodeLink
     vfuncs:
       0x18: CreateMesh
       0x19: ClearMesh
@@ -4909,9 +4927,12 @@ classes:
     vtbls:
     - ea: 0x1421748d0
   Common::Component::Excel::ExcelReloadEvent:
-    vtbls: []
+    vtbls:
+    - ea: 0x1421748d8
+      base: Common::Component::Excel::LinkList<Common::Component::Excel::ExcelReloadEvent>
   Common::Component::Excel::LinkList<Component::Exd::ExdModuleResourceHandle>:
-    vtbls: []
+    vtbls:
+    - ea: 0x1421748f8
   Common::Component::Excel::IExcelListener:
     vtbls:
     - ea: 0x142174868
@@ -4933,10 +4954,10 @@ classes:
       0x1405f1ca0: ctor
   Component::Exd::ExdModuleResourceHandle:
     vtbls:
-    - ea: 0x142174938
-      base: Common::Component::Excel::LinkList<Component::Exd::ExdModuleResourceHandle>
     - ea: 0x142174900
       base: Common::Component::Environment::ResourceInterface::ResourceHandleInterface
+    - ea: 0x142174938
+      base: Common::Component::Excel::LinkList<Component::Exd::ExdModuleResourceHandle>
   Common::Component::Excel::LinkList<Component::Excel::ExcelPage>:
     vtbls:
     - ea: 0x1425824a8
@@ -5467,7 +5488,9 @@ classes:
       0x14095f6f0: CancelCountdown
       0x14099ad00: Finalizer
   Client::UI::Info::InfoProxyNoviceNetwork:
-    vtbls: []
+    vtbls:
+    - ea: 0x14219b7d0
+      base: Client::UI::Info::InfoProxyInterface
     funcs:
       0x140980f50: SendJoinRequest
       0x1409812c0: Leave
@@ -13036,7 +13059,8 @@ classes:
     - ea: 0x14240fa20
       base: Client::Game::Character::Character
   Client::UI::Misc::RaptureHotbarModule::ClearCallback:
-    vtbls: []
+    vtbls:
+    - ea: 0x1421bf810
     vfuncs:
       0x0: dtor
       0x1: ResetAllHotbars
@@ -27332,13 +27356,17 @@ classes:
       0x140791ca0: FindOrCreateInterface
   Client::Game::Object::HousingObject:
     vtbls:
-    - ea: 0x142436530
+    - ea: 0x14240b720
+      base: Client::Game::Object::GameObject
+    - ea: 0x14240b9c0
       base: Client::LayoutEngine::Housing::HousingEventListener
     funcs:
       0x141a43890: ctor
   Client::Game::Object::HousingFlowerPotObject:
     vtbls:
-    - ea: 0x14240b9c0
+    - ea: 0x142436290
+      base: Client::Game::Object::HousingObject
+    - ea: 0x142436530
       base: Client::LayoutEngine::Housing::HousingEventListener
     funcs:
       0x141ac37c0: ctor
@@ -27347,13 +27375,17 @@ classes:
       0x141a43770: GetUsageType
   Client::Game::Object::HousingEventObject:
     vtbls:
-    - ea: 0x142436020
+    - ea: 0x142421980
+      base: Client::Game::Object::HousingObject
+    - ea: 0x142421c20
       base: Client::LayoutEngine::Housing::HousingEventListener
     funcs:
       0x141aa8b20: ctor
   Client::Game::Object::HousingCombinedObject:
     vtbls:
-    - ea: 0x142421c20
+    - ea: 0x142435d80
+      base: Client::Game::Object::HousingEventObject
+    - ea: 0x142436020
       base: Client::LayoutEngine::Housing::HousingEventListener
     funcs:
       0x141ac3340: ctor
