@@ -339,13 +339,30 @@ factory-family classes have been reassigned by dispatch-id /
 factory-case correspondence (BeginnerTrainingExercise and the
 GuildOrder/RivalWing director swaps resolved via ctor store
 patterns); all 234 now match global deleting sizes, with zero
-duplicate primaries and entry counts unchanged (3774). Remaining
-deleting-size mismatches outside this factory - PublicContent (9),
-AddonJobHud (33) and a few singletons (LobbyClientModule,
-AutoCraft/NormalCraftCallback, ExcelSheetWaiter,
-MyGameLoginCallback, GroupPoseEventHandler, AtkComponentTextInput) -
-are suspected misassignments in other factories and are not yet
-remapped.
+duplicate primaries and entry counts unchanged (3774).
+
+Update (2026-12-12, full re-audit): the same order-alignment
+permutation was confirmed and fixed outside the InstanceContent
+factory - PublicContent (9 primaries, incl. the previously unfiled
+0x1421bda08 table), AddonJobHud wrappers (32), the
+AddonJobHudGLA/AddonMainCommandInterface/AddonChild 3-cycle swap,
+AetherflowSMNGaugeSimple, NormalCraftCallback, ExcelSheetWaiter
+(ctor hashes 3/3), LobbyClientModule/MyGameLoginCallback
+(-0x10 table-start errors), AutoCraftCallback,
+MassivePcContentCosmicExploration2, and 16 further simple-addon /
+EventHandler classes (GroupPoseEventHandler, ArmouryNoteBook,
+Banka/SharlayanCraftworksSupply, ChocoboRace/HousingPadGuide and
+MJIPadGuide/QTEScreenInfo and GoldSaucerGameReadyBase/
+TargetInfoBase swap pairs, FgsScreenEliminated/Qualified,
+LobbyGetCharaInfo, MiragePrismDialogBase, QTEInterface,
+RatingViewer) - assignments made by deleting-size + ctor
+normalized-hash + extended-slot matching against the global
+counterparts. Post-fix full audit (3564 common classes): only 5
+deleting-size differences remain, all verified genuine KR layout
+divergences - TextService (0x20 vs 0x30), RaptureAtkModule and
+UIModule (-0x10), AtkModule (-0x10), AtkComponentTextInput (-8;
+identity confirmed by 24/25 named-function hash matches). Zero
+duplicate primaries; 3774 entries unchanged throughout.
 Era-specific upstream `data.yml` snapshots (git history from 5.45 on)
 confirm the counts differ by era - 510 classes at 5.58/6.0 (partial
 ymls), 2006 at 6.58, 2115 at 7.0, 3139 at 7.35, 3564 current - mixing

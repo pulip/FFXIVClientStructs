@@ -673,11 +673,11 @@ classes:
       0x14034a050: Finalizer
   Application::Network::MyGameLoginCallback:
     vtbls:
-    - ea: 0x14249d878
+    - ea: 0x1424935b0
       base: Application::Network::LobbyClient::LobbyRequestCallback
   Application::Network::LobbyClientModule:
     vtbls:
-    - ea: 0x142493788
+    - ea: 0x142493778
       base: Application::Network::LobbyClient::LobbyClientMixin
     funcs:
       0x141cff720: ctor
@@ -4407,7 +4407,7 @@ classes:
       0x1400dfce0: GetServerTime
   Common::Component::Excel::ExcelSheetWaiter:
     vtbls:
-    - ea: 0x142442008
+    - ea: 0x142582668
     funcs:
       0x142089680: ctor_From
       0x142089770: ctor
@@ -18064,11 +18064,11 @@ classes:
       base: Client::Game::Event::UICallbackBaseInterface
   Client::Game::Event::NormalCraftCallback:
     vtbls:
-    - ea: 0x1421da190
+    - ea: 0x1421da180
       base: Client::Game::Event::UICallbackBase<Client::Game::Event::CraftEventHandler>
   Client::Game::Event::AutoCraftCallback:
     vtbls:
-    - ea: 0x1421da1c0
+    - ea: 0x1421da1b0
       base: Client::Game::Event::UICallbackBase<Client::Game::Event::CraftEventHandler>
   Client::Game::Event::GatheringEventHandler:
     vtbls:
@@ -18656,7 +18656,7 @@ classes:
       base: Client::Game::Event::EventHandler
   Client::Game::Event::GroupPoseEventHandler:
     vtbls:
-    - ea: 0x142488510
+    - ea: 0x14241aa88
       base: Client::Game::Event::CustomTalkResidentEventHandler
   Client::Game::Event::IdleCameraEventHandler:
     vtbls:
@@ -20175,7 +20175,7 @@ classes:
       base: Client::Game::MassivePcContent::MassivePcContentDirector
   Client::Game::MassivePcContent::MassivePcContentCosmicExploration2:
     vtbls:
-    - ea: 0x1423d7ca0
+    - ea: 0x1423d70e8
       base: Client::Game::MassivePcContent::MassivePcContentDirector
   Client::UI::PopupMenu:
     vtbls:
@@ -20342,7 +20342,7 @@ classes:
       base: Component::GUI::AtkUnitBase
   Client::UI::AddonMiragePrismDialogBase:
     vtbls:
-    - ea: 0x142293738
+    - ea: 0x1422326a0
       base: Component::GUI::AtkUnitBase
   Client::UI::AddonActionDetailBase:
     vtbls:
@@ -20354,13 +20354,13 @@ classes:
       0x1412db4c0: ctor
   Client::UI::AddonTargetInfoBase:
     vtbls:
-    - ea: 0x1422c0810
+    - ea: 0x142284920
       base: Component::GUI::AtkUnitBase
     funcs:
       0x14154ee10: ctor
   Client::UI::AddonMainCommandInterface:
     vtbls:
-    - ea: 0x1422a05e8
+    - ea: 0x142292b68
       base: Component::GUI::AtkUnitBase
   Client::UI::AddonActionBarBase:
     vtbls:
@@ -20417,7 +20417,7 @@ classes:
       base: Client::UI::AddonGoldSaucerMiniGameBase
   Client::UI::AddonGoldSaucerGameReadyBase:
     vtbls:
-    - ea: 0x142284920
+    - ea: 0x1422c0810
       base: Component::GUI::AtkUnitBase
   Client::UI::AddonGoldSaucerGameConfirmBase:
     vtbls:
@@ -20576,7 +20576,7 @@ classes:
       0x1411a36d0: ctor
   Client::UI::AddonLobbyGetCharaInfo:
     vtbls:
-    - ea: 0x1422667a8
+    - ea: 0x142212510
       base: Component::GUI::AtkUnitBase
     funcs: {}
   Client::UI::AddonCharaMake:
@@ -20975,7 +20975,7 @@ classes:
       0x141572a20: ctor
   Client::UI::AddonScreenLog::AddonChild:
     vtbls:
-    - ea: 0x142292b68
+    - ea: 0x142272bd0
       base: Component::GUI::AtkUnitBase
   Client::UI::AddonScreenLog:
     vtbls:
@@ -21984,7 +21984,7 @@ classes:
       0x141608ff0: ctor
   Client::UI::AddonHousingPadGuide:
     vtbls:
-    - ea: 0x1422c1aa8
+    - ea: 0x1422a4110
       base: Component::GUI::AtkUnitBase
     funcs: {}
   Client::UI::AddonPuzzle:
@@ -22275,7 +22275,7 @@ classes:
       0x141245c20: ctor
   Client::UI::AddonArmouryNoteBook:
     vtbls:
-    - ea: 0x142285700
+    - ea: 0x14222e440
       base: Component::GUI::AtkUnitBase
     funcs: {}
   Client::UI::AddonInventoryLarge:
@@ -22590,7 +22590,7 @@ classes:
     funcs: {}
   Client::UI::AddonChocoboRace:
     vtbls:
-    - ea: 0x1422a4110
+    - ea: 0x1422c1aa8
       base: Component::GUI::AtkUnitBase
     funcs:
       0x1416d4680: ctor
@@ -23434,7 +23434,7 @@ classes:
       0x1413629b0: ctor
   Client::UI::AddonQTEScreenInfo:
     vtbls:
-    - ea: 0x142272010
+    - ea: 0x14224c0c8
       base: Component::GUI::AtkUnitBase
     funcs: {}
   Client::UI::AddonAquariumSetting:
@@ -23575,7 +23575,7 @@ classes:
       0x1413e1c00: ctor
   Client::UI::AddonJobHudGLA:
     vtbls:
-    - ea: 0x142272bd0
+    - ea: 0x1422a05e8
       base: Component::GUI::AtkUnitBase
     funcs:
       0x1415d9a80: ctor
@@ -24328,12 +24328,12 @@ classes:
       0x141379f40: ctor
   Client::UI::AddonSharlayanCraftworksSupply:
     vtbls:
-    - ea: 0x1422c3008
+    - ea: 0x142269890
       base: Component::GUI::AtkUnitBase
     funcs: {}
   Client::UI::AddonBankaCraftworksSupply:
     vtbls:
-    - ea: 0x1422c21c0
+    - ea: 0x14226aba8
       base: Component::GUI::AtkUnitBase
     funcs: {}
   Client::UI::AddonCutSceneSelectString:
@@ -25118,7 +25118,7 @@ classes:
       0x141495ea0: ctor
   Client::UI::AddonMJIPadGuide:
     vtbls:
-    - ea: 0x14224c0c8
+    - ea: 0x142272010
       base: Component::GUI::AtkUnitBase
     funcs: {}
   Client::UI::AddonMJISettings:
@@ -25485,7 +25485,7 @@ classes:
       0x14150c780: ctor
   Client::UI::AddonRatingViewer:
     vtbls:
-    - ea: 0x1422be0a0
+    - ea: 0x14221bda8
       base: Component::GUI::AtkUnitBase
     funcs: {}
   Client::UI::AddonHousingBlackListAuthority:
@@ -26062,11 +26062,11 @@ classes:
     funcs: {}
   Client::UI::AddonFgsScreenEliminated:
     vtbls:
-    - ea: 0x142292560
+    - ea: 0x14228f988
       base: Client::UI::AddonFGSImage
   Client::UI::AddonFgsScreenQualified:
     vtbls:
-    - ea: 0x142290740
+    - ea: 0x14228fc48
       base: Client::UI::AddonFGSImage
   Client::UI::AddonFgsScreenRoundOver:
     vtbls:
@@ -26953,7 +26953,7 @@ classes:
       base: Client::UI::AddonJobHud::AddonJobHudGauge
   Client::UI::AddonJobHudSMN0::AetherflowSMNGaugeSimple:
     vtbls:
-    - ea: 0x14229fb88
+    - ea: 0x14229cb08
       base: Client::UI::AddonJobHudSMN0::AetherflowSMNGauge
   Client::UI::AddonJobHudSMN1:
     vtbls:
@@ -27047,7 +27047,7 @@ classes:
       base: Client::UI::AddonJobHud::AddonJobHudGauge
   Client::UI::AddonQTEInterface:
     vtbls:
-    - ea: 0x1422a8238
+    - ea: 0x14224c318
       base: Component::GUI::AtkUnitBase
   Client::UI::AddonQTEMash:
     vtbls:
