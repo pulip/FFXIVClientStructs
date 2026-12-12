@@ -1067,6 +1067,10 @@ classes:
     vtbls:
     - ea: 0x142123878
       base: Client::System::Input::PadDeviceInterface
+    - ea: 0x142123950
+      base: Client::System::Input::InputDevice
+    - ea: 0x142123958
+      base: Client::System::Input::RepeatCounter
     funcs:
       0x1400c27e0: ctor
       0x1400c92f0: ReadPadSettings
@@ -4108,6 +4112,8 @@ classes:
     vtbls:
     - ea: 0x142123a40
       base: Client::System::Framework::Task
+    - ea: 0x142123a58
+      base: Common::Configuration::ConfigBase::ChangeEventInterface
     funcs:
       0x1400ca140: ctor
       0x1400ca260: Destroy
@@ -4325,6 +4331,8 @@ classes:
     vtbls:
     - ea: 0x14210f478
       base: Client::System::Framework::JobListInterface
+    - ea: 0x14210f4a0
+      base: Client::System::Framework::Task
     funcs:
       0x1400621b0: ctor
       0x140062260: ctor2
@@ -4468,6 +4476,10 @@ classes:
       base: Common::Component::BGCollision::IResourceManager
     - ea: 0x1421747d0
       base: Common::Component::Environment::ResourceInterface
+    - ea: 0x1421747e8
+      base: Common::Component::Environment::DebugInterface
+    - ea: 0x142174810
+      base: Client::System::Resource::ResourceEventListener
     funcs:
       0x1405f0ad0: dtor
   Common::Component::BGCollision::Resource:
@@ -4971,8 +4983,12 @@ classes:
     vtbls:
     - ea: 0x142174940
       base: Common::Component::Excel::IExcelListener
-    - ea: 0x142174970
+    - ea: 0x142174968
       base: Common::Component::Environment::ResourceInterface
+    - ea: 0x142174980
+      base: Common::Component::Environment::DebugInterface
+    - ea: 0x1421749a8
+      base: Client::System::Resource::ResourceEventListener
     instances:
     - ea: 0x142f7ecb8
       pointer: true
@@ -6753,6 +6769,8 @@ classes:
     vtbls:
     - ea: 0x142313520
       base: Client::Network::Protocol::Zone::PacketReceiverCallbackInterface
+    - ea: 0x142313530
+      base: Client::Network::Protocol::Chat::PacketReceiverCallbackInterface
     funcs:
       0x1418d55e0: ctor
       0x140b2f420: SendEventCompletePacket
@@ -6847,6 +6865,10 @@ classes:
     vtbls:
     - ea: 0x14216aa88
       base: Application::Network::PacketReceiverCallbackInterface
+    - ea: 0x14216aaa0
+      base: Client::Network::PacketDispatcher
+    - ea: 0x14216aab0
+      base: Client::Network::Protocol::Chat::PacketReceiverCallbackInterface
   Client::UI::Agent::AgentInterface:
     vtbls:
     - ea: 0x14216bc00
@@ -7747,6 +7769,8 @@ classes:
     vtbls:
     - ea: 0x142148a38
       base: Client::Graphics::Singleton
+    - ea: 0x142148a40
+      base: Client::Graphics::Kernel::Notifier
     funcs:
       0x1402d4ae0: ctor
       0x1402d4ee0: Initialize
@@ -9153,6 +9177,8 @@ classes:
     vtbls:
     - ea: 0x14217b530
       base: Component::GUI::AtkEventTarget
+    - ea: 0x14217b538
+      base: Component::GUI::AtkEventListener
     funcs:
       0x1406e15b0: ctor
       0x1406e1800: Initialize
@@ -10395,6 +10421,8 @@ classes:
     vtbls:
     - ea: 0x142184f10
       base: Client::LayoutEngine::Housing::HousingObjectLayoutInstance
+    - ea: 0x142185188
+      base: Client::LayoutEngine::Housing::HousingEventListener
   Client::LayoutEngine::Node::PointLayoutInstance:
     vtbls:
     - ea: 0x142185ac0
@@ -10932,6 +10960,12 @@ classes:
     vtbls:
     - ea: 0x142189bf8
       base: Client::UI::UIModuleInterface
+    - ea: 0x14218a3c8
+      base: Component::GUI::AtkModuleEvent
+    - ea: 0x14218a3d0
+      base: Component::Excel::ExcelLanguageEvent
+    - ea: 0x14218a3e0
+      base: Common::Configuration::ConfigBase::ChangeEventInterface
     funcs:
       0x140784ae0: ctor
       0x140785930: Finalizer
@@ -13106,6 +13140,8 @@ classes:
     vtbls:
     - ea: 0x1421a15f8
       base: Client::Game::Character::Character
+    - ea: 0x1421a18b8
+      base: Client::Game::Character::CharacterData
     funcs:
       0x140c306c0: RidePillion
   Client::Game::Character::ActionEffectHandler:
@@ -13129,6 +13165,8 @@ classes:
     vtbls:
     - ea: 0x14240fa20
       base: Client::Game::Character::Character
+    - ea: 0x14240fce0
+      base: Client::Game::Character::CharacterData
   Client::UI::Misc::RaptureHotbarModule::ClearCallback:
     vtbls:
     - ea: 0x1421bf810
@@ -14985,6 +15023,8 @@ classes:
     vtbls:
     - ea: 0x1422cbe00
       base: Client::UI::Agent::AgentInterface
+    - ea: 0x1422cbe80
+      base: Client::UI::Info::InfoEventHandlerInterface
     funcs:
       0x141741190: ctor
       0x141741230: Finalizer
@@ -18861,6 +18901,8 @@ classes:
     vtbls:
     - ea: 0x14232db00
       base: Client::Game::InstanceContent::ContentDirector
+    - ea: 0x14232e7b0
+      base: Client::Game::InstanceContent::ContentSheetWaiterInterface
     vfuncs:
       0x17c: DispatchContentSpecificDirectorUpdate
       0x17d: ProcessContentSpecificDirectorUpdate
@@ -27205,6 +27247,8 @@ classes:
     vtbls:
     - ea: 0x142194290
       base: Client::Game::Character::Character
+    - ea: 0x142194550
+      base: Client::Game::Character::CharacterData
     funcs:
       0x1408d8890: ctor
       0x14174d310: UpdateFollow
@@ -27222,6 +27266,8 @@ classes:
     vtbls:
     - ea: 0x142466d38
       base: Client::Game::Character::Character
+    - ea: 0x142466ff8
+      base: Client::Game::Character::CharacterData
     funcs:
       0x141c8cef0: ctor
   Client::Game::CameraBase:
@@ -27404,6 +27450,10 @@ classes:
     vtbls:
     - ea: 0x14232ca38
       base: Component::Completion::CompletionModuleInterface
+    - ea: 0x14232ca88
+      base: Component::Text::TextModuleInterface::FixedSheetInterface
+    - ea: 0x14232cab0
+      base: Component::Excel::ExcelLanguageEvent
     funcs:
       0x1419a2330: ctor
       0x1419a2490: Finalizer
@@ -27910,6 +27960,8 @@ classes:
     vtbls:
     - ea: 0x142530d48
       base: SQEX::Sd::Driver::Effect
+    - ea: 0x142530d88
+      base: SQEX::Sd::Driver::Core::ICoreEffect
     vfuncs:
       0x3: SetParameter
       0x4: GetParameter
@@ -27929,6 +27981,8 @@ classes:
     vtbls:
     - ea: 0x1425310d0
       base: SQEX::Sd::Driver::Effect
+    - ea: 0x142531110
+      base: SQEX::Sd::Driver::Core::ICoreEffect
   SQEX::CDev::Engine::Sd::Driver::Sead::EqualizerSead: null
   SQEX::CDev::Engine::Sd::Driver::MasterBus:
     vtbls:
@@ -28018,6 +28072,8 @@ classes:
     vtbls:
     - ea: 0x142538028
       base: SQEX::Sd::Driver::Effect
+    - ea: 0x142538070
+      base: SQEX::Sd::Driver::Core::ICoreEffect
   SQEX::CDev::Engine::Sd::Layout::ILayoutManager: null
   SQEX::CDev::Engine::Sd::Layout::LayoutManager: null
   SQEX::CDev::Engine::Sd::Layout::PageController: null

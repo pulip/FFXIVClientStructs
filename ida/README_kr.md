@@ -6,14 +6,14 @@ Produced with the Ghidra version-tracking pipeline plus live verification agains
 KR client (see `docs/kr-verification.md`). Use it with `ffxiv_idarename.py` exactly like
 `data.yml`, but for the KR executable only.
 
-Contents: funcs 311 / class funcs 8,564 / vtbls 3,746 / globals 149.
+Contents: funcs 311 / class funcs 8,564 / vtbls 3,774 / globals 149.
 Unresolved: every class that has a vtable in global data.yml now has one
-here (0 empty). Remaining gaps: 28 triage-suspect function names in the
-manual queue, secondary tables with no global counterpart entry
-(ConstantBuffer +0x38 at 0x14213EB50, CrossRealm secondary 0x14219B7A0,
-Singleton secondary 0x1422D8D68), and 28 net entries fewer than global
-(3774) spread over classes whose secondary tables global lists but KR
-mapping has not reached.
+here, with identical per-class entry counts (3,774 = global 3,774) and zero
+base mismatches. Remaining gaps outside vtable coverage: 28 triage-suspect
+function names in the manual queue, secondary tables with no global
+counterpart entry (ConstantBuffer +0x38 at 0x14213EB50, CrossRealm secondary
+0x14219B7A0, Singleton secondary 0x1422D8D68), unnamed agents (15,
+live-confirmed addon-less), and Havok classes absent from both yml files.
 
 2026-12-09 live harvest: all 509 entries of `AgentModule::_agents` were recovered from
 their shadow (hooked) vtables; 36 missing agent vtables and 24 verified non-agent vtables
