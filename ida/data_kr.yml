@@ -27276,12 +27276,16 @@ classes:
     funcs:
       0x1403419a0: ctor
   Client::Graphics::JobSystem<Client::Graphics::Streaming::StreamingManager>:
-    vtbls: []
+    vtbls:
+    - ea: 0x1422d8d60
+      base: Client::Graphics::Singleton
   Client::Graphics::Streaming::StreamingManager:
     instances:
     - ea: 0x1428f92e8
       pointer: true
-    vtbls: []
+    vtbls:
+    - ea: 0x1422d8d70
+      base: Client::Graphics::Singleton
   ? Client::Graphics::JobSystem<Client::Graphics::Physics::BonePhysicsUpdater,Client::Graphics::Physics::BonePhysicsUpdater::CollisionObjectJob>
   : vtbls:
     - ea: 0x1422d8d90
@@ -27325,7 +27329,8 @@ classes:
     funcs:
       0x141861bb0: ctor
   Client::System::Scheduler::Base::SchedulerState:
-    vtbls: []
+    vtbls:
+    - ea: 0x1422e6f88
     vfuncs:
       0x0: dtor
   Client::Graphics::Physics::BoneSimulator:
@@ -27342,7 +27347,9 @@ classes:
       0x1419385d0: Update
       0x141939ca0: UpdateWithoutIntegration
   Client::Game::Object::Aetheryte:
-    vtbls: []
+    vtbls:
+    - ea: 0x1423273d8
+      base: Client::Game::Object::GameObject
   Component::Log::LogModuleInterface:
     vtbls:
     - ea: 0x14232c780
@@ -27508,7 +27515,9 @@ classes:
       0x1418c77f0: AddLayoutTimelineObject
       0x1418c98f0: InsertTimelineGroup
   Client::System::Scheduler::ActionTimelineThread:
-    vtbls: []
+    vtbls:
+    - ea: 0x1422e6db8
+      base: Client::System::Threading::Thread
   Client::System::Scheduler::TimelineGroup:
     vtbls:
     - ea: 0x14232a5c8
@@ -27547,7 +27556,8 @@ classes:
       0x1418c1fa0: CreateScheduleResource
   Client::System::Scheduler::Base::LinkList<Client::System::Scheduler::Resource::SchedulerResource>: null
   Client::System::Scheduler::Resource::SchedulerResource::ResourceName:
-    vtbls: []
+    vtbls:
+    - ea: 0x142441498
   Client::System::Scheduler::Resource::SchedulerResource:
     vtbls:
     - ea: 0x1424414a0
@@ -27574,7 +27584,9 @@ classes:
     - ea: 0x142440220
       base: Client::System::Scheduler::SchedulerInstanceObject
   Client::System::Scheduler::Instance::WeaponObject:
-    vtbls: []
+    vtbls:
+    - ea: 0x1424403e0
+      base: Client::System::Scheduler::SchedulerInstanceObject
   Client::System::Scheduler::Instance::CharacterObject:
     vtbls:
     - ea: 0x14243fd20
@@ -27640,13 +27652,21 @@ classes:
       base: Client::System::Scheduler::Base::SchedulerState
   SQEX::CDev::Engine::Sd::SdMemoryAllocator: null
   SQEX::CDev::Engine::Sd::Driver::ReverbController:
-    vtbls: []
+    vtbls:
+    - ea: 0x14252d1e8
+      base: SQEX::CDev::Engine::Sd::SdMemoryAllocator
   SQEX::CDev::Engine::Sd::Driver::BankController:
-    vtbls: []
+    vtbls:
+    - ea: 0x14252d1f8
+      base: SQEX::CDev::Engine::Sd::SdMemoryAllocator
   SQEX::CDev::Engine::Sd::Driver::BusController:
-    vtbls: []
+    vtbls:
+    - ea: 0x14252d208
+      base: SQEX::CDev::Engine::Sd::SdMemoryAllocator
   SQEX::CDev::Engine::Sd::Driver::SoundController:
-    vtbls: []
+    vtbls:
+    - ea: 0x14252d258
+      base: SQEX::CDev::Engine::Sd::SdMemoryAllocator
     funcs:
       0x141e74a00: SetPosition
       0x141e74b50: SetIsNonPositional
@@ -27656,7 +27676,9 @@ classes:
       0x141e75310: SetLevel
       0x141e75ab0: SetLayoutVolume
   SQEX::CDev::Engine::Sd::Driver::EffectController:
-    vtbls: []
+    vtbls:
+    - ea: 0x14252d628
+      base: SQEX::CDev::Engine::Sd::SdMemoryAllocator
   SQEX::CDev::Engine::Sd::Driver::Bank:
     vtbls:
     - ea: 0x14252d638
@@ -27959,7 +27981,9 @@ classes:
   SQEX::CDev::Engine::Sd::Layout::LayoutManager: null
   SQEX::CDev::Engine::Sd::Layout::PageController: null
   SQEX::CDev::Engine::Sd::Layout::ListenerController:
-    vtbls: []
+    vtbls:
+    - ea: 0x142539528
+      base: SQEX::CDev::Engine::Sd::SdMemoryAllocator
   SQEX::CDev::Engine::Sd::Layout::SoundPage: null
   SQEX::CDev::Engine::Sd::Layout::IListenerManager: null
   SQEX::CDev::Engine::Sd::Layout::ListenerManager: null
@@ -28069,7 +28093,9 @@ classes:
     - ea: 0x142f56700
       pointer: true
   SQEX::CDev::Engine::Sd::Driver::ToolBankController:
-    vtbls: []
+    vtbls:
+    - ea: 0x142588520
+      base: SQEX::CDev::Engine::Sd::Driver::BankController
   Client::System::Memory::IMemorySpace:
     instances:
     - ea: 0x1428f8930
