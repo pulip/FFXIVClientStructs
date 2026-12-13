@@ -363,6 +363,19 @@ divergences - TextService (0x20 vs 0x30), RaptureAtkModule and
 UIModule (-0x10), AtkModule (-0x10), AtkComponentTextInput (-8;
 identity confirmed by 24/25 named-function hash matches). Zero
 duplicate primaries; 3774 entries unchanged throughout.
+
+Further audits (2026-12-13): all 149 globals EAs verified KR-specific
+(47 were GL-mirrored copies; fixed via StaticAddress resolves,
+rip-ref sequence alignment in hash-matched counterpart functions,
+and content/neighbor-delta proofs - zero identical EAs remain).
+Ctor-hash audit (1927 classes) and named-function audit (8564
+funcs, 8252 exact) found no further permutations except four
+slot-audit outliers, since fixed: UICallbackBase<CraftEventHandler>
+(table start -0x10), JobQueue (one slot late), ChannelManagerTmpl_LF
+and ContentInterface (previously unfiled true tables). Agent398's
+identity remains unresolved (GL/KR both unnamed; factory sequence
+places it between AgentKTGHud and AgentKTGEnterDialogue). The KR
+IDA database has been refreshed from this file.
 Era-specific upstream `data.yml` snapshots (git history from 5.45 on)
 confirm the counts differ by era - 510 classes at 5.58/6.0 (partial
 ymls), 2006 at 6.58, 2115 at 7.0, 3139 at 7.35, 3564 current - mixing
