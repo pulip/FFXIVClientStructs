@@ -20099,7 +20099,7 @@ classes:
       0x140bbb910: ctor
   Client::Game::InstanceContent::PublicContentSouthernFront:
     vtbls:
-    - ea: 0x1421b82e0
+    - ea: 0x1421b7668
       base: Client::Game::InstanceContent::PublicContentBozja
   Client::Game::InstanceContent::PublicContentDelubrum:
     vtbls:
@@ -20111,7 +20111,7 @@ classes:
       base: Client::Game::InstanceContent::PublicContentDelubrum
   Client::Game::InstanceContent::PublicContentZadnor:
     vtbls:
-    - ea: 0x1421b7668
+    - ea: 0x1421b82e0
       base: Client::Game::InstanceContent::PublicContentBozja
   Client::Game::InstanceContent::PublicContentMJI:
     vtbls:
