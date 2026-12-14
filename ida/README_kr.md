@@ -376,6 +376,18 @@ and ContentInterface (previously unfiled true tables). Agent398's
 identity remains unresolved (GL/KR both unnamed; factory sequence
 places it between AgentKTGHud and AgentKTGEnterDialogue). The KR
 IDA database has been refreshed from this file.
+
+Clone-group audit (2026-12-15): classes whose slot sequence, deleting
+size and constructor hash are all identical cannot be separated by
+code fingerprints, but their construction-site context can. Comparing
+the instruction context around each vtable store in the constructing
+function between regions found one remaining swap - PublicContent
+SouthernFront/Zadnor (both 80 identical slots, deleting size 0x3200;
+factory context similarity 1.000 for the crossed pairing and factory
+alloc sizes 0x3200/0x3208 cross-match) - now fixed. All 10 clone
+groups in this file are consistent. The reusable pipeline (remap for
+a new patch, KR-vs-global audit, agent id audit, clone-group
+resolution) lives outside the repo in ..\krport.
 Era-specific upstream `data.yml` snapshots (git history from 5.45 on)
 confirm the counts differ by era - 510 classes at 5.58/6.0 (partial
 ymls), 2006 at 6.58, 2115 at 7.0, 3139 at 7.35, 3564 current - mixing
