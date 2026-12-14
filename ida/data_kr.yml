@@ -12547,6 +12547,7 @@ classes:
       base: Client::Game::Character::ContainerInterface
     funcs:
       0x1408c4930: UpdateVfx
+      0x1408c6960: GetVfxWeaponIndex
   Client::Game::Character::VfxContainer:
     vtbls:
     - ea: 0x142193b50
@@ -13215,6 +13216,7 @@ classes:
       0x14109c2e0: Update
       0x14109dc70: UpdateCharacter
       0x14109df10: UpdateCharacterRecorded
+      0x140fee0a0: UpdateWorldTravelToDo
   Client::UI::Agent::AgentChatLog::LinkedInventoryItem:
     vtbls:
     - ea: 0x1421f3c20
@@ -28623,6 +28625,9 @@ classes:
       0x141ef9530: ?transformLocalPoseToWorldPose@hkaSkeletonUtils@@SAXHPEBFAEBVhkQsTransformf@@PEIBV2@PEIAV2@@Z
       0x141ef91c0: ?transformModelPoseToLocalPose@hkaSkeletonUtils@@SAXHPEBFPEIBVhkQsTransformf@@PEIAV2@@Z
       0x141ef9690: ?transformWorldPoseToLocalPose@hkaSkeletonUtils@@SAXHPEBFAEBVhkQsTransformf@@PEIBV2@PEIAV2@@Z
+      0x141ef9040: transformLocalBoneToModelBone
+      0x141ef91f0: transformModelPoseToWorldPose
+      0x141ef9320: transformWorldPoseToModelPose
   hkaTwoJointsIkSolver:
     funcs:
       0x141f2b470: ?solve@hkaTwoJointsIkSolver@@SA?AVhkBool@@AEBUSetup@1@AEAVhkaPose@@@Z
