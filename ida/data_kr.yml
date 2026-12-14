@@ -15199,6 +15199,8 @@ classes:
       0x140d79af0: ctor
       0x140d79bd0: Finalizer
       0x140d7c270: SetupWorldTravelInfo
+      0x140d7bce0: UpdateStatusAddon
+      0x140d7c1e0: SetQueueStatus
   Client::UI::Agent::AgentRideShooting:
     vtbls:
     - ea: 0x1421fbbf0
